@@ -1,0 +1,426 @@
+[
+  {
+    "id": "nuvacore-200m-series-a-2-2b-ai-cpu",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "profitable",
+    "name": "Nuvacore",
+    "one_liner": "Nuvacore 于 11 月 30 日宣布正在敲定由 Coatue 领投、规模超 2 亿美元的 A 轮，目标估值超过 22 亿美元，Arm 计划战略跟投；官方用的是 finalizing / upon closing，TechCrunch 则写成已经完成",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Nuvacore 由前 Apple 芯片工程师 Gerard Williams III、John Bruno 和 Ram Srinivasan 于 2026 年 4 月在加州圣克拉拉创立，三人此前创办的 Nuvia 在 2021 年被高通以 14 亿美元收购。公司做面向 AI 数据中心的高性能、高能效通用 CPU，技术路线自称 Core First，核心产品为 WarpCore，目标是抓住智能体等推理负载把更多计算从 GPU 交回 CPU 的机会。官方 11 月 30 日宣布，正在敲定一轮超过 2 亿美元的 A 轮融资，由 Coatue 领投，Arm 计划战略跟投，完成后估值将超过 22 亿美元；种子轮由 Sequoia Capital 领投。资金将用于加速技术研发、扩充工程团队，并加深与云厂商、AI 基础设施和半导体公司的接触。TechCrunch 同日报道称公司约有 140 名员工，分布在硅谷和奥斯汀等地，CEO 对记者表示目前仍“非常早期，处于芯片设计阶段”，并计划在数年之内推出第一款芯片。公司尚无量产产品或公开客户收入。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方公布，交易尚未写明已关闭）",
+        "value": "Nuvacore 官网新闻稿 2026-11-30 写明：公司 today announced it is finalizing a Series A financing round of more than $200 million，由 Coatue 领投，with planned strategic investment from Arm，which will value the company in excess of $2.2 billion upon closing。稿件标题为 to Raise，并写明期待在本轮完成后欢迎 Coatue 联合创始人 Thomas Laffont 加入董事会。Axios 同日亦采用 is finalizing 的表述，并引述 Arm CEO Rene Haas 的书面评论。金额、领投方和目标估值来自官方，但官方并未写成已经交割完成",
+        "source_type": "官方公布",
+        "source_url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
+      },
+      {
+        "label": "媒体对完成状态与团队规模的报道",
+        "value": "TechCrunch 2026-11-30 6:11 AM PST 写成公司 has raised more than $200 million、估值 above $2.2 billion，并称 Laffont has joined the board；同时引述 CEO 称公司仍 very early in the chip design phase，约有 140 名员工，种子轮数月前由 Sequoia 领投。这些“已完成 / 已入董事会”的措辞与官方新闻稿并不完全一致，收录时以官方的 finalizing / upon closing 为准",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+      }
+    ],
+    "why_it_works": "AI 基建的钱这几年大多流向 GPU 和专用推理芯片，Nuvacore 把赌注押在另一侧：智能体要检索、写代码、调度工具，通用 CPU 的单线程性能和能效会重新变贵。创始团队把 Nuvia 卖给高通的履历，让 Coatue 愿意在 A 轮就按超 22 亿美元估值出手，Arm 也愿意同时谈战略投资和技术合作。对观察站来说，这条的分量在融资规模和投资人结构，不在已经交付的芯片——产品还在设计阶段，收入故事尚未开始。",
+    "takeaway": "这是本窗口金额和估值最大的一条，而且有官网新闻稿、TechCrunch 和 Axios 交叉。但必须把官方措辞读完整：这是正在敲定、完成后估值将超过 22 亿美元的 A 轮，Arm 是计划中的战略投资，董事会席位也要等交割。不能写成已经关闭的 2 亿美元、已经入账的 22 亿美元估值。下一看交割公告、Arm 投资是否落地，以及第一款芯片是否按“数年之内”进入市场。",
+    "innovation_score": 3,
+    "business_score": 4,
+    "tags": [
+      "超2亿美元A轮",
+      "目标估值超22亿美元",
+      "AI数据中心CPU",
+      "Coatue",
+      "Arm"
+    ],
+    "website": "https://nuvacore.ai",
+    "sources": [
+      "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+      "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm"
+    ],
+    "uncertain_points": "官方新闻稿反复使用 is finalizing、to Raise、will value upon closing、planned participation from Arm，并不能据此写成交易已经关闭；TechCrunch 写成 has raised 且 Laffont 已经进入董事会，与官方“完成后欢迎其加入董事会”不一致，收录时以官方为准。Arm 的出资是否完成、出资额和是否附带技术授权条款均未披露。公司仍处于芯片设计早期，没有量产产品和公开客户或收入。22 亿美元是完成后的目标估值，不是已确认的投后估值。"
+  },
+  {
+    "id": "sunrising-guangxiang-hundreds-of-millions-cny-pre-a",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "both",
+    "name": "光象科技（Sunrising AI）",
+    "one_liner": "光象科技 11 月 30 日在官网宣布完成数亿元 Pre-A 轮，春华资本领投；公司称已在多家全球头部汽车主机厂通过 POC 与 ROI 验证并获得真实商业订单，一年内已完成 4 轮融资",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "光象科技（Sunrising AI）由清华大学车辆与运载学院、人工智能学院联合孵化，做物理原生智能驱动的工业具身机器人。主力产品是工业级机器人 Phi-Bot X1，以及 2026 年 8 月发布的物理原生世界模型 Phi-WM 1.0 ActEffect，面向汽车产线中传统自动化难以覆盖的柔性工位，如移动质检、高精度上料。官网 2026-11-30 新闻称，近日完成数亿元 Pre-A 轮，春华资本领投，松禾资本、亿宸资本、国鼎实创及鸠创投资参与，光源资本任独家财务顾问；资金用于核心技术研发、产品迭代和规模化商业交付。公司称短短一年内已完成 4 轮融资。界面新闻同日报道（内容与官网新闻高度一致）称，公司已率先突破汽车产线准入门槛，通过 POC 及 ROI 验证，获得真实商业订单，并与多家全球豪华汽车企业和头部新能源汽车企业合作。客户名称、订单金额、装机数量和收入均未披露。每日经济新闻 11 月 30 日称记者自公司处获悉上述融资。创始人兼 CEO 为张涛。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "光象科技官网新闻 2026-11-30 宣布：近日完成数亿元 Pre-A 轮，春华资本领投，松禾资本、亿宸资本、国鼎实创及鸠创投资共同参与，光源资本担任独家财务顾问。公司同时称一年内已完成 4 轮融资。精确金额和估值未披露",
+        "source_type": "官方公布",
+        "source_url": "https://www.sunrisingai.com/news"
+      },
+      {
+        "label": "商业化落地（公司口径，媒体转述）",
+        "value": "界面新闻 11 月 30 日报道称，公司已通过 POC 及 ROI 验证，获得真实商业订单，成为具身智能行业中实现多家全球头部汽车主机厂商业化落地的先行者，并与多家全球豪华汽车企业、头部新能源汽车企业合作，覆盖移动质检、高精度上料等工序。客户名称、订单额、部署台数和收入未披露，上述表述与官网新闻口径一致，属于公司自我陈述",
+        "source_type": "媒体报道",
+        "source_url": "https://www.jiemian.com/article/15389851.html"
+      }
+    ],
+    "why_it_works": "具身智能讲了很久“进厂”，真正能跨过主机厂节拍、精度和连续运行门槛的仍然很少。光象把场景从一开始就钉在汽车产线的柔性工位，用 Phi-Bot X1 和自研世界模型去拿 POC 和 ROI，再把“已获真实商业订单”写进官方融资新闻，等于同时回答了资本和客户两道题。一年四轮融资说明这个故事正在被相信，但订单能不能变成可核对的装机量和收入，还要看下一阶段的放量。",
+    "takeaway": "这是本窗口中国侧商业化表述最完整的一条：官网宣布数亿元 Pre-A，并明确写出已获真实商业订单。但精确金额、估值、客户名称和订单规模都没有公开，不能把“头部车企落地”直接写成已经规模化的收入。下一看是否出现具名客户、交付台数或可复核的产线案例。",
+    "innovation_score": 4,
+    "business_score": 4,
+    "tags": [
+      "数亿元Pre-A",
+      "工业具身机器人",
+      "汽车产线",
+      "春华资本",
+      "Phi-Bot X1"
+    ],
+    "website": "https://www.sunrisingai.com",
+    "sources": [
+      "https://www.sunrisingai.com/news",
+      "https://www.nbd.com.cn/articles/2026-11-30/4662656.html",
+      "https://www.jiemian.com/article/15389851.html"
+    ],
+    "uncertain_points": "本轮精确金额和估值未披露；“一年内 4 轮融资”为公司口径，此前各轮累计金额无法从本次新闻独立加总核对。全球头部汽车主机厂、豪华车企和新能源汽车客户均未具名，真实商业订单的金额、台数、是否已连续付费以及 POC 转交付的比例均未见独立核实。界面新闻稿与官网新闻表述高度接近，不宜视为完全独立的第二信源。"
+  },
+  {
+    "id": "qisuan-guangqi-over-500m-cny-photonic-ai-chips",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "profitable",
+    "name": "奇算光启",
+    "one_liner": "智东西、第一财经等 11 月 30 日称，上海光计算芯片公司奇算光启宣布完成新一轮超 5 亿元融资，天使系列累计近 10 亿元；领投方只以“某头部科技企业战略投资方”和“某全球顶级风险投资机构”指代",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "奇算光启成立于 2024 年 10 月，总部位于上海浦东，做面向 AI 的光计算芯片及光电协同系统，技术路线为公司所称的“全光干涉”，用于大模型推理、MoE 和视频生成等矩阵计算场景。智东西 11 月 30 日报道，公司当日宣布近日完成新一轮超 5 亿元融资，并披露天使系列轮次累计融资近 10 亿元；本轮由某头部科技企业战略投资方领投、某全球顶级风险投资机构联合领投，博原资本、方广资本、复容投资、海望资本、龙芯创投、仁智资本、上德合利、深创投、芯光智禾、中科创星等参与，老股东张江浩珩、BV百度风投、深流资本、同创伟业、高瓴创投追加，明德资本任独家财务顾问。第一财经同日短讯与上述名单和金额一致。智东西称，公司在约一年半内迭代了 4×4 至 256×256 四代芯片，256×256 芯片于 2026 年 5 月回片、关键功能验证仍在推进，下一代 512×512 已完成设计验证；配套电子控制芯片已完成验证级投片，团队称已在光计算系统上实现 INT8 精度下的稳定计算。创始人兼 CEO 钟翰森为 95 后中科大博士，曾参与“九章”光量子计算原型机。本运行未找到公司独立官网，亦未见公开客户或收入。",
+    "metrics": [
+      {
+        "label": "本轮及累计融资（媒体报道公司宣布）",
+        "value": "智东西 2026-11-30 称公司当日宣布：近日完成新一轮超 5 亿元融资，天使系列累计近 10 亿元。领投和联合领投只以“某头部科技企业战略投资方”“某全球顶级风险投资机构”指代，具名的是一批中方机构及老股东。第一财经 11 月 30 日 09:09 短讯写明同一金额和投资人结构。精确金额和估值未披露",
+        "source_type": "媒体报道",
+        "source_url": "https://www.zhidx.com/p/614986.html"
+      },
+      {
+        "label": "产品进度（媒体转述公司口径）",
+        "value": "智东西称，256×256 规模光计算芯片于 2026 年 5 月完成回片，关键功能验证正在推进；512×512 已完成设计验证；配套电子控制芯片已完成验证级投片，2.5D 光电封装方案已完成设计。未见量产交付或具名客户",
+        "source_type": "媒体报道",
+        "source_url": "https://www.zhidx.com/p/614986.html"
+      }
+    ],
+    "why_it_works": "光计算要进入 AI 推理，先得证明芯片能稳定算出可用精度，再谈功耗和成本。奇算光启在成立约两年内把累计融资做到近 10 亿元，并公开四代芯片迭代和 5 月回片的 256×256 产品，说明这条技术路线至少已经走到了“有芯片、有验证、有大额后续资金”的阶段。但领投方隐去真名、产品仍在功能验证，意味着它还不是一条已经进数据中心账单的应用案例。",
+    "takeaway": "超 5 亿元、累计近 10 亿元是本窗口中国芯片侧最大的融资数字，且有多家媒体交叉。边界也很清楚：领投方未具名，芯片尚未看到量产和客户，不能把累计融资理解成已经商业化。下一看领投方是否披露，以及 256×256 能否从回片验证走到加速卡交付。",
+    "innovation_score": 4,
+    "business_score": 3,
+    "tags": [
+      "超5亿元融资",
+      "光计算芯片",
+      "累计近10亿元",
+      "全光干涉",
+      "AI推理"
+    ],
+    "website": "",
+    "sources": [
+      "https://www.zhidx.com/p/614986.html",
+      "https://www.yicai.com/news/103459102.html",
+      "http://www.eeo.com.cn/2026/1130/1108001.shtml"
+    ],
+    "uncertain_points": "本轮精确金额、投前/投后估值以及两家领投机构的真实名称均未披露。累计近 10 亿元是公司披露的天使系列合计，能否与此前各轮公开金额完全对上，本次未能逐笔核对。256×256 回片后的关键功能验证结果、INT8 稳定计算的测试条件和是否达到可交付性能，均属公司口径，未见第三方评测或客户订单。本运行未找到奇算光启独立官网。"
+  },
+  {
+    "id": "rhos-hundreds-of-millions-cny-angel-pre-a-physical-ai",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "profitable",
+    "name": "RhOS",
+    "one_liner": "36氪硬氪 11 月 30 日首发：上交系物理 AI 公司 RhOS 近期完成天使轮与 Pre-A 轮两轮融资、累计数亿元，天使轮由元璟资本领投，Pre-A 轮由蚂蚁集团领投",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "RhOS 定位为构建机器人基础系统（Robot Foundation Systems）的物理 AI 公司，名称取自 Robot、Human、Object、Scene 四类研究主体。长期目标是基于物理直觉的具身智能基座模型，现阶段重点做具身数据治理基础设施，希望降低对高成本专家遥操作数据的依赖，并向高频“快系统”模型延伸，与通用大模型的低频规划搭配。36氪硬氪 2026-11-30 13:33 首发称，公司近期完成数亿元天使轮、Pre-A 轮两轮融资：天使轮由元璟资本领投，清流资本、无限基金 SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A 轮由蚂蚁集团领投，拙朴投资跟投。资金用于物理直觉模型研发、具身数据基础设施建设、人才引入和场景验证。第一财经同日短讯与上述轮次和投资人一致。创始人李永露为上海交通大学人工智能学院副教授，团队曾开源 AlphaPose 等项目，并与蚂蚁灵波等联合发布跨本体泛化评测基准 GM-100。官网为 rhos.ai。两轮精确金额、估值、客户和收入均未披露。",
+    "metrics": [
+      {
+        "label": "融资（媒体首发，报道称公司完成）",
+        "value": "36氪硬氪 2026-11-30 首发：近期完成数亿元天使轮、Pre-A 轮两轮融资。天使轮由元璟资本领投，清流资本、无限基金 SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A 轮由蚂蚁集团领投，拙朴投资跟投。精确分轮金额和估值未披露。第一财经 11 月 30 日 13:43 短讯同样写明累计数亿元及上述投资人结构",
+        "source_type": "媒体报道",
+        "source_url": "https://www.36kr.com/p/4091817594960259"
+      }
+    ],
+    "why_it_works": "具身智能现在最贵的不是再做一个演示模型，而是持续、低成本地生产真正有用的数据。RhOS 选择先做数据基础设施和物理直觉，再用这些数据反训自己的基模，并把蚂蚁集团请到 Pre-A 的领投席，说明这条“先建具身互联网”的故事至少说服了一家有机器人业务的大厂。但它目前公开的仍是融资和研究履历，还没有可核对的数据产品销售额或产线客户。",
+    "takeaway": "蚂蚁领投加元璟领投的两轮数亿元，是窗口内中国物理 AI 新公司里投资人结构最完整的一条。精确金额、估值和经营数据都还空着，不能把“数据综合成本更低”或研究项目写成已经验证的生意。下一看数据产品是否定价售卖，以及与蚂蚁的合作是否进入真实机器人场景。",
+    "innovation_score": 4,
+    "business_score": 3,
+    "tags": [
+      "数亿元融资",
+      "物理AI",
+      "具身数据基础设施",
+      "蚂蚁集团",
+      "元璟资本"
+    ],
+    "website": "https://www.rhos.ai/",
+    "sources": [
+      "https://www.36kr.com/p/4091817594960259",
+      "https://www.yicai.com/news/103459805.html",
+      "https://www.rhos.ai/"
+    ],
+    "uncertain_points": "两轮各自的精确金额、估值和是否含老股均未披露，“数亿元”是合计口径。36氪标题出现“数据综合成本低于行业30%”的表述，正文以创始人介绍公司策略为主，该项对比未见独立第三方核验，本条不把它作为已核实指标。公司尚无公开的付费客户、数据产品定价或收入。硬氪为独家首发，第一财经短讯与其高度一致，交叉验证有限。"
+  },
+  {
+    "id": "ripik-ai-14m-series-b-industrial-vision",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "both",
+    "name": "Ripik.ai",
+    "one_liner": "YourStory、Inc42 等 11 月 30 日报道，印度工业视觉 AI 公司 Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮；公司称已有超 250 个部署、逾 40 家全球客户，并公布了 FY24 至 FY25 的营收",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Ripik.ai 总部位于德里首都圈，2022 年由前 McKinsey 副合伙人、IIT Delhi 与 IIM Calcutta 校友 Pinak Dattaray 创立，为钢铁、水泥、铝、电力等重过程工业提供多模态 Vision AI 智能体，对物料、设备和工艺做实时监测，并可回写至工厂已有的 SCADA、DCS、MES 系统。YourStory 2026-11-30 报道，公司完成 1400 万美元 B 轮，由 Gaja Capital 领投，老股东 Accel 与 Force Ventures 跟投；资金用于加强自有视觉模型、把平台延伸到数字孪生和机器人，并拓展印度及海外客户。Inc42 同日称，公司自称技术已在逾 40 家全球客户中完成超过 250 个部署，并称世界十大钢企中有六家、以及印度金属、采矿、水泥各行业前三名都在使用，但未披露客户名称。Inc42 还写明，公司称营收从 FY24 的 12.11 亿卢比增至 FY25 的 23.5 亿卢比，约增 94%，并另行给出 FY23 至 FY26 营收 CAGR 115%，但未公布对应各年数字。《经济时报》在提要中另称，该报此前援引知情人士称 FY26 营收约 50–60 亿卢比，该数字不是本次公司声明的一部分。官网为 ripik.ai。",
+    "metrics": [
+      {
+        "label": "融资（公司声明，媒体报道）",
+        "value": "YourStory、Inc42 均于 2026-11-30 报道：Ripik.ai 完成 1400 万美元（Inc42 称约 130 亿卢比）B 轮，Gaja Capital 领投，Accel 与 Force Ventures 跟投。《经济时报》亦写明 according to a company statement。估值未披露。此前 2022 年 9 月曾宣布由 Accel 与 Venture Highway 领投的 Pre-A",
+        "source_type": "媒体报道",
+        "source_url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
+      },
+      {
+        "label": "客户与营收（公司口径，媒体转述）",
+        "value": "Inc42 2026-11-30 称，公司声称已完成超过 250 个项目部署、服务逾 40 家全球客户，并称世界十大钢企中的六家以及印度金属、采矿、水泥各行业最大的三家均在使用，但未披露客户名称。同一报道称，公司称营收从 FY24 的 12.11 亿卢比增至 FY25 的 23.5 亿卢比；另报 FY23–FY26 营收 CAGR 115%，但未给出对应分年数字。《经济时报》提要中“FY26 营收 50–60 亿卢比”来自该报此前对知情人士的转述，不是本次公司声明，不能当作官方公布",
+        "source_type": "媒体报道",
+        "source_url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/"
+      }
+    ],
+    "why_it_works": "工厂里最贵的错误，往往发生在人眼看炉火、看传送带的那几秒。Ripik 把视觉智能体做成可以接到现有工控系统上的“常开眼睛”，先在钢铁、水泥这些已经能算清良率和能耗的行业里收钱，再用 B 轮把能力延伸到数字孪生和机器人。1400 万美元不是本窗口最大的数字，但客户部署和两年营收是少数能同时被写出来的商业信号。",
+    "takeaway": "在本窗口的海外应用案例里，Ripik 的经营数字相对完整：有 B 轮、有部署量、有 FY24/FY25 营收。但客户名单未披露，FY26 的 50–60 亿卢比只是《经济时报》对知情人士的转述，CAGR 与分年收入也不能完全对上。下一看是否出现具名客户或经审计的财务数字。",
+    "innovation_score": 3,
+    "business_score": 4,
+    "tags": [
+      "1400万美元B轮",
+      "工业视觉AI",
+      "工厂部署",
+      "Gaja Capital",
+      "印度"
+    ],
+    "website": "https://www.ripik.ai/",
+    "sources": [
+      "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
+      "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
+      "https://economictimes.indiatimes.com/tech/funding/physical-ai-startup-ripik-ai-raises-14-million-from-gaja-capital-accel-others/articleshow/136283738.cms"
+    ],
+    "uncertain_points": "估值未披露。250 个部署、40 家全球客户以及“十大钢企中的六家”均为公司口径，客户未具名，无法独立核实。FY24/FY25 营收为 Inc42 转述的公司自称，未见审计报表。FY23–FY26 的 115% CAGR 未提供分年收入，与 FY24/FY25 的约 94% 增速如何衔接不完整。《经济时报》提要中的 FY26 营收 50–60 亿卢比明确写的是此前援引知情人士，不得当作本次官方数字。"
+  },
+  {
+    "id": "vuon-10m-seed-data-agent-verification",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "profitable",
+    "name": "Vuon",
+    "one_liner": "由 Stripe 前工程师创办的 Vuon 于 11 月 30 日宣布完成 1000 万美元种子轮，由 Nat Friedman 与 Daniel Gross 领投，产品在数据智能体查询跑起来之前核对公司的指标定义",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Vuon 由前 Stripe 工程师 Will Bunting（CEO）和 Forest Fang（CTO）创办，定位为数据智能体的校验层：当公司内部的数据智能体写出 SQL 时，系统先对照数据团队认可的语义层、指标定义和权限规则进行检查，拦截错误的收入口径或过期客户名单，再把问题以类似 Sentry 的队列交给数据团队修复。PR Newswire 2026-11-30 12:00 ET 发布的公司新闻稿称，Vuon 完成 1000 万美元种子轮，由前 GitHub CEO Nat Friedman 与 Safe Superintelligence 联合创始人 Daniel Gross 领投，Shine Capital、Twine Ventures 以及 Vercel CEO Guillermo Rauch、Linear COO Cristina Cordova、Streamlit 创始人 Adrien Treuille 等参与。资金将用于扩充人才、销售体系和校验能力。Business Insider 同日报道称公司现有约 15–20 名员工，将用于扩大工程和 go-to-market 团队。官网为 vuon.ai。新闻稿和报道均未公布具名客户、ARR 或查询量的可审计数字。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "PR Newswire 上的公司新闻稿，日期为 2026-11-30，宣布 1000 万美元种子轮，由 Nat Friedman 与 Daniel Gross 领投，Shine Capital、Twine Ventures 及多名软件与 AI 公司高管参与。估值未披露",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/vuon-founded-by-stripe-alums-raises-10m-so-ai-agents-stop-getting-company-numbers-wrong-302952854.html"
+      }
+    ],
+    "why_it_works": "企业把数据智能体接进数仓之后，最大的摩擦不是模型不够聪明，而是“收入”“活跃用户”在每个团队嘴里不是同一个意思。Vuon 不做又一个聊天机器人，而是把语义层变成查询上的护栏，让数据团队能看见、拦下并修复智能体的系统性错误。Friedman 与 Gross 领投，说明投资人看重的是这个校验层能否成为数据智能体的默认基础设施。眼下还缺少可核对的客户规模。",
+    "takeaway": "1000 万美元种子轮和领投人是清楚的官方信号。客户、查询量和收入都还没有被写进新闻稿，不宜根据官网演示面板上的数字去推算使用规模。下一看是否出现具名客户或用量披露。",
+    "innovation_score": 3,
+    "business_score": 3,
+    "tags": [
+      "1000万美元种子轮",
+      "数据智能体",
+      "语义层校验",
+      "Nat Friedman",
+      "Stripe校友"
+    ],
+    "website": "https://vuon.ai",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/vuon-founded-by-stripe-alums-raises-10m-so-ai-agents-stop-getting-company-numbers-wrong-302952854.html",
+      "https://www.businessinsider.com/ex-stripe-engineers-vuon-raised-10-million-ai-agents-predictable-2026-11",
+      "https://vuon.ai/"
+    ],
+    "uncertain_points": "估值未披露。新闻稿和 Business Insider 均未给出具名客户、付费合同或 ARR。官网产品页上的查询量、准确率等数字看起来是产品界面演示，不能当作已核实的经营指标。Business Insider 的 15–20 名员工为报道估算区间。"
+  },
+  {
+    "id": "alike-5-5m-pre-seed-agent-swarm-coordination",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "innovative",
+    "name": "Alike",
+    "one_liner": "Alike 于 11 月 30 日宣布出隐身并完成 550 万美元预种子轮，Heartcore Capital 领投、a16z Speedrun 等参与；产品用“stigmergy”共享痕迹来协调大规模 AI 智能体，目前开放等待名单和测试，计划 2027 年一季度正式商用",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Alike 由牛津和 MIT 背景的研究者创立，CEO 为 Dr. Addi Haran Diman，CTO 为牛津大学副教授 Dr. Max Van Kleek，CCO 为 Danial Hussain，办公地在旧金山和伦敦。产品做一个机器可读写的共享环境，让团队已有的智能体把工作痕迹留在其中供其他智能体发现和复用，而不是靠人类在多个工具间复制上下文；公司称这一思路来自自然界的 stigmergy（如蚂蚁留下的轨迹）。官方通稿称支持 20 余种 agent harness，包括 Anthropic、OpenAI、Gemini、Cursor 等，并提供可审计轨迹与权限控制。WebWire 于 2026-11-30（Monday）发布的通稿称，公司当日出隐身并宣布 550 万美元预种子轮，资金来自 a16z Speedrun、Heartcore Capital、Leap4、Act One Ventures、Expedite Capital 和 Ventures Together；FinSMEs 同日报道写明由 Heartcore Capital 领投，上述机构参与，资金将用于扩大等待名单与测试、招聘以及算力，并计划 2027 年一季度正式商用。官网/产品入口为 alike.dev。通稿未披露付费客户、ARR 或实际在运行的智能体数量。",
+    "metrics": [
+      {
+        "label": "融资（官方通稿）",
+        "value": "WebWire 通稿日期为 Monday, November 30, 2026，宣布 550 万美元预种子轮，投资方包括 a16z Speedrun、Heartcore Capital、Leap4、Act One Ventures、Expedite Capital 和 Ventures Together。FinSMEs 同日报道写明本轮由 Heartcore Capital 领投。估值未披露",
+        "source_type": "官方公布",
+        "source_url": "https://www.webwire.com/ViewPressRel.asp?aId=364841"
+      },
+      {
+        "label": "产品阶段（官方通稿）",
+        "value": "通稿称公司当日开放等待名单和 beta；FinSMEs 写明计划 2027 年一季度 general availability。未见已公布的付费客户或收入",
+        "source_type": "官方公布",
+        "source_url": "https://www.finsmes.com/2026/11/alike-raises-5-5m-in-pre-seed-funding.html"
+      }
+    ],
+    "why_it_works": "智能体越来越多之后，瓶颈会从“再做一个更强的 agent”变成“如何让一群 agent 不要互相踩脚、也不要把上下文永远交给人来搬”。Alike 用共享痕迹代替即时对话，思路清楚，投资人也对口。但它目前还停留在等待名单和测试，550 万美元证明的是故事和团队，不是已经规模化的协作网络。",
+    "takeaway": "预种子轮和领投方可以核对，产品形态也有明确解释。商业化要到 2027 年一季度，不能把测试或外部转述中的智能体数量写成已核实指标。下一看正式商用时是否给出客户和用量。",
+    "innovation_score": 4,
+    "business_score": 2,
+    "tags": [
+      "550万美元预种子轮",
+      "智能体协作",
+      "stigmergy",
+      "Heartcore Capital",
+      "a16z Speedrun"
+    ],
+    "website": "https://alike.dev",
+    "sources": [
+      "https://www.webwire.com/ViewPressRel.asp?aId=364841",
+      "https://www.finsmes.com/2026/11/alike-raises-5-5m-in-pre-seed-funding.html"
+    ],
+    "uncertain_points": "估值未披露。产品仍为等待名单和 beta，2027 年一季度商用只是计划。部分社交和新闻摘要提到数万智能体协同或效率提升倍数，官方通稿中未见这些数字，本条不予采用。WebWire 通稿未直接写明领投方，Heartcore Capital 领投这一信息来自 FinSMEs 对通稿的整理。"
+  },
+  {
+    "id": "hardshell-5m-seed-enterprise-ai-data-security",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "profitable",
+    "name": "Hardshell",
+    "one_liner": "Hardshell 于 11 月 30 日在官网宣布完成 500 万美元种子轮，由 Moonshots Capital 与 Good Growth Capital 联合领投；公司称自 2 月预种子轮以来已交付首批付费客户",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Hardshell 总部位于弗吉尼亚州夏洛茨维尔，2025 年由 Dr. Hunter Moore 与 Andrew Schoka（CEO）创办，两人曾在弗吉尼亚大学工程学院兼任讲师。产品做企业 AI 的数据层安全，使公司能在不交出内部数据控制权的前提下，把敏感或受监管数据用于 Claude、ChatGPT 等第三方企业 AI 平台，强调模型无关、贯穿 AI 开发生命周期。官网 2026-11-30 新闻称，公司完成 500 万美元种子轮，由 Moonshots Capital 与 Good Growth Capital 联合领投，VTC Ventures、CAV Angels、Front Porch Venture Partners、Blu Ventures 以及其他现有投资人和天使参与。资金将用于加速在高信任行业的交付。同一篇文章称，自 2 月宣布预种子轮以来，公司已向首批商业客户交付，并入选 TechCrunch Startup Battlefield 200，还获得 2026 Virginia Cup 等比赛奖项。未披露客户名称、合同额或 ARR。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "Hardshell 官网 2026-11-30 宣布完成 500 万美元种子轮，Moonshots Capital 与 Good Growth Capital 联合领投，VTC Ventures、CAV Angels、Front Porch Venture Partners、Blu Ventures 及其他现有投资人和天使参与。估值未披露",
+        "source_type": "官方公布",
+        "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round"
+      },
+      {
+        "label": "客户进展（官方公布）",
+        "value": "同一篇官网新闻称，自 2 月宣布预种子轮以来，公司已向 first commercial customers 交付。客户名称、数量、是否持续付费以及收入均未披露",
+        "source_type": "官方公布",
+        "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round"
+      }
+    ],
+    "why_it_works": "企业不是不想用 Claude 或 ChatGPT，而是不敢把最敏感的数据送出去。Hardshell 把安全做在数据层而不是模型层，让“能用”和“能合规”可以同时成立，这解释了它为什么能在预种子之后很快走到首批商业客户，并再融到 500 万美元。缺的是客户规模和留存，还不能判断这是不是一门已经跑起来的安全生意。",
+    "takeaway": "官方种子轮和“已向首批商业客户交付”写得很清楚，适合作为早期 AI 安全应用收录。客户未具名，也没有 ARR，500 万美元不能外推成收入。下一看是否出现行业标杆客户或用量披露。",
+    "innovation_score": 3,
+    "business_score": 3,
+    "tags": [
+      "500万美元种子轮",
+      "企业AI安全",
+      "数据层",
+      "Moonshots Capital",
+      "首批商业客户"
+    ],
+    "website": "https://hardshell.ai",
+    "sources": [
+      "https://hardshell.ai/posts/hardshell-raises-5m-seed-round"
+    ],
+    "uncertain_points": "本条目前主要依赖公司官网一篇新闻，尚未找到同期独立媒体的完整核对稿。估值、客户名称、客户数量和收入均未披露。“首批商业客户”是公司自我陈述，是否已产生经常性收入无法核实。预种子轮的金额也未在本篇新闻中重述。"
+  },
+  {
+    "id": "caelus-space-3m-pre-seed-satellite-structural-ai",
+    "date_collected": "2026-12-01",
+    "status": "new",
+    "type": "both",
+    "name": "Caelus Space",
+    "one_liner": "TechCrunch 11 月 30 日报道，以色列公司 Caelus Space 在自力更生约一年后完成 300 万美元预种子轮，投资方为 Verdict Capital；创始人向记者称已有三家付费客户，其中包括一家大型保险公司和一家再保险公司",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Caelus Space 由曾在以色列军方用 AI 和计算机视觉分析无人机与卫星图像的 Amit Hellman 与 Dror Sharf 于约一年前创办，用自有模型从卫星图像中测量岩石、土壤和人工结构的微小位移，为保险公司和基础设施业主远程评估建筑、桥梁和道路的早期失稳风险。TechCrunch 2026-11-30 6:23 AM PST 报道，公司在自力更生约一年后完成 300 万美元预种子轮，由今年成立的 Verdict Capital 单独投资；该机构由前 General Catalyst 合伙人 Niko Bonatsos 与企业家 Michael Fertik 共同创办。Hellman 对 TechCrunch 称，公司已有三家付费客户，其中包括一家大型保险公司和一家再保险公司；客户只需提供地址。公司还称测量精度可达 2 毫米，并做了对 2021 年佛罗里达 Surfside 公寓倒塌和旧金山 Millennium Tower 沉降的回溯分析，但报道写明这些发现基于事后分析，而非事发前做出的预测。公司目前使用现有卫星约每六天一次的数据，并计划未来发射自有传感器。官网为 caelus.space。客户名称和收入未披露。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道）",
+        "value": "TechCrunch 2026-11-30 报道：在自力更生约一年后完成 300 万美元预种子轮，Verdict Capital 为 sole investor。估值未披露。本运行未找到单独的公司新闻稿，金额以该报道为准",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+      },
+      {
+        "label": "付费客户（创始人向媒体自述）",
+        "value": "创始人 Amit Hellman 对 TechCrunch 称，公司已经拥有 three paying customers，including a major insurance carrier and a reinsurer。客户名称、合同额和 ARR 未披露",
+        "source_type": "创始人自述",
+        "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+      }
+    ],
+    "why_it_works": "保险和基建巡检一直贵在“人要到现场”。Caelus 把输入简化到一个地址，用卫星位移和失稳模式库去做组合风险评估，让承保和路网维护可以先远程筛一遍。三家付费客户——而且还落在保险和再保——说明这个切口已经有人愿意付钱。回溯案例只能当能力展示，不能当成已经在灾难前预测成功的证据。",
+    "takeaway": "300 万美元和三家付费客户是清楚的早期商业信号，场景也具体。但目前几乎只依赖一篇 TechCrunch，客户未具名，精度和回溯分析都是公司口径。下一看是否出现第二家媒体或具名保险人，以及自有卫星计划是否真正启动。",
+    "innovation_score": 4,
+    "business_score": 3,
+    "tags": [
+      "300万美元预种子轮",
+      "卫星遥感",
+      "结构风险预测",
+      "保险科技",
+      "Verdict Capital"
+    ],
+    "website": "https://caelus.space/",
+    "sources": [
+      "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "https://caelus.space/"
+    ],
+    "uncertain_points": "本条融资和客户信息目前主要来自一篇 TechCrunch，未见公司单独新闻稿交叉。三家付费客户未具名，金额和是否经常性订阅未知。2 毫米精度以及针对 Surfside、Millennium Tower 的分析均为公司声称，且报道已写明属于回溯而非事前预测。自有卫星仍是下一阶段计划。"
+  },
+  {
+    "id": "worldx-50m-cny-angel-world-model",
+    "date_collected": "2026-12-01",
+    "status": "update",
+    "type": "both",
+    "name": "WorldX（无限认知）",
+    "one_liner": "36氪 11 月 30 日报道称，WorldX（无限认知）完成近亿元种子轮，英诺科创基金领投，梅花创投、驰星创投跟投；此前 11 月 25 日多家媒体写的是 5000 万元天使轮，金额口径出现明显上修，产品仍计划 2027 年一季度上线",
+    "category": "设计创意",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "WorldX（无限认知）做物理原生世界模型，主张把空间、物理、状态和反馈等信息一并提供给模型，以降低对堆模型和堆算力的依赖，并把能力拆成创造世界、进入世界、改变世界三级。首款产品仍规划面向专业影视创作者，计划 2027 年一季度上线并探索按月订阅，同时把工业产线、消防、矿山等难以真机试错的场景作为后续方向，公司表示不直接做机器人本体。2026-11-30 的日报已按 11 月 25 日媒体报道补录 5000 万元天使轮，英诺基金领投、梅花创投等跟投。36氪 2026-11-30 17:01 的报道改写为：近日完成近亿元种子轮，英诺科创基金领投，梅花创投、驰星创投跟投，并介绍公司成立于 2026 年 6 月，创始人为李威，联合创始人兼 CTO 为吴思泽，联合创始人还有杨帅。领投方与此前报道一致，金额从 5000 万元上修为近亿元，并新列出驰星创投。本条按同一 id 做重大进展更新。估值、官网、公开客户和收入仍未见。",
+    "metrics": [
+      {
+        "label": "融资金额口径更新（媒体报道）",
+        "value": "36氪 2026-11-30 17:01 报道：近日完成近亿元种子轮，英诺科创基金领投，梅花创投、驰星创投跟投。此前 11 月 25 日 ITBear 等报道为 5000 万元天使轮、英诺基金领投、梅花创投等跟投。领投方一致，金额和轮次名称不同，驰星创投为新写出的跟投方。估值仍未披露。目前无法从公开材料确认这是同一轮追加关闭，还是对原金额的更正",
+        "source_type": "媒体报道",
+        "source_url": "https://www.36kr.com/p/4092021200206215"
+      },
+      {
+        "label": "产品进度（仍为计划）",
+        "value": "此前报道中，创始团队称首款影视向产品计划 2027 年一季度推出，探索按月订阅；36氪 11 月 30 日稿着重技术路径和演示，仍未写出已经上线的产品、公开客户或收入",
+        "source_type": "媒体报道",
+        "source_url": "https://www.36kr.com/p/4092021200206215"
+      }
+    ],
+    "why_it_works": "世界模型赛道降温之后，WorldX 仍想用“把信息给足、用今天的算力做世界”来说服专业创作者和产业伙伴。如果 36氪的近亿元成立，它可动用的资金会明显高于此前补录的 5000 万元，对把 2027 年一季度的第一款产品做出来更有意义。但金额口径冲突本身也说明，这一轮还缺乏一份可以逐字核对的官方公告。",
+    "takeaway": "这是对 11 月 30 日已收录条目的更新，不是一家新公司。关键变化是媒体把金额从 5000 万元写成近亿元，并补出驰星创投。在公司官方说明之前，不宜只采用新数字而抹掉旧报道。产品、客户和官网情况没有实质进展。",
+    "innovation_score": 4,
+    "business_score": 2,
+    "tags": [
+      "近亿元种子轮",
+      "金额口径更新",
+      "世界模型",
+      "英诺科创基金",
+      "无限认知"
+    ],
+    "website": "",
+    "sources": [
+      "https://www.36kr.com/p/4092021200206215",
+      "https://www.itbear.com.cn/html/2026-11/1602183.html",
+      "https://www.163.com/dy/article/LCR8312E05564B6E.html"
+    ],
+    "uncertain_points": "11 月 25 日报道为 5000 万元天使轮，11 月 30 日 36氪为近亿元种子轮，两者差了一倍左右，公开材料无法判断是追加关闭、统计口径变化还是更正。公司仍未见独立官网或官方新闻稿，金额都以媒体转述为准。估值未披露。首款产品上线时间和订阅模式仍是计划，未见公开客户。36氪稿中的现场演示未经第三方评测。"
+  }
+]
