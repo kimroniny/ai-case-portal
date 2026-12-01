@@ -1,0 +1,489 @@
+[
+  {
+    "id": "eon-250m-series-e-7b-ai-data-protection",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "profitable",
+    "name": "Eon",
+    "one_liner": "Eon 联合创始人兼 CEO 于 12 月 1 日宣布完成 2.50 亿美元新融资、估值 70 亿美元，由 Georgian 领投；其自述自一年前 40 亿美元估值那轮以来 ARR 增长了 10 倍，但未公布绝对收入数字",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Eon 由前 AWS 灾难恢复与迁移服务负责人 Ofir Ehrlich、Gonen Stein 和 Ron Kimchi 于 2024 年创立，总部现位于纽约，公司起步于以色列。三人此前创办的 CloudEndure 在 2019 年被亚马逊收购。Eon 做云数据备份、恢复与安全，并把已分类、已索引的备份数据变成可供企业 AI 与智能体使用的数据底座；产品包括用于在隔离环境中测试智能体的 Era，以及面向实时数据的 Yukon。CEO 于 2026-12-01 15:59 UTC 在 X 上宣布新一轮 2.50 亿美元融资、估值 70 亿美元，由 Georgian 领投，Sequoia Capital、Lightspeed Venture Partners、Swish Ventures、Greenoaks、Elad Gil 及现有投资人参与。Axios 同日将其写成 Series E、投后估值 70 亿美元。公司一年前曾完成由 Georgian 领投、规模 3 亿美元、估值 40 亿美元的一轮融资。本运行在 Eon 新闻中心看到“Eon Raises $250M”条目，但未能打开独立新闻稿页面，故以创始人公告和主流媒体交叉为准。",
+    "metrics": [
+      {
+        "label": "融资与估值（创始人宣布，主流媒体交叉）",
+        "value": "联合创始人兼 CEO Ofir Ehrlich 2026-12-01 在 X 发文：Today, we're announcing $250M in new funding at a $7B valuation，并写明本轮由 Georgian 领投，Sequoia、Lightspeed、Swish Ventures、Greenoaks、Elad Gil 及现有投资人参与。Axios 同日写成 raised $250 million in Series E funding led by existing investor Georgian at a $7 billion post-money valuation。金额和估值为创始人宣布、Axios 等媒体确认；官方独立新闻稿页面本运行未找到",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/OfirEhrlich/status/2127794757376065934"
+      },
+      {
+        "label": "收入增长（创始人自述，未公布绝对数字）",
+        "value": "Ehrlich 在同一条公告中写：We've grown ARR 10x since we raised at a $4B valuation a year ago，未给出 ARR 或收入的绝对金额。Fortune 2026-12-01 称公司告诉该刊，预计 2026 全年营收将超过 2025 全年营收的 10 倍，这是对财年收入的展望，与“自上一轮以来 ARR 已增长 10 倍”不是同一口径",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/OfirEhrlich/status/2127794757376065934"
+      },
+      {
+        "label": "客户规模（媒体转述公司口径，数字不一致）",
+        "value": "TechCrunch 2026-12-01 称公司表示去年推出首款产品，already has 500 companies using it。Fortune 同日称 Eon says it serves more than 100 enterprises，并点名 SoFi（恢复时间从一天降至五分钟以内）和 AlphaSense。两个数字口径不同，均未见官方列表，不能合并成单一客户数",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+      }
+    ],
+    "why_it_works": "企业开始把智能体放进生产系统，备份和回滚就从灾备功能变成了 AI 落地的安全阀。Eon 把同一套已治理的云备份数据，同时做成恢复工具和智能体可用的数据层，既回答“出事了怎么回到过去”，也回答“智能体去哪找靠谱的企业数据”。创始团队把 CloudEndure 卖给亚马逊的履历，让 Georgian 能在一年内把估值从 40 亿带到 70 亿美元。对观察站来说，这条的分量在估值、领投方和创始人亲自宣布的 10 倍 ARR 增长，不在已经公开的收入绝对数——那个数字今天仍然没有出现。",
+    "takeaway": "这是本窗口金额和估值最大、且有创始人公告与 Axios、TechCrunch、Fortune 交叉的一条。必须把增长口径写清楚：CEO 说的是自一年前那轮以来 ARR 已增长 10 倍，Fortune 写的是 2026 全年营收展望超过 2025 年的 10 倍，两者都不能换算成具体美元收入。客户数上，TechCrunch 的 500 家公司与 Fortune 的 100 余家企业并不一致，引用时要分开写。下一看是否出现官方新闻稿、经审计或可复核的 ARR，以及 SoFi、AlphaSense 之外是否有更多具名客户。",
+    "innovation_score": 4,
+    "business_score": 5,
+    "tags": [
+      "2.5亿美元融资",
+      "估值70亿美元",
+      "云数据保护",
+      "智能体回滚",
+      "Georgian"
+    ],
+    "website": "https://www.eon.io",
+    "sources": [
+      "https://x.com/OfirEhrlich/status/2127794757376065934",
+      "https://www.axios.com/2026/12/01/eon-cloud-ai-georgian",
+      "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "https://www.fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/"
+    ],
+    "uncertain_points": "本运行在 Eon 新闻中心看到融资条目，但未能打开独立官方新闻稿，收录以创始人 X 公告和主流媒体为准。ARR 10 倍为创始人自述，未公布起始值和当前绝对数字；Fortune 的 2026 全年营收“将超过 2025 年 10 倍”是展望，不能与 ARR 已增长 10 倍混写成同一事实。TechCrunch 的 500 家公司与 Fortune 的 100 余家企业客户数不一致。CloudEndure 被亚马逊收购的金额，TechCrunch 写约 2 亿美元，Fortune 写约 2.5 亿美元，本条不采用其中任一数字。"
+  },
+  {
+    "id": "aries-global-500m-gc-cvf-ai-rollup",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "profitable",
+    "name": "Aries Global",
+    "one_liner": "伦敦 AI 转型平台 Aries Global 于 12 月 1 日宣布获得 General Catalyst Customer Value Fund 领投的 5 亿美元成长融资，用于收购和加速 AI 改造；官网称已有 400 余名员工和超过 6000 名客户",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Aries Global 总部位于伦敦，在纽约和柏林设有办公室，由前 L Catterton 合伙人 Michael Mitterlehner 与前 Snowflake 欧洲业务创始人、Atomico 合伙人 Thibaut Ceyrolle 于 2024 年创立。公司收购面向公共部门、金融服务和医疗的关键 B2B 技术企业，长期持有，再用自有操作系统 AriesOne 和派驻工程师把产品改造成智能体化应用。官网 2026-12-01 新闻稿宣布获得由 General Catalyst Customer Value Fund 领投的 5 亿美元融资，用于新收购和加速集团内的 AI 部署；并称两年内已发展到 400 余名员工、超过 6000 名客户。TechCrunch 同日将其写成 nondilutive growth financing，并引述 Mitterlehner 称已收购 10 家以上公司（包括法国安全软件公司 IS Decisions），标的年经常收入多在 1500 万至 2000 万美元，且正在洽谈收购一家 ARR 达 2.50 亿美元的公司。官网新闻稿未使用“非稀释”字样，也未公布集团合计收入或单笔收购对价。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "Aries 官网新闻稿 2026-12-01 宣布：today announced $500 million in financing led by General Catalyst’s Customer Value Fund，用于新收购和加速集团公司的 AI 部署。TechCrunch 同日写成 raised $500 million in nondilutive growth financing from General Catalyst’s Customer Value Fund。5 亿美元和领投方来自官方；“非稀释”为 TechCrunch 的定性，官网未使用该词。估值未披露",
+        "source_type": "官方公布",
+        "source_url": "https://www.aries.global/newsroom/aries-global-general-catalyst"
+      },
+      {
+        "label": "团队与客户（官方公布）",
+        "value": "官网新闻稿称，自首次收购以来的两年内，Aries 已成长为 400 余名员工、在 EMEA 和北美拥有超过 6000 名客户，聚焦医疗、公共部门和金融服务等垂直领域。这是集团合并口径，不是单一产品的付费用户数",
+        "source_type": "官方公布",
+        "source_url": "https://www.aries.global/newsroom/aries-global-general-catalyst"
+      },
+      {
+        "label": "收购组合与标的规模（创始人向媒体表述）",
+        "value": "TechCrunch 引述 Mitterlehner：迄今已收购 10 家以上企业，包括有 26 年历史的法国安全与访问管理软件公司 IS Decisions；目前收购对象的年经常收入多在 1500 万至 2000 万美元；并称正在洽谈收购一家 ARR 为 2.50 亿美元的公司。后一项仍是在谈，不能写成已经完成。集团合计 ARR 和各标的对价未披露",
+        "source_type": "创始人自述",
+        "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+      }
+    ],
+    "why_it_works": "Aries 赌的不是再做一个新的企业 AI 应用，而是买下已经拥有客户关系的老软件公司，再用 AriesOne 和派驻工程师把增长做出来。这个模式更像长期持有的产业滚雪球，而不是典型风险投资支持的单一产品公司。General Catalyst 的 Customer Value Fund 按收入分成提供收购弹药，让它能从一千多万美元 ARR 的标的，张口去谈更大的收购。对观察站而言，5 亿美元和 6000 名客户说明故事已经走到规模化收购阶段，但集团到底因此增收了多少，官网并没有给出一张合并利润表。",
+    "takeaway": "这是本窗口对外宣布金额最大的一笔资金，而且有官网新闻稿和 TechCrunch 交叉。边界在于：这是成长融资而非传统股权轮，官网没有写“非稀释”，也没有公布估值和集团收入；2.50 亿美元 ARR 的收购只是在谈。不能把 5 亿美元直接理解成已完成的股权融资，更不能把在谈标的写成已经收入囊中。下一看是否出现具名的大型交割，以及 AriesOne 是否被独立验证为收入增长的原因。",
+    "innovation_score": 3,
+    "business_score": 4,
+    "tags": [
+      "5亿美元成长融资",
+      "AI收购整合",
+      "General Catalyst",
+      "AriesOne",
+      "6000余名客户"
+    ],
+    "website": "https://www.aries.global",
+    "sources": [
+      "https://www.aries.global/newsroom/aries-global-general-catalyst",
+      "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    ],
+    "uncertain_points": "官网写的是 financing led by General Catalyst’s Customer Value Fund，并未使用 nondilutive；该定性仅见于 TechCrunch，收录时需分开表述。估值、集团合计收入或 ARR、单笔收购对价均未披露。创始人所称 10 家以上收购、标的 1500 万至 2000 万美元 ARR，以及正在洽谈的 2.50 亿美元 ARR 标的，均未见交割公告或财务文件。6000 名客户是集团合并口径，可能包含被收购公司的原有客户，不能理解为 Aries 自建产品在两年内获取的新客。"
+  },
+  {
+    "id": "augment-100m-series-b-supply-chain-augie",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "Augment",
+    "one_liner": "供应链智能体公司 Augment 于 12 月 1 日宣布完成由 Generation Investment Management 领投的 1 亿美元 B 轮，累计融资 2.10 亿美元；官网称 2026 年收入增长 20 倍，并点名 AWG、Watsco、ABC Supply 等客户",
+    "category": "电商零售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Augment 做面向批发分销和物流的智能体同事 Augie，处理询价、下单、承运商沟通、异常跟踪和回单收取等协调工作。创始人兼 CEO Harish Abbott 曾参与搭建亚马逊履约网络，并联合创办 Deliverr。公司官网博客 2026-12-01 宣布完成 1 亿美元 B 轮，由 Generation Investment Management 领投，Redpoint Ventures、8VC、Shopify Ventures、Autotech Ventures 以及由 Cox Enterprises 支持的 Socium Ventures 跟投，累计融资 2.10 亿美元。Abbott 在同一篇文章中写，2026 年收入增长 20 倍，并称 Augie 有望在年内为操作人员节省超过 150 万小时。具名分销客户包括 Associated Wholesale Grocers（AWG）、Watsco 和 ABC Supply，文中称这些客户合计代表 1600 亿美元营收；物流客户包括 Arrive Logistics、Echo Global Logistics、Werner Enterprises、Penske Logistics 和 Schneider National，文中称其管理的货运规模合计 1000 亿美元。这些是客户自身的经营规模，不是 Augment 的收入。公司还列举 Ewing Outdoor Supply 报价时间缩短 80% 等案例，均为公司口径。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "Augment 官网博客 2026-12-01 由 CEO Harish Abbott 宣布：raised a $100M Series B led by Generation Investment Management，bringing our total funding to $210M。现有投资人 Redpoint、8VC、Shopify Ventures、Autotech Ventures 和 Socium Ventures 跟投。本轮精确投前/投后估值未披露",
+        "source_type": "官方公布",
+        "source_url": "https://www.goaugment.com/blog/augment-100m-series-b"
+      },
+      {
+        "label": "收入与客户（官方公布，增长无基数）",
+        "value": "同一篇文章标题和正文写 as our revenue grows 20x in 2026，未给出 2025 年或当前收入的绝对数字。文中点名 AWG、Watsco、ABC Supply 等分销客户“represent $160B in revenue”，以及 Arrive、Echo、Werner、Penske、Schneider 等物流客户“represent $100B in freight under management”，这是客户自身规模，不是 Augment 的收入。Augie is on pace to return more than 1.5 million hours to operators this year，亦为公司展望",
+        "source_type": "官方公布",
+        "source_url": "https://www.goaugment.com/blog/augment-100m-series-b"
+      }
+    ],
+    "why_it_works": "供应链里真正耗时的不是再做一个看板，而是电话、邮件和门户之间的协调税。Augment 把场景收窄到分销和物流，让 Augie 去跑询价、下单和异常，并且愿意在融资稿里点出 AWG、Watsco、Werner 这些具名客户。对观察站来说，1 亿美元 B 轮和具名客户清单比“收入增长 20 倍”更可核对——后者没有基数，不能直接换算成公司已经做到的年收入。",
+    "takeaway": "这是本窗口里客户名单最完整的一条应用侧融资：官网宣布 1 亿美元 B 轮，累计 2.10 亿美元，并点名多家分销和物流客户。引用时必须把 1600 亿美元和 1000 亿美元写成客户自身规模，而不是 Augment 的收入；20 倍增长和 150 万小时都没有可复核的基数或审计口径。下一看是否出现 ARR 绝对数字，以及这些具名客户是否披露合同规模。",
+    "innovation_score": 3,
+    "business_score": 4,
+    "tags": [
+      "1亿美元B轮",
+      "供应链智能体",
+      "Augie",
+      "Generation",
+      "具名客户"
+    ],
+    "website": "https://www.goaugment.com",
+    "sources": [
+      "https://www.goaugment.com/blog/augment-100m-series-b",
+      "https://distributionstrategy.com/2026/12/augment-raises-100-million-names-awg-watsco-and-abc-supply-among-customers/"
+    ],
+    "uncertain_points": "“2026 年收入增长 20 倍”为官网表述，未给出起始收入、统计区间是已实现还是年度展望，也不能据此倒推当前 ARR。150 万小时是 on pace 的展望。1600 亿美元营收和 1000 亿美元货运管理规模均指客户公司或货盘规模，与 Augment 收入无关。本轮估值未披露。"
+  },
+  {
+    "id": "tacit-93-5m-silent-speech-headphones",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "Tacit",
+    "one_liner": "斯坦福神经科学背景的 Tacit 于 12 月 1 日宣布出隐身，并推出可通过默读口型控制电脑和 AI 的 Founder Edition 耳机；新闻稿称累计融资 9350 万美元，美国预订 99 美元定金，预计 2027 年秋季开始发货",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Tacit 由在斯坦福获得神经科学博士学位的 Tyler Benster 和 Guy Wilson 于 2023 年创立，做非侵入式“无声语音”接口：耳机耳罩内的无线电波传感器读取唇、舌、下颌在默读时的细微动作，再实时转成文字、合成语音或指令。PR Newswire 2026-12-01 新闻稿称公司 today emerged from stealth with $93.5 million in funding，并发布首款产品 Tacit Founder Edition 耳机。投资方包括 Khosla Ventures、General Catalyst、Celesta Capital、Greylock Partners、N47、KdT Ventures、Indicator Ventures、Obvious Ventures 和 California Innovation Fund；战略投资方包括 Amazon Alexa Fund、Arm、In-Q-Tel、Qualcomm Ventures 和 Samsung NEXT。新闻稿称公司已采集超过 8 万小时语音数据，封闭 alpha 用户已在用它写消息、向 AI 助手发指令和写代码，并正在向数百名用户放出封闭 beta。美国用户即日起可以 99 美元可退还定金预订，公司预计 2027 年秋季开始发货。9350 万美元写的是已筹集资金总额，新闻稿并未把它写成刚刚关闭的单一轮次及领投方。",
+    "metrics": [
+      {
+        "label": "累计融资（官方公布）",
+        "value": "PR Newswire 2026-12-01 新闻稿（05:00 ET）写明：today emerged from stealth with $93.5 million in funding，并列出上述财务与战略投资人。稿件使用的是累计已筹集资金的表述，没有写明这是单独哪一轮、领投方是谁、本轮新增加了多少，也没有披露估值",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
+      },
+      {
+        "label": "产品与商业化进度（官方公布）",
+        "value": "新闻稿称已采集 over 80,000 hours of speech data from thousands of people；封闭 alpha 用户已在使用；现向数百名用户放出封闭 beta。美国用户可以在 tacit.ai/reserve 以 99 美元可退还定金预订 Founder Edition，公司 expects to begin shipping Fall 2027。发货仍在一年以后，目前没有公开的销售收入或付费用户数",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
+      }
+    ],
+    "why_it_works": "语音正在变成人和 AI 打交道的默认方式，但当众开口并不总是合适。Tacit 把赌注押在“默读口型”这种人人都会的动作上，又把它做成耳机这种已经有人愿意戴的形态，而不是脑机植入。9350 万美元的投资人名单里既有 Khosla、General Catalyst，也有 Alexa Fund、Arm 和 Qualcomm，说明资本把它看成下一代可穿戴交互，而不是实验室演示。不过产品要到 2027 年秋天才计划发货，今天的故事仍是出隐身和预订，不是已经验证的消费电子收入。",
+    "takeaway": "这是本窗口形态最新的一条硬件交互案例：官网级新闻稿宣布出隐身、发布耳机并给出累计融资。必须把 9350 万美元读成已筹集总额，而不是刚刚关闭的单轮；99 美元只是可退还定金，发货要到 2027 年秋季。不能把预订写成销量，也不能把累计融资写成单轮金额。下一看 FCC 等认证、发货是否按期，以及封闭 beta 能否转成可统计的付费预售。",
+    "innovation_score": 5,
+    "business_score": 3,
+    "tags": [
+      "累计融资9350万美元",
+      "无声语音",
+      "出隐身",
+      "可穿戴",
+      "2027年发货"
+    ],
+    "website": "https://tacit.ai",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
+    ],
+    "uncertain_points": "9350 万美元是新闻稿中的累计融资，不是带有明确领投方和估值的单一新轮。投资人名单未区分哪些是本轮新进、哪些是既有股东。产品预计 2027 年秋季发货，尚需监管许可等前置条件，新闻稿提到期待 FCC 批准的表述见部分媒体转述，预订能否转成销量、售价和毛利均未公开。8 万小时数据和封闭 beta 规模为公司口径。"
+  },
+  {
+    "id": "kernel-60m-series-b-600m-agent-browsers",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "KERNEL",
+    "one_liner": "为 AI 智能体提供云端浏览器与身份、登录、支付层的 KERNEL 于 12 月 1 日宣布完成 Lightspeed 领投的 6000 万美元 B 轮，估值 6 亿美元，累计融资 8200 万美元；官网称已为 4000 多家公司创建超过 2 亿个浏览器，ARR 自 1 月以来环比增长 50%",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "KERNEL 由 Catherine Jue 和 Rafael Garcia 创立，做给 AI 智能体用的云端 Chromium 浏览器基础设施，并补上网站能够信任智能体的身份、登录和支付层。浏览器可在 30 毫秒内启动，会话可直播、交接或回放；智能体请求可被签名，登录密钥不进入模型，支付侧与 Stripe、Adyen、Visa、Shopify 等集成。官网博客 2026-12-01 宣布完成 6000 万美元 B 轮，由 Lightspeed Venture Partners 领投，估值为 6 亿美元，Accel、Y Combinator、refract.vc、Relational Capital 以及一批天使投资人参与，累计融资 8200 万美元。文章称已为包括 Town、Exa、Vanta、Middesk、Vercel、Cash App、Framer 和 Vayo 在内的 4000 多家公司创建超过 2 亿个浏览器，并写明 ARR has grown 50% month over month since January，但没有给出 ARR 的绝对数字。KERNEL 称产品开源，并与 Anthropic、OpenAI 的计算机使用模型以及 Cloudflare、Akamai、Vercel 等协作。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方公布）",
+        "value": "KERNEL 官网博客 2026-12-01 宣布：raised a $60 million series b led by lightspeed venture partners at a $600 million valuation，累计融资 8200 万美元。参与方包括 Accel、Y Combinator、refract.vc、Relational Capital 及多名天使",
+        "source_type": "官方公布",
+        "source_url": "https://www.kernel.sh/blog/series-b-announcement"
+      },
+      {
+        "label": "使用量与收入增速（官方公布，ARR 无绝对数）",
+        "value": "同一篇文章称：KERNEL has created more than 200 million browsers for more than 4,000 companies，并点名 Town、Exa、Vanta、Middesk、Vercel、Cash App、Framer、Vayo。同时写 arr has grown 50% month over month since january，未给出 1 月或当前的 ARR 绝对数字，因而无法把增速换算成收入规模",
+        "source_type": "官方公布",
+        "source_url": "https://www.kernel.sh/blog/series-b-announcement"
+      }
+    ],
+    "why_it_works": "智能体要替人预约、下单、登录后台，最后都要落在为人类设计的网页上。KERNEL 先把浏览器做成可规模化的基础设施，再补上网站需要的身份、登录和支付信任，等于同时卖给智能体开发者和网站两侧。2 亿次浏览器和一串具名客户，说明这个层已经不只是演示；但 50% 的月环比 ARR 增长没有基数，今天还不能把它读成已经很大的经常性收入。",
+    "takeaway": "这是本窗口里智能体基础设施中证据最完整的一条：官方写明 6000 万美元、6 亿美元估值，以及 4000 多家公司和具名客户。引用 50% 月环比时必须注明没有绝对 ARR。下一看是否披露收入规模，以及网站侧的身份与支付层是否成为独立收费能力。",
+    "innovation_score": 4,
+    "business_score": 4,
+    "tags": [
+      "6000万美元B轮",
+      "估值6亿美元",
+      "智能体浏览器",
+      "Lightspeed",
+      "4000余家公司"
+    ],
+    "website": "https://www.kernel.sh",
+    "sources": [
+      "https://www.kernel.sh/blog/series-b-announcement",
+      "https://www.businesswire.com/news/home/20261201371001/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet"
+    ],
+    "uncertain_points": "ARR 自 1 月以来环比增长 50% 为官网表述，未给出起始值、当前值和是否包含非经常项目，不能据此估算收入规模。2 亿个浏览器是创建次数，不是付费席位或去重客户数。估值 6 亿美元未写明是投前还是投后，文中按常见写法视为本轮对应估值，但仍不精确。"
+  },
+  {
+    "id": "sunrise-robotics-40m-series-a-factory-cells",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "Sunrise Robotics",
+    "one_liner": "斯洛文尼亚工业机器人公司 Sunrise Robotics 于 12 月 1 日宣布完成由 Atomico 领投的 4000 万美元 A 轮，资金为股权加债务；领投方称其工作单元已在客户产线运行 18 个月，单单元每天处理超过 1000 个零件",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Sunrise Robotics 由 Tomaž Štolfa、Marko Thaler 和 Joe Perrott 于 2023 年在卢布尔雅那创立，做面向多品种、小批量制造的 AI 工业机器人工作单元：标准双臂单元先在客户产线的仿真副本里训练，再部署到车间，用于抓取摆放、上下料等任务。Atomico 2026-12-01 宣布领投 4000 万美元 A 轮，老股东 Plural、Seedcamp、Tapestry 跟投，新投资者包括 Speedinvest、捷豹路虎的 InMotion Ventures，以及 Balnord、Faber、Heliad，天使投资人包括 Hugging Face 联合创始人 Thomas Wolf 和 Bolt 创始人 Markus Villig。Tech.eu 同日称本轮是股权与债务的组合，公司约有 60 名员工。Atomico 称，Sunrise 的单元已在客户生产环境运行 18 个月，单个单元每天处理超过 1000 个零件；仿真部署可比传统自动化快最多 10 倍；在一个实际单元上，仅通过软件参数调整就把节拍从每小时 72 件提高到 90 件。估值、股权与债务的拆分，以及客户名称和收入均未披露。",
+    "metrics": [
+      {
+        "label": "融资（领投方与媒体交叉）",
+        "value": "Atomico 2026-12-01 文章宣布 leading Sunrise's $40m Series A，并列出上述跟投与天使。Tech.eu 同日写明 The funding round was a mix of equity and debt，公司 employs 60 people。估值以及股权、债务各自金额未披露",
+        "source_type": "官方公布",
+        "source_url": "https://atomico.com/insights/our-investment-in-sunrise-robotics-building-intelligent-robots-for-the-factory-floor"
+      },
+      {
+        "label": "产线部署（领投方表述，公司口径）",
+        "value": "Atomico 称 robot cells running in customer production for 18 months and a single cell handling more than 1,000 parts a day；部署前在客户工位的仿真副本上训练，makes it up to ten times faster than traditional automation；在一个在运行单元上，通过一次软件参数调整把吞吐从每小时 72 件提高到 90 件，约 25%。客户名称、部署单元总数和收入未披露",
+        "source_type": "媒体报道",
+        "source_url": "https://atomico.com/insights/our-investment-in-sunrise-robotics-building-intelligent-robots-for-the-factory-floor"
+      }
+    ],
+    "why_it_works": "欧洲工厂缺的不是能在舞台上跳舞的人形机器人，而是能连上三个班、零件放偏也能继续干的单元。Sunrise 把产品做成标准双臂单元，先在仿真里训练、再在真实产线里靠班次数据迭代，等于用已经进厂的机器给下一台机器做训练。Atomico 愿意在 A 轮拿出 4000 万美元，看中的就是这 18 个月的现场时间，而不是实验室演示。",
+    "takeaway": "这是本窗口欧洲具身侧证据比较完整的一条：领投方亲自宣布 4000 万美元，并写出已在客户产线运行 18 个月。但本轮含债务，估值和收入未披露，客户也未具名，不能把“单单元日处理 1000 件”理解成已经规模化的收入。下一看是否出现具名工厂、单元数量或连续订单。",
+    "innovation_score": 4,
+    "business_score": 4,
+    "tags": [
+      "4000万美元A轮",
+      "工业机器人",
+      "Atomico",
+      "产线部署",
+      "斯洛文尼亚"
+    ],
+    "website": "https://sunriserobotics.co",
+    "sources": [
+      "https://atomico.com/insights/our-investment-in-sunrise-robotics-building-intelligent-robots-for-the-factory-floor",
+      "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m"
+    ],
+    "uncertain_points": "本轮是股权与债务的组合，拆分比例未披露，不能把 4000 万美元全部写成股权融资。估值未披露。18 个月产线运行、单单元日处理超过 1000 件、仿真部署快最多 10 倍，以及 72 到 90 件的节拍提升，均来自领投方文章中的公司/投资人口径，客户未具名，部署总套数和收入未见独立核实。"
+  },
+  {
+    "id": "reonic-40m-eur-series-b-installer-ai-os",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "Reonic",
+    "one_liner": "德国安装商 AI 操作系统 Reonic 于 12 月 1 日宣布完成 Lazard Elaia Capital 领投的 4000 万欧元 B 轮，累计融资 5700 万欧元；官网称全球已有超过 4500 家可再生能源安装企业使用该平台",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Reonic 由 Tristan Menzinger、Manuel Schneider 和 Udo Sill 于 2021 年在柏林创立，做给太阳能和热泵等可再生能源安装商用的一站式 AI 操作系统，覆盖询价、报价、现场记录、技术规划和账单，并让智能体在后台接手部分文书工作。官网 2026-12-01 新闻稿宣布完成 4000 万欧元 B 轮，由 Lazard Elaia Capital 领投，Acton Capital 与 Rabo Investments 参与；累计融资 5700 万欧元，此前投资人包括 Northzone 和 Point Nine。官网称全球已有超过 4500 家安装企业使用该平台，70% 的用户已在平台上使用 AI，超过 20% 的企业使用其自主智能体。资金将用于扩展 AI 功能并进入新的客户群体和市场。部分数据汇编把本轮写成约 4360 万美元，那是欧元金额的折算，不是官方美元数字。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "Reonic 官网新闻 2026-12-01 宣布：在 Series-B 中募集 4000 万欧元，由 Lazard Elaia Capital 领投，Acton Capital 与 Rabo Investments 参与，累计融资 5700 万欧元（含此前 Northzone、Point Nine 等）。估值未披露。4360 万美元左右的写法只是外部对欧元金额的折算，不是官方口径",
+        "source_type": "官方公布",
+        "source_url": "https://reonic.com/de-de/news/reonic-raises-40-million-series-b/"
+      },
+      {
+        "label": "客户与产品采用（官方公布）",
+        "value": "同一篇官网新闻称，全球已有超过 4500 家可再生能源安装企业使用该平台；70% 的用户已在平台上使用 AI，超过 20% 的企业使用其自主智能体。未见公开 ARR 或收入",
+        "source_type": "官方公布",
+        "source_url": "https://reonic.com/de-de/news/reonic-raises-40-million-series-b/"
+      }
+    ],
+    "why_it_works": "能源安装商的痛点不在模型，而在把现场照片、报价和施工文档在几个不连通的软件之间搬来搬去。Reonic 把这些流程收进一个操作系统，再让智能体去做后台文书，所以它卖的是安装商的工作系统，而不只是一个聊天框。4500 家企业和 4000 万欧元 B 轮说明这条垂直软件已经走出德国本地市场，但收入数字今天仍然没有公开。",
+    "takeaway": "这是本窗口欧洲应用软件里客户数量最清楚的一条：官网宣布 4000 万欧元 B 轮、累计 5700 万欧元，并给出 4500 家安装企业。引用时用欧元原值，不要把第三方的美元折算当成官方数字；70% 和 20% 的采用率为公司口径，也没有 ARR。下一看是否披露经常性收入或主要国家的付费结构。",
+    "innovation_score": 3,
+    "business_score": 4,
+    "tags": [
+      "4000万欧元B轮",
+      "安装商操作系统",
+      "能源安装",
+      "Lazard Elaia",
+      "4500家企业"
+    ],
+    "website": "https://reonic.com",
+    "sources": [
+      "https://reonic.com/de-de/news/reonic-raises-40-million-series-b/",
+      "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital"
+    ],
+    "uncertain_points": "估值和收入/ARR 未披露。4500 家企业、70% 用户使用 AI、20% 以上企业使用自主智能体，均为官网口径，未见独立核查，也未区分付费与免费客户。部分媒体或融资汇编把本轮写成约 4360 万美元，仅为欧元折算，官方数字是 4000 万欧元。"
+  },
+  {
+    "id": "foodmarble-8-9m-series-a-gut-sensing",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "FoodMarble",
+    "one_liner": "消化健康公司 FoodMarble 于 12 月 1 日宣布完成超募的 890 万美元 A 轮，由 Kharis Capital 与 Bramble Investments 联合领投；TechCrunch 称其设备已服务超过 10 万人、完成逾 1000 万次呼吸检测，并正把数据用于训练 AI 模型",
+    "category": "医疗健康",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "FoodMarble 由 Aonghus Shortt 创立，做把呼吸检测和饮食、症状日志结合起来的消化健康平台。面向消费者的产品是 AIRE 2 家用呼吸检测仪及配套应用；面向临床的 MedAIRE 2 是 FDA Class I 医疗器械，患者在家按医嘱完成检测，医生通过仪表盘查看结果。MobiHealthNews 和 TechCrunch 2026-12-01 报道，公司完成超募的 890 万美元（约 790 万欧元）A 轮，由 Kharis Capital 的 Kharis Fund 与 Bramble Investments 联合领投，新投资人 Pixel Perfect Ventures 以及老股东 SOSV、Delta Partners、Enterprise Ireland 参与。资金用于扩大美国业务、增强传感与 AI 平台，并开展围绕 GLP-1 用药和个性化微生物组护理的临床研究。TechCrunch 引述公司称，超过 10 万人已完成逾 1000 万次呼吸检测，数据支撑 30 余篇同行评审研究；美国有超过 1000 名医疗专业人员使用 MedAIRE 2。CEO 称将加大 AI 投入，让应用更像教练或营养师，并帮助医生在问诊前看到压缩后的数据。MobiHealthNews 还提到，公司 2018 年 12 月推出首款消费级设备前已获得超过 100 万美元预购。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道官方宣布）",
+        "value": "MobiHealthNews 2026-12-01 报道：FoodMarble has secured $8.9 million (€7.9 million) in an oversubscribed Series A，由 Kharis Capital（Kharis Fund）与 Bramble Investments 联合领投，Pixel Perfect Ventures 新进，SOSV、Delta Partners、Enterprise Ireland 跟投。TechCrunch 同日数字与投资人结构一致。估值未披露",
+        "source_type": "媒体报道",
+        "source_url": "https://www.mobihealthnews.com/news/digestive-intelligence-platform-foodmarble-raises-89m"
+      },
+      {
+        "label": "使用规模（媒体转述公司口径）",
+        "value": "TechCrunch 引述公司：More than 100,000 people have taken over 10 million breath readings；数据集支持 30 余篇同行评审研究；美国有超过 1000 名医疗专业人员使用临床设备 MedAIRE 2。上述数字为公司口径，未见同期收入或付费订阅数",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+      }
+    ],
+    "why_it_works": "肠胃问题长期靠回顾性问卷和一刀切的饮食建议，FoodMarble 用家用呼吸检测把“某种食物在你体内引起了什么发酵”变成可跟踪的信号，再叠上日志和医生端仪表盘。AI 在这里不是产品的第一层，而是把已经积累的千万次检测解释成可执行建议的一层。890 万美元 A 轮说明这条消化健康硬件加软件的路径仍能融到钱，但今天公开的是使用量和研究，不是收入。",
+    "takeaway": "这是本窗口医疗应用里使用数据最具体的一条，且有 TechCrunch 与 MobiHealthNews 交叉。10 万人和 1000 万次检测、1000 名美国医疗专业人员都是公司口径，不能当成付费用户或已确认收入；AI 功能仍在加码阶段。下一看美国临床渠道是否披露销售或保险支付，以及 AI 教练是否真正上线。",
+    "innovation_score": 3,
+    "business_score": 3,
+    "tags": [
+      "890万美元A轮",
+      "消化健康",
+      "呼吸检测",
+      "FDA Class I",
+      "肠道微生物组"
+    ],
+    "website": "https://foodmarble.com",
+    "sources": [
+      "https://www.businesswire.com/news/home/20261201806111/en/FoodMarble-Raises-%248.9-Million-to-Scale-Its-Gut-Sensing-Platform-Across-US-Gastroenterology",
+      "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "https://www.mobihealthnews.com/news/digestive-intelligence-platform-foodmarble-raises-89m"
+    ],
+    "uncertain_points": "估值和当前收入、付费订阅数均未披露。10 万人、1000 万次检测、1000 名美国医疗专业人员和 30 余篇研究均为公司口径。AI 教练/营养师功能在 CEO 访谈中仍是加码方向，不能写成已经大规模上线的产品能力。本运行未能完整抓取 BusinessWire 原文，投资人与金额以 MobiHealthNews 和 TechCrunch 交叉为准。"
+  },
+  {
+    "id": "antseed-5-7m-p2p-ai-inference",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "Antseed",
+    "one_liner": "点对点 AI 推理网络 Antseed 于 12 月 1 日披露累计融资 570 万美元，其中包含 10 月 Foundation 的 240 万美元代币轮，本轮由 1confirmation 与 Spark Capital 领投；公司称上线约七个月已处理超过 1 万亿 token，约有 3 万名买方和约 300 个独立供给方",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Antseed 由 Amos Meiri 和 Shahaf Antwarg 创立，做开放的点对点 AI 推理市场：独立供给方自带模型和算力、自行定价，买方按次付费、无需订阅，公司自称是“AI 版 BitTorrent”。The Next Web 2026-12-01 报道，公司累计融资已达 570 万美元，其中包含 Antseed Foundation 在 10 月宣布的 240 万美元代币轮；本轮由 1confirmation 与曾是 Anthropic 早期投资人的 Spark Capital 领投，Collider、DCG、North Island Ventures、Reciprocal Ventures、Relayer Capital 和 Venice.ai 参与。TNW 未单独写出本次新资金的精确金额。公司称网络上线约七个月已处理超过 1 万亿 token 的推理，近 3 万名买方由约 300 个独立供给方服务；月度 token 用量从 5 月第一个完整月到 10 月增长超过 8 倍，约四分之三的付费 token 发生在 10 月 1 日之后；当前中位请求价格比官价低 51%。产品包括把 Mac 汇集成供给方的 Colony、本地桌面客户端，以及给团队发放 API Key 和支出限额的 Gateway，可对接 Claude Code、Codex 和 Cursor。创始人被投资人称为 crypto-native，资金结构中含代币轮，收录时需与普通股权融资分开看。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道公司宣布）",
+        "value": "The Next Web 2026-12-01 称，Antseed has brought its total funding to $5.7 million，其中 includes the Antseed Foundation’s $2.4 million token round, announced in October；本轮 backing is led by 1confirmation and Spark Capital。TNW 没有单独给出本次新资金的精确额，不能把 570 万减 240 万得到的 330 万写成官方宣布的新轮金额",
+        "source_type": "媒体报道",
+        "source_url": "https://thenextweb.com/news/antseed-5-7m-peer-to-peer-ai-inference-network"
+      },
+      {
+        "label": "网络用量（媒体转述公司口径）",
+        "value": "TNW 引述公司：上线七个月以来 processed more than one trillion tokens；Nearly 30,000 buyers，由 about 300 independent providers 服务；月度 token 用量 5 月至 10 月增长超过 8 倍，约四分之三的付费 token 发生在 10 月 1 日之后；中位请求价格较官价低 51%。未见公开的年化收入或已审计交易额",
+        "source_type": "媒体报道",
+        "source_url": "https://thenextweb.com/news/antseed-5-7m-peer-to-peer-ai-inference-network"
+      }
+    ],
+    "why_it_works": "大模型推理今天大多还走少数云厂商的封闭目录，Antseed 想做成谁都可以卖、谁都可以买的开放市场，用价格和隐私选项去抢被官价挡住的开发者。1 万亿 token 和近 3 万名买方说明网络不是空转，但用量高度集中在最近两个月，而且融资里有代币轮，商业模式和普通 SaaS 并不一样。",
+    "takeaway": "这是本窗口里去中心化推理基础设施的一条可核对案例：累计 570 万美元有媒体报道，用量数字也比较具体。必须把 10 月 240 万美元代币轮单列，不要把 570 万美元写成全新的股权轮，也不要把推算出的 330 万美元写成官方数字。下一看是否出现官方博客中的拆分金额，以及付费交易额是否稳定而不仅是 10 月以来的冲量。",
+    "innovation_score": 4,
+    "business_score": 3,
+    "tags": [
+      "累计融资570万美元",
+      "点对点推理",
+      "1万亿token",
+      "1confirmation",
+      "Spark Capital"
+    ],
+    "website": "https://antseed.com",
+    "sources": [
+      "https://thenextweb.com/news/antseed-5-7m-peer-to-peer-ai-inference-network"
+    ],
+    "uncertain_points": "TNW 只给出累计 570 万美元和其中 10 月 Foundation 的 240 万美元代币轮，没有写出本次新资金精确额；部分二手汇总写成 330 万美元新资金，只是算术推算，本条不采用。本运行未打开可核对的 12 月 1 日官方博客正文。1 万亿 token、3 万买方、300 个供给方和 51% 价差均为公司口径，付费收入绝对额未公开。融资结构含代币轮，与普通股权融资不可简单加总比较。"
+  },
+  {
+    "id": "qianyi-transfer-prec-nearly-200m-cny-physical-agents",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "both",
+    "name": "迁移科技",
+    "one_liner": "投资界、36氪等 12 月 1 日称，工业 3D 视觉与物理智能体公司迁移科技宣布完成 Pre-C 轮系列融资，累计金额近 2 亿元；公司称已落地超过 2000 个项目、产品进入 40 多个国家和地区，但官网 9 月已提到完成数千万 Pre-C 轮",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "迁移科技成立于 2020 年，做工业 3D 相机、视觉引导和端侧物理智能体，产品包括 Epic Eye 相机、Epic Pro 引导软件和 Epic Agent。投资界 2026-12-01 消息称，公司近日宣布完成 Pre-C 轮系列融资，累计融资金额近 2 亿元人民币，新增投资方包括杭州人才基金、海愿资本、山东产投、杭州科创基金和数安基金，老股东华旦资本超额跟投，资金用于端侧物理智能体技术迭代、全球销售渠道拓展及产业化落地。同一文称公司已累计落地超过 2000 个项目，产品进入全球 40 多个国家和地区。36氪同日刊登内容高度接近的稿件，并标注为“36氪品牌”。公司官网新闻页在本运行时未见这篇融资稿；官网 2026-09-16 的产品发布稿已写明“此次发布是迁移科技完成数千万 Pre-C 轮融资后的首个落地成果”。因此，12 月 1 日对外公布的更像是 Pre-C 系列收官或追加后的累计数字，不能写成窗口内全新的首轮融资，近 2 亿元也是系列合计而非单笔轮次金额。精确金额、估值和收入未披露。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道公司宣布，系列累计）",
+        "value": "投资界 2026-12-01 称：近日，迁移科技宣布完成 Pre-C 轮系列融资，累计融资金额近 2 亿元人民币。新增杭州人才基金、海愿资本、山东产投、杭州科创基金和数安基金，华旦资本超额跟投。精确金额和估值未披露。官网 2026-09-16 已提到完成数千万 Pre-C，说明近 2 亿元是系列累计，不是窗口内从零开始的一轮",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/572624.shtml"
+      },
+      {
+        "label": "项目落地（媒体转述公司口径）",
+        "value": "投资界稿件称，迄今已累计落地超过 2000 个项目，产品落地全球 40 多个国家和地区。上述数字为公司口径，未见同期收入、在手订单或具名客户清单。公司官网新闻页在本运行时尚未挂出对应融资稿",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/572624.shtml"
+      }
+    ],
+    "why_it_works": "工业视觉正从规则算法转向能在产线上规划、调用技能并验证结果的智能体。迁移科技的路径不是把通用大模型直接搬进车间，而是用 2000 多个项目沉淀的参数和调试经验，做成可调用的 Skills，再由端侧硬件执行。资本愿意把 Pre-C 系列做到近 2 亿元，看中的是已经进厂的项目数，而不是实验室里的泛化演示。",
+    "takeaway": "这是本窗口中国侧有项目数量的一条产业落地案例，但必须把“近 2 亿元”读成 Pre-C 系列累计，并记住官网 9 月已披露过数千万 Pre-C。36氪稿件标注品牌，投资界文本与其高度接近，不宜当成完全独立的第二信源。下一看官网是否发布融资稿，以及 2000 个项目能否对应到可核对的收入或具名产线。",
+    "innovation_score": 3,
+    "business_score": 3,
+    "tags": [
+      "Pre-C系列累计近2亿元",
+      "工业3D视觉",
+      "物理智能体",
+      "2000余个项目",
+      "Epic Agent"
+    ],
+    "website": "https://www.transfer3d.com",
+    "sources": [
+      "https://news.pedaily.cn/202612/572624.shtml",
+      "https://www.36kr.com/p/4091940405262727",
+      "https://www.transfer3d.com/market"
+    ],
+    "uncertain_points": "近 2 亿元是 Pre-C 轮系列累计，不是单轮金额；官网 9 月已提及数千万 Pre-C，本次是收官、追加还是对已完成融资的集中对外宣布，稿件只用“近日宣布”，无法从公开信息精确拆分窗口内新增加了多少。精确金额、估值和收入未披露。2000 个项目和 40 多个国家和地区为公司口径。36氪标注“品牌”，与投资界文本高度接近，独立性有限。官网新闻页在本运行时未见对应融资稿。"
+  },
+  {
+    "id": "hali-buttons-nearly-10m-angel-physical-ai",
+    "date_collected": "2026-12-02",
+    "status": "new",
+    "type": "profitable",
+    "name": "HALI BUTTONS",
+    "one_liner": "投资界 12 月 1 日称，Physical AI 公司 HALI BUTTONS 近日完成近千万美元天使轮，由源一资本、真知创投、MULAN VENTURES 领投；公司披露截至 2025 年底全球用户达十万级、订单规模达亿元级，该数据已是约一年前的口径",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "HALI BUTTONS 的品牌前身 BUTTONS 于 2015 年在美国洛杉矶创立，2024 年在 Web Summit 发布空间型 AI 智能体 HALI，现转型为做 C 端 AI 消费产品和 B 端 HALI OS 的双栖公司，产品包括 CLIP 系列 AI 耳机、Sight AR 眼镜、Solemate 家庭影音机器人、HALI CUBE 和 AI NAS 等。投资界 2026-12-01 消息称，公司近日完成近千万美元天使轮，由源一资本、真知创投、MULAN VENTURES 领投，资金用于智能体研发、产品迭代和全球市场拓展。商业化上，C 端为硬件销售加分级订阅，B 端为 HALI OS、技术授权与算力服务。稿件称，据公司披露，截至 2025 年底全球用户规模达十万级、订单规模达亿元级，中国大陆为最大市场。Sight AR 眼镜计划 2026 年底启动上市、2027 年登陆 CES。精确融资金额、估值和当前收入未披露，官网为 buttonsair.com。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道公司宣布）",
+        "value": "投资界 2026-12-01 称：近日，HALI BUTTONS 完成近千万美元天使轮，由源一资本、真知创投、MULAN VENTURES 领投。精确金额和估值未披露。钛媒体等转载与上述结构一致",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/572632.shtml"
+      },
+      {
+        "label": "用户与订单（公司披露，截至 2025 年底）",
+        "value": "投资界引述公司披露：截至 2025 年底，全球用户规模达十万级，订单规模达亿元级，中国大陆为最大市场，海外覆盖美国、日本、韩国等。该口径距今约一年，不是 2026 年最新经营数据，也不能把“订单规模”直接等同于已确认收入",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/572632.shtml"
+      }
+    ],
+    "why_it_works": "HALI BUTTONS 想同时做两件事：把智能体做进耳机、眼镜和家庭设备，再把同一套能力包装成给硬件厂用的 HALI OS。近千万美元天使轮和“截至 2025 年底订单亿元级”的自我陈述，说明它不只是概念阶段的品牌升级，但公开信息仍然偏宣传稿，缺少可核对的 2026 年收入和付费订阅数。",
+    "takeaway": "这是本窗口中国消费硬件侧为数不多的融资公告，投资人名单清楚，但金额只精确到“近千万美元”。用户和订单数字停在 2025 年底，且为公司口径，不能写成当前已实现的亿元级收入。下一看是否出现 2026 年销量、订阅或具名的 HALI OS 产业客户。",
+    "innovation_score": 3,
+    "business_score": 3,
+    "tags": [
+      "近千万美元天使轮",
+      "Physical AI",
+      "AI耳机",
+      "HALI OS",
+      "源一资本"
+    ],
+    "website": "https://www.buttonsair.com",
+    "sources": [
+      "https://news.pedaily.cn/202612/572632.shtml",
+      "https://www.tmtpost.com/8224096.html"
+    ],
+    "uncertain_points": "近千万美元不是精确金额，估值未披露。“近日完成”未给出交割日。截至 2025 年底的十万级用户和亿元级订单已过去约一年，且为公司口径，订单不等于已确认收入，也未见 2026 年更新。钛媒体稿与投资界高度接近，独立性有限。Sight AR 眼镜仍是 2026 年底启动上市的计划。"
+  }
+]
