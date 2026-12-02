@@ -1,0 +1,407 @@
+[
+  {
+    "id": "discovery-loop-1-2b-seed-automated-science-loops",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "both",
+    "name": "Discovery Loop",
+    "one_liner": "前 Google 首席科学家 Jeff Dean 于 12 月 2 日宣布，公司完成由 Radical Ventures 与 Khosla Ventures 领投的 12 亿美元种子轮，用于建造可自动迭代科学与工程实验的智能体系统；本轮未公布估值，亦无公开收入",
+    "category": "其他",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Discovery Loop 由前 Google 首席科学家 Jeff Dean 与 Sanjay Ghemawat、Oriol Vinyals、Quoc Le 于 2026 年 8 月创办，是一家公益受益公司（Public Benefit Corporation），目标是用智能体自动完成提出假设、运行实验、分析结果并再迭代的闭环，以加速科学、工程，并改进其自身的机器学习系统。Dean 于 2026-12-02 在官网发文，并在 15:26 UTC 通过 X 宣布完成超额认购的 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 和 Alphabet 参与，另有 200 余名个人投资人，其中包括 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna、李飞飞、Raquel Urtasun 和 Vint Cerf。官网称，公司上线后 24 小时内收到数千份申请，进行了 400 多次面对面面试，目前创始团队为 43 人（Dean 在 X 上的表述是四位联合创始人后又招聘了 39 人）；已运行 5000 多次自动改进环，并开始向一小群表示兴趣的公司分享早期结果。Axios 同日报道了这一融资，并称 Alphabet 与公司签有长期云和算力合作，但官网公告只将 Alphabet 列为投资人，未写明单独的算力协议。本轮未披露估值或收入。",
+    "metrics": [
+      {
+        "label": "融资（官方宣布，主流媒体交叉）",
+        "value": "联合创始人兼 CEO Jeff Dean 2026-12-02 在官网写道：We closed our oversubscribed seed round to raise $1.2 billion, led by Radical Ventures and Khosla Ventures, joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet。他在同一天的 X 公告中重复了 12 亿美元种子轮及领投、跟投名单。Axios 同日由 Dan Primack 报道确认金额与投资方。本轮未公布估值",
+        "source_type": "官方公布",
+        "source_url": "https://www.discoveryloop.com/blog/our-seed-round/"
+      },
+      {
+        "label": "团队与实验规模（公司自述）",
+        "value": "官网称今日创始团队为 43 人，已运行 more than 5,000 automated improvement loops，并称按内部指标人均生产力至少是他们在其他地方所见的 10 倍。这些数字均为公司自述，未见独立审计或外部客户的公开使用数据",
+        "source_type": "官方公布",
+        "source_url": "https://www.discoveryloop.com/blog/our-seed-round/"
+      },
+      {
+        "label": "Alphabet 角色（媒体与官方表述不完全一致）",
+        "value": "官网将 Alphabet 列为种子轮参与方。Axios 2026-12-02 另写 Also participating was Alphabet, which signed a long-term cloud and compute partnership with Discovery Loop。长期云与算力合作仅见 Axios，不能直接写成官方已确认的单独协议",
+        "source_type": "媒体报道",
+        "source_url": "https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean"
+      }
+    ],
+    "why_it_works": "自动科学实验一直是实验室里的设想，直到一群从 Google 和 DeepMind 出来的人把它写成一家公司，并在三个月内拿到 12 亿美元种子资金。Discovery Loop 的卖点不是又一个通用模型，而是把提出、运行、观察、再改进做成可扩展的闭环，先用在自己的系统上，再向外扩散。顶级科学家做个人投资人，降低了「这只是又一次明星创业」的叙事成本，但真正的产品验证才刚开始。",
+    "takeaway": "这是本窗口金额最大、且有创始人官网和 X 公告与 Axios 交叉的一条。必须把边界写清楚：官方确认的是 12 亿美元种子轮，不是某一估值；5000 多次自动环和 10 倍人均生产力是公司口径；Axios 所写的 Alphabet 长期算力合作，官网并未用同一句话确认。下一看估值、外部使用和可复核的科学或工程成果。",
+    "innovation_score": 9,
+    "business_score": 8,
+    "tags": [
+      "种子轮",
+      "AI4S",
+      "自动实验",
+      "公益受益公司",
+      "Jeff Dean"
+    ],
+    "website": "https://www.discoveryloop.com",
+    "sources": [
+      "https://www.discoveryloop.com/blog/our-seed-round/",
+      "https://x.com/JeffDean/status/2128148742809497633",
+      "https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean",
+      "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+    ],
+    "uncertain_points": "本轮未披露估值；8 月曾有媒体称公司在洽谈约 100 亿美元估值，不能当作本轮已公布估值。Alphabet 在官网中是投资人，Axios 另写长期云与算力合作，两者尚未被同一份官方文件同时确认。5000 多次自动改进环、400 多次面试和人均生产力至少 10 倍均为公司自述。官网称已开始向一小群公司分享早期结果，但未公布客户数、合同或收入。"
+  },
+  {
+    "id": "ora-75m-seed-series-a-435m-agent-experience",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "both",
+    "name": "Ora",
+    "one_liner": "Ora 于 12 月 2 日出隐身，官方宣布由 Sequoia、Index 领投种子轮、Bessemer 领投 A 轮，合计 7500 万美元；CEO 向 TechCrunch 称投后估值 4.35 亿美元，并已有付费客户，但收入未披露，使用其评分工具的企业数口径也不一致",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Ora 由 Assaf Elovic 与 Liad Yosef 于 2026 年 5 月在旧金山创立，团队同时在以色列运营。Elovic 此前联合创办面向智能体的搜索引擎 Tavily，该公司于 2026 年 2 月被 Nebius 收购；Yosef 曾负责 Shopify 的智能体商务，参与创建 MCP Apps，并担任 W3C Agentic Web 工作组主席、Model Context Protocol 指导委员会成员。公司做的是 Agent Experience（AX）基础设施：用真实智能体测试网站，按开放标准 AgentReady 打分并给出改造方案，再为企业提供面向智能体的接口，而不要求客户重建整站。官方于 2026-12-02 发文宣布出隐身，并称已募集 7500 万美元，种子轮由 Sequoia 与 Index Ventures 领投，A 轮由 Bessemer Venture Partners 领投，Innovation Endeavors、Vine Ventures、Lukach Ventures 以及 Andrew Ng、Marc Benioff、Dharmesh Shah、Aravind Srinivas、Harrison Chase、Guillermo Rauch 等人参与。TechCrunch 同日 5:00 AM PST 报道，并引述 CEO Elovic 称投后估值 4.35 亿美元，已有数十家付费客户，包括 MongoDB 和 Vercel，但拒绝披露收入。Ctech 另称 15 人团队在 9 月完成 Sequoia 与 Index 领投的 2500 万美元种子轮、11 月完成 Bessemer 领投的 5000 万美元 A 轮，两轮在出隐身之前已经关闭。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方宣布融资，估值来自 CEO 对媒体的说明）",
+        "value": "官方博客 2026-12-02 写明：Ora raised $75M across a seed round led by Sequoia and Index Ventures and a Series A led by Bessemer Venture Partners。联合创始人 Liad Yosef 同日在 X 上重复了 7500 万美元及三家领投机构。TechCrunch 同日引述 CEO Assaf Elovic 称 Ora is valued at $435 million after the investment。估值为创始人向媒体披露，未见独立官方估值公告。Ctech 称两轮分别为 9 月 2500 万美元和 11 月 5000 万美元，与官网「今日宣布合计 7500 万美元」并不矛盾，但说明交割早于出隐身公告",
+        "source_type": "官方公布",
+        "source_url": "https://ora.ai/blog/we-raised-75m"
+      },
+      {
+        "label": "使用与付费客户（口径不一致）",
+        "value": "官网称 AgentReady 的评分工具 more than 200,000 companies use it。TechCrunch 引述 Elovic：More than 160,000 businesses have used Ora’s scoring tool multiple times，并称已有 dozens of paying customers，including MongoDB and Vercel，但收入未披露。Ctech 则写 more than 100,000 businesses use its technology。Bessemer 投资稿另称已处理 more than 10 billion agent transactions。企业数三个口径不能合并成单一用户数，10 亿次交易为投资方口径",
+        "source_type": "创始人自述",
+        "source_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+      },
+      {
+        "label": "效果指标（公司口径）",
+        "value": "官网称，在合作伙伴和客户中，面向智能体的界面可让任务完成率提高 170%、成本降低 95%；仅 AgentReady 一项，实验室已在真实任务上运行智能体超过 25 万次。这些对比基准和样本构成未见独立复现",
+        "source_type": "官方公布",
+        "source_url": "https://ora.ai/blog/we-raised-75m"
+      }
+    ],
+    "why_it_works": "智能体已经会找商家，但常常卡在为人设计的注册页、日期选择器和结账流程上。Ora 把这个问题从「模型够不够聪明」转成「网站要不要为新用户种改造」，并用开放标准和反复评测来卖基础设施。创始团队分别来自智能体搜索和智能体商务，正好站在供需两侧。对观察站来说，这条的分量在出隐身时的领投阵容、CEO 给出的估值，以及已经出现的付费客户，而不在已经统一的用户数或公开收入。",
+    "takeaway": "这是本窗口应用叙事最完整的一条：有官方公告、有 TechCrunch 采访、有已点名的付费客户。引用时要把数字拆开写——7500 万美元和 4.35 亿美元估值分别来自官网和 CEO 采访；10 万、16 万与 20 万家企业是三套口径；两轮融资在 9 月和 11 月已关闭，12 月 2 日是出隐身公告日。下一看可复核的收入，以及企业数口径能否被公司统一。",
+    "innovation_score": 8,
+    "business_score": 8,
+    "tags": [
+      "Agent Experience",
+      "出隐身",
+      "开放标准",
+      "种子轮",
+      "A轮"
+    ],
+    "website": "https://ora.ai",
+    "sources": [
+      "https://ora.ai/blog/we-raised-75m",
+      "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "https://x.com/liadyosef/status/2128125470751195478",
+      "https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet",
+      "https://www.calcalistech.com/ctechnews/article/rjwe796j7x"
+    ],
+    "uncertain_points": "官网「超过 20 万家公司使用评分工具」、TechCrunch「超过 16 万家企业多次使用」、Ctech「超过 10 万家企业使用其技术」三套口径不一致。付费客户只被概括为数十家，收入未披露。4.35 亿美元估值为 CEO 对 TechCrunch 的说明，未见官方独立公告。Ctech 称团队约 15 人，与官网未公布的编制可能不是同一时点。170% 任务完成率和 95% 成本下降、以及 Bessemer 所写的 10 亿次智能体交易，均为公司或投资方口径。"
+  },
+  {
+    "id": "wield-aud20m-seed-ai-monetization-infra",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "both",
+    "name": "Wield",
+    "one_liner": "三位前 Canva 高管于 12 月 2 日宣布，其悉尼公司 Wield 完成由 Khosla Ventures 领投的 2000 万澳元种子轮，用于建造面向 AI 时代的定价、包装与计费基础设施；官网显示产品尚未对公众开放",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Wield 由前 Canva 全球收入与增长负责人 Dave Burson、前 Canva Revenue Platform 负责人和现任 CPO Emily MacDonald、以及在 Canva 负责增长与营销工程八年的现任 CTO Jonathan Ross 于 2026 年在悉尼创办，三人于 8 月全职投入。公司要做的是面向软件公司的 AI 原生变现基础设施，帮助客户在模型与代理改变交付和成本结构之后，重新定价、包装、计量并出账。Burson 于 2026-12-01 22:09 UTC（北京时间 12 月 2 日 06:09）在 X 宣布完成 A$20 million 种子轮，由 Khosla Ventures 领投，Blackbird、20VC、HubSpot Ventures、WndrCo、Garuda Ventures 和 Side Stage Ventures 以及一批天使参与。官网同步写明 We've raised A$20M from world-class investors。Startup Daily 与 Business News Australia 同日报道，部分海外转述将其换算为约 1330 万美元，官方数字是 2000 万澳元。Burson 称公司正与设计合作伙伴一起在悉尼做 0 到 1 的产品，团队在全职后已有 11 人；官网同时在招募工程、数据科学和机器学习岗位，并提供等待名单，写明产品尚未向公众开放。",
+    "metrics": [
+      {
+        "label": "融资（创始人与官网宣布，澳媒交叉）",
+        "value": "CEO Dave Burson 在 X 上写：Today we are sharing Wield's A$20 million seed round, led by Khosla Ventures。官网首页同步写 We've raised A$20M from world-class investors。Startup Daily 与 Business News Australia 确认金额、领投方及 Blackbird、20VC、HubSpot Ventures、WndrCo、Garuda Ventures、Side Stage Ventures 等参投。部分英文汇编将 A$20 million 换算为约 1330 万美元，这是汇率换算，不是另一笔融资",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/dave_burson/status/2127887753925038539"
+      },
+      {
+        "label": "产品与团队状态（公司自述）",
+        "value": "Burson 称公司正在悉尼与设计合作伙伴一起构建产品，并开放 hiring@wield.com 招聘。Startup Daily 称三人自 8 月全职以来已组建 11 人团队。官网提供等待名单，并写 We'll email you when Wield is publicly available，说明面向公众的产品尚未上线，亦未公布付费客户或收入",
+        "source_type": "官方公布",
+        "source_url": "https://wield.com/"
+      }
+    ],
+    "why_it_works": "大软件公司愿意用几十名工程师、花好几年自建计费和包装系统，因为定价本身就是增长杠杆。AI 让交付更快、成本结构更不稳定，也让「这个月该怎么收费」变成持续要改的产品问题。Wield 的创始团队在 Canva 里亲手做过从千万级到十亿美元级年化收入的变现系统，这是他们向 Khosla 和 Blackbird 讲的故事。眼下它还停在设计合作伙伴和等待名单上，商业化验证要等产品公开以后。",
+    "takeaway": "这是本窗口澳大利亚金额最大的一条 AI 应用融资，官方数字是 2000 万澳元，不要直接写成 1330 万美元而不注明换算。产品尚未对公众开放，没有可引用的客户数或收入。下一看设计合作伙伴是否转化为付费客户，以及计费产品何时真正上线。",
+    "innovation_score": 7,
+    "business_score": 6,
+    "tags": [
+      "种子轮",
+      "计费",
+      "定价",
+      "Canva校友",
+      "澳大利亚"
+    ],
+    "website": "https://wield.com",
+    "sources": [
+      "https://wield.com/",
+      "https://x.com/dave_burson/status/2127887753925038539",
+      "https://www.startupdaily.net/topic/funding/canva-alumni-grab-vinod-khoslas-attention-for-20-million-seed-round/",
+      "https://www.businessnewsaustralia.com/articles/ex-canva-trio-snares-20m-seed-funding-from-khosla-and-blackbird-for-monetisation-startup-wield.html"
+    ],
+    "uncertain_points": "《澳大利亚金融评论报》标注时间为 12 月 2 日凌晨 5 点，若按澳大利亚东部夏令时换算，可能略早于创始人 X 公告；本专栏以创始人 12 月 1 日 22:09 UTC 的公开宣布和官网为准。未披露估值、付费客户和收入。Business News Australia 称这是澳大利亚科技史上最大种子轮之一，同时指出至少已有两家公司种子轮更高，不能写成「澳大利亚最大种子轮」。"
+  },
+  {
+    "id": "mntsq-1-12b-yen-growth-legal-ai-grc",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "profitable",
+    "name": "MNTSQ",
+    "one_liner": "日本法律 AI 公司 MNTSQ 于 12 月 2 日宣布完成合计 11.2 亿日元的资金采购，由 ALL STAR SAAS FUND 领投增资并辅以两家政策性银行贷款；公司称 CLM 已服务超过 2000 家企业，但本轮股权与债权的分拆金额未披露",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "MNTSQ 株式会社（读作孟德斯鸠）由板谷隆平于 2018 年 11 月在东京创办，提供合同生命周期管理产品 MNTSQ CLM，覆盖合同起草、审查、签署、管理和知识沉淀，并延伸出面向法务与业务部门的 MNTSQ AI Agent。公司与日本前三大律师事务所建立了业务合作。2026-12-02 的官方新闻稿宣布，为向治理、风险与合规（GRC）和全球扩张加大投入，完成合计 11.2 亿日元的资金采购，其中包括 ALL STAR SAAS FUND 领投、SBI インベストメント、かんぽ NEXT パートナーズ、三菱 UFJ イノベーション・パートナーズ参与的第三方配股，以及商工组合中央金库和日本政策金融公库提供的贷款。ALL STAR SAAS FUND 在评论中称这是继 B 轮之后的追加出资。新闻稿写明，MNTSQ CLM 的采用企业数超过 2000 家（含集团子公司），并已覆盖日本经济新闻调查的销售收入 TOP100 企业中约半数，该客户口径的时点是 2026 年 5 月。本轮未单独公布估值、股权融资金额或收入。",
+    "metrics": [
+      {
+        "label": "融资（官方公布，含股权与贷款）",
+        "value": "官方新闻稿 2026-12-02 宣布：合计 11.2 亿元の資金調達を実施，并写明調達総額：11.2億円（第三者割当増資および融資）。股权投资方为 ALL STAR SAAS FUND（领投）、SBI インベストメント（新股东）、かんぽ NEXT パートナーズ、三菱 UFJ イノベーション・パートナーズ；贷款方为商工组合中央金库和日本政策金融公库。新闻稿未拆分增资与贷款各自的金额，不能把 11.2 亿日元全部写成股权融资",
+        "source_type": "官方公布",
+        "source_url": "https://mntsq.co.jp/news/release/funding-202612"
+      },
+      {
+        "label": "客户规模（官方公布，含集团口径）",
+        "value": "官方新闻稿称，MNTSQ CLM 采用企业数 2,000 社超，并已覆盖日本の売上高 TOP100 企业约半数。脚注写明客户统计含集团公司，TOP100 口径来自 2026 年 5 月日本经济新闻调查。未见同期收入或 ARR 数字",
+        "source_type": "官方公布",
+        "source_url": "https://mntsq.co.jp/news/release/funding-202612"
+      }
+    ],
+    "why_it_works": "合同管理是大企业愿意持续付费的后台系统，一旦积累了合同数据和审批路径，就比较难被通用聊天机器人替换。MNTSQ 先在日本头部法务部门站稳，再把同一套数据层伸向业务部门的低风险咨询和全公司 GRC。11.2 亿日元里既有老股东追加，也有银行贷款，说明这更像在已有客户基础上加杠杆扩品类，而不是从零开始的故事。",
+    "takeaway": "这是本窗口客户基础最扎实的一条法律 AI 融资，但 11.2 亿日元是增资加贷款的合计，引用时必须写明结构。2000 余家客户含集团公司，统计时点是 2026 年 5 月。下一看股权部分的精确金额、估值，以及 GRC 新产品是否已经贡献收入。",
+    "innovation_score": 6,
+    "business_score": 8,
+    "tags": [
+      "法律AI",
+      "CLM",
+      "GRC",
+      "日本",
+      "增长轮"
+    ],
+    "website": "https://mntsq.co.jp",
+    "sources": [
+      "https://mntsq.co.jp/news/release/funding-202612"
+    ],
+    "uncertain_points": "11.2 亿日元未拆分股权融资与贷款金额，也不能据此推算估值。2000 余家客户含集团子公司，且统计时点为 2026 年 5 月，不一定等于 12 月的独立法人客户数。本轮未见第二家独立媒体对同一组财务数字的原始核对，交叉主要来自官方新闻稿本身及其投资人评论。"
+  },
+  {
+    "id": "thermosphr-9m-eur-series-a-building-energy-autopilot",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "both",
+    "name": "Thermosphr",
+    "one_liner": "总部位于柏林和巴黎的 Thermosphr 于 12 月 2 日宣布完成由 Noria 领投的 900 万欧元 A 轮，为其商业楼宇暖通预测控制平台扩能；公司官网与报道称已覆盖 100 余栋楼、超过 250 万平方米",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Thermosphr 由 Nicolas Le Borgne 与 Mark Aaron Chan 于 2020 年创办，办公室位于巴黎、柏林和波兹南，为商业地产组合提供暖通空调的预测控制与能源优化，定位成无需客户预付大额投资的 AI 自动驾驶仪，并由工程师团队托底。EU-Startups 于 2026 年 12 月 2 日报道，公司完成 900 万欧元 A 轮，由 Noria 领投，投资人还包括 Alpha Star、kopa Ventures、Entrepreneurs First 和 seed+speed Ventures。报道称平台已部署在约 30 家私营业主和资产管理机构的超过 250 万平方米物业中，客户包括 Unibail-Rodamco-Westfield、BNP Paribas、PERIAL 和 Iroko，并与巴黎市政府、CentraleSupélec 等公共机构合作；公司还称年增长率达 150%，计划到 2027 年底将团队扩至 50 人。公司官网介绍页同步写明 operates 100+ buildings and 2.5M m²。本运行在其新闻室看到品牌资料，但未打开一份单独的官方新闻稿页面，故以官网规模表述与欧盟媒体交叉为准。本轮未披露估值或收入绝对额。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道公司宣布）",
+        "value": "EU-Startups 2026-12-02 报道 Berlin-based Thermosphr raises €9 million Series A，由 Noria 领投，Alpha Star、kopa Ventures、Entrepreneurs First 和 seed+speed Ventures 参与。Tech Funding News 同日交叉报道了同一金额和领投方。本运行未见单独官方新闻稿，金额以两家媒体对同一宣布的报道为准",
+        "source_type": "媒体报道",
+        "source_url": "https://www.eu-startups.com/2026/12/berlin-based-thermosphr-raises-e9-million-to-put-commercial-buildings-energy-management-on-autopilot/"
+      },
+      {
+        "label": "部署规模（官网与媒体交叉）",
+        "value": "公司官网新闻室介绍页写明 operates 100+ buildings and 2.5M m²。EU-Startups 称平台已覆盖 more than 2.5 million m² for around thirty leading private real estate owners and asset managers，并点名 Unibail-Rodamco-Westfield、BNP Paribas、PERIAL、Iroko，以及巴黎市政府和 CentraleSupélec。报道还称公司 growing at 150% a year，但未说明这一增长率对应的是收入、面积还是合同数，也未给出收入绝对额",
+        "source_type": "官方公布",
+        "source_url": "https://www.thermosphr.com/press"
+      }
+    ],
+    "why_it_works": "欧洲商业楼宇面临持续的能源成本和监管压力，业主要的不是又一块仪表盘，而是能在现有楼宇自控系统上直接调节暖通、并能用面积和账单说话的自动化。Thermosphr 把预测控制和工程服务绑在一起卖，先铺进购物中心和银行物业，再用 A 轮把同一套自动驾驶仪扩到更多组合。150% 的增长速度很醒目，但基数和收入仍未公开。",
+    "takeaway": "这是本窗口欧洲落地面积最清楚的一条能源 AI 融资。900 万欧元和约 30 家客户、250 万平方米可以写，但 150% 增长缺少基数，估值和收入也未披露。本运行未见单独官方新闻稿，引用融资细节时应以媒体对宣布的报道和官网规模表述区分开来。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "A轮",
+      "楼宇能源",
+      "预测控制",
+      "欧洲"
+    ],
+    "website": "https://www.thermosphr.com",
+    "sources": [
+      "https://www.eu-startups.com/2026/12/berlin-based-thermosphr-raises-e9-million-to-put-commercial-buildings-energy-management-on-autopilot/",
+      "https://techfundingnews.com/thermosphr-raises-9m-building-energy-autopilot/",
+      "https://www.thermosphr.com/press"
+    ],
+    "uncertain_points": "本运行未见单独官方新闻稿页面。150% 年增长未说明是收入、管理面积还是客户数。估值和收入绝对额未披露。约 30 家客户与官网「100+ 栋楼」是可以并存的口径，但不能换算成平均单客面积后当成新的官方数字。"
+  },
+  {
+    "id": "re-twin-energy-4-5m-eur-battery-digital-twin",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "both",
+    "name": "Re-Twin Energy",
+    "one_liner": "法兰克福公司 Re-Twin Energy 于 12 月 2 日宣布完成由 EnBW New Ventures 领投的 450 万欧元融资，用于扩展其电池储能项目收益数字孪生；公司称已模拟超过 2000 个项目，并有超过 50 兆瓦资产按其测算获得德国地方银行融资",
+    "category": "其他",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Re-Twin Energy 由 Mayur Andulkar 与 Florian Heise 于 2025 年在法兰克福创办。两人曾在同一家绿氢开发商共事。公司并不控制电池充放电，而是为每个储能项目建立数字孪生，按 15 分钟步长模拟全生命周期收益，把并网约束、市场规则和最新监管纳入模型，向开发商、投资人和银行提供站点级别的收入预测。官方新闻 2026-12-02 宣布完成 450 万欧元融资，由 EnBW New Ventures 领投，已有投资人 Green Generation Fund 与 GF BRYCK Ventures 追加，BMH 旗下 TF H IV 基金和 Ventic Ventures 参与。官网称公司已进入 5 个欧洲国家，模拟了 2000 多个电池项目；德国地方银行已根据其测算为超过 50 兆瓦的资产提供融资；与实际交易收益相比，模拟偏差在一年以上的时间内小于 8%；方法论已由一家国际审计机构审阅，但未公布该机构名称。新资金将用于 6 个月内进入 4 个新的欧洲市场，并继续开发可直接查询模拟结果的 AI 智能体。Tech.eu 同日对同一公告作了报道。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "公司官网新闻 2026-12-02 宣布：Re-Twin Energy has raised €4.5 million in a round led by EnBW New Ventures，Green Generation Fund 与 GF BRYCK Ventures 追加，TF H IV（BMH 旗下基金）和 Ventic Ventures 参与。标题中出现的 BMH 是跟投基金的母公司，领投方以正文为准，为 EnBW New Ventures",
+        "source_type": "官方公布",
+        "source_url": "https://www.re-twin.energy/news/re-twin-builds-a-flight-simulator-for-battery-storage-and-raises-eu4-5m-led-by-enbw-new-ventures-and-bmh-green-generation-fund-doubles-down"
+      },
+      {
+        "label": "落地与准确度（公司自述）",
+        "value": "官网称已在 5 个欧洲国家模拟 more than 2000 battery projects，German regional banks have financed more than 50 megawatts of assets based on its calculations；与实际交易收益相比，偏差在一年以上时间内 less than 8 percent，并称 An international auditing firm has reviewed the methodology，但未点名审计机构。50 兆瓦是按其测算获得融资的装机规模，不是公司自身的收入或资产管理规模",
+        "source_type": "官方公布",
+        "source_url": "https://www.re-twin.energy/news/re-twin-builds-a-flight-simulator-for-battery-storage-and-raises-eu4-5m-led-by-enbw-new-ventures-and-bmh-green-generation-fund-doubles-down"
+      }
+    ],
+    "why_it_works": "大型储能项目高度依赖债务融资，银行要的不是「这一类电池平均能赚多少」，而是「这一座、这个并网点、这套规则下能赚多少」。Re-Twin 把咨询报告里要几周、花费超 2 万欧元的站点评估，压缩成按站点更新的数字孪生，并拿一年以上的偏差和银行已放款的装机做背书。它刻意不去做能量管理系统，避开了与交易商抢控制权，这也让它更像一层决策工具而不是电站运营商。",
+    "takeaway": "这是本窗口把 AI 用在项目融资决策、而且给出可核对运营指标的一条。450 万欧元、2000 多个模拟项目和超过 50 兆瓦已获融资的装机可以写，但审计机构未点名，公司自身收入也未披露。不要把 50 兆瓦写成它管理或拥有的资产。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "数字孪生",
+      "储能",
+      "气候科技",
+      "种子轮",
+      "欧洲"
+    ],
+    "website": "https://www.re-twin.energy",
+    "sources": [
+      "https://www.re-twin.energy/news/re-twin-builds-a-flight-simulator-for-battery-storage-and-raises-eu4-5m-led-by-enbw-new-ventures-and-bmh-green-generation-fund-doubles-down",
+      "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/"
+    ],
+    "uncertain_points": "审阅方法论的国际审计机构未具名，小于 8% 的偏差缺少公开样本和对比基准。50 兆瓦是「按其测算获得银行融资」的装机，不是公司收入或管理规模。本轮未披露估值、轮次名称和公司收入。"
+  },
+  {
+    "id": "agentwork-4-1m-eur-preseed-eu-company-brain",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "innovative",
+    "name": "Agentwork",
+    "one_liner": "Eduflow 创始团队的新公司 Agentwork 于 12 月 2 日宣布完成由 Maki.vc 与 PSV Tech 领投的 410 万欧元 Pre-seed，用于打造托管在欧盟、可连接 Teams 与 SharePoint 的「公司大脑」；公司称已有付费客户，但未披露客户数和收入，CEO 并表示仍可能调整方向",
+    "category": "生产力办公",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Agentwork 由 David Kofoed Wind、Rasmus Malthe Jørgensen 与 Simon Lind 于 2025 年 11 月在哥本哈根创办。三人此前创办 Peergrade 和 Eduflow，并于 2023 年将公司出售给 Multiverse。新产品把 Microsoft Teams、Gmail、Google Drive 和 SharePoint 连成一套带权限的公司记忆：回答员工提问时回溯原始来源，发现制度冲突时提醒相关的人，也允许把周报等重复任务交给智能体、再由人审批。数据在欧盟处理与存储，客户可在不同模型之间切换，也可部署到自有基础设施。Tech Funding News 于 2026-12-02 以独家形式报道，公司完成 410 万欧元融资，由 Maki.vc 与 PSV Tech 领投，天使投资人包括 Tommy Ahlers、前 DeepMind 研究员 Lasse Espeholt，以及 Lovable 早期投资人 Neil Murray 和 Bjarke Klinge Staun。ArcticStartup 同日交叉报道了同一金额和投资方，并称目标客户是约 100 到 2000 名知识工作者的欧洲组织。Wind 向 TFN 确认已有付费客户，但明确表示公司尚未把重心放在收入上，且对调整方向持开放态度。报道称当时团队为 6 人，另有 2 人计划于 12 月 1 日加入。官网为 agentwork.com。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道公司宣布，两家独立媒体交叉）",
+        "value": "Tech Funding News 2026-12-02 独家报道 Agentwork has raised €4.1 million, with Maki.vc and PSV Tech leading the round。ArcticStartup 同日确认合计 410 万欧元及领投方、天使名单。本运行未见单独官方新闻稿，金额以两家媒体对同一宣布的报道为准",
+        "source_type": "媒体报道",
+        "source_url": "https://techfundingnews.com/agentwork-raises-4-1m-eu-hosted-company-brain/"
+      },
+      {
+        "label": "商业化（创始人接受采访时的说明）",
+        "value": "CEO David Kofoed Wind 向 Tech Funding News 表示公司已有付费客户，但 has not been focused on revenue at all and is very much open to pivoting。客户数、收入和留存均未披露，不能把「已有付费客户」写成已验证的规模化收入",
+        "source_type": "创始人自述",
+        "source_url": "https://techfundingnews.com/agentwork-raises-4-1m-eu-hosted-company-brain/"
+      }
+    ],
+    "why_it_works": "通用聊天机器人能回答个人问题，却留不下一家公司的共享记忆，更难在「这份制度只有领导能看」时管住嘴。Agentwork 把卖点放在权限、冲突发现和欧盟托管上，这是在向不敢把全部内部数据交给美国模型公司的欧洲中型企业讲话。创始团队卖过一家公司，这能解释 Pre-seed 的领投阵容，但 CEO 自己也说方向仍可能调整，眼下还不能把它当成已经定型的知识管理品类赢家。",
+    "takeaway": "这是本窗口欧洲「公司大脑」叙事里最完整的一条新融资，但商业证据偏弱：只有「已有付费客户」这句话，没有客户数和收入，而且创始人公开说不排除调整方向。适合作为创新案例记录，不宜写成已经跑通的收入故事。",
+    "innovation_score": 7,
+    "business_score": 5,
+    "tags": [
+      "Pre-seed",
+      "企业知识库",
+      "欧盟托管",
+      "智能体"
+    ],
+    "website": "https://agentwork.com",
+    "sources": [
+      "https://techfundingnews.com/agentwork-raises-4-1m-eu-hosted-company-brain/",
+      "https://arcticstartup.com/agentwork-raises-e4-1m/",
+      "https://agentwork.com/"
+    ],
+    "uncertain_points": "未见单独官方新闻稿。付费客户数和收入未披露。CEO 明确表示尚未专注收入，并开放调整方向，因此本轮更像团队和方向融资，而不是已验证的规模化收入。团队 6 人另加 2 人于 12 月 1 日加入，为采访时点的编制。"
+  },
+  {
+    "id": "vlai-robotics-angel-series-dual-arm-mass-production",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "both",
+    "name": "未来动力（VLAI Robotics）",
+    "one_liner": "深圳未来动力于 12 月 2 日宣布连续完成天使轮、天使+轮和天使++轮，并称核心双臂机器人一年内累计出货近千台；三轮融资金额未披露，「覆盖行业 70%-80% 客户」和「少数已盈利团队」均为公司口径",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "未来动力（VLAI Robotics Future Power）成立于 2025 年，总部位于深圳，做上肢灵巧操作方向的物理 AI 硬件与算法，核心产品包括起售价 1.98 万元的 X1 双臂机器人、起售价 2.88 万元的 L1 轮式人形机器人和起售价 1.98 万元的 K1 全向移动双臂机器人，并提供数据采集体和 VLA+RL 相关方案。公司通过 GlobeNewswire 于 2026-12-01 22:08 ET（北京时间 12 月 2 日 11:08）发布英文通稿，《北京商报》12 月 2 日报道称公司宣布连续完成天使轮、天使+轮和天使++轮，投资方包括南山战新投、瑞穗力合美元基金（MIZUHO LEAGUER）、瓯石资本、福田引导基金和奇绩创坛，奇绩创坛持续追加；此前种子轮由奇绩创坛创始人陆奇独家投资。资金将用于产能扩建和下一代产品研发。通稿称，产品上线仅半年，已服务具身智能行业 70%-80% 的客户，获得数百家企业和数十家龙头订单，一年内累计出货近千台，超 60% 成交客户进入长期合作，并称公司是具身智能领域少数已盈利的团队之一。通稿还列出华为、中国移动、一汽-大众、智元、科沃斯等客户名称。三轮融资金额和估值均未披露，出货、覆盖率和盈利均为公司自述，未见独立财务交叉。官网为 https://www.vlai.cn/。",
+    "metrics": [
+      {
+        "label": "融资（公司宣布，金额未披露）",
+        "value": "GlobeNewswire 通稿时间戳为 2026-12-01 22:08 ET，宣布连续完成 Angel、Angel+ 与 Angel++ 三轮，投资方为 Nanshan Strategic Emerging Industry Investment、MIZUHO LEAGUER、Oushi Capital、Futian Guidance Fund 和 MiraclePlus，老股东 MiraclePlus 追加；种子轮由陆奇独家投资。《北京商报》12 月 2 日以「未来动力宣布」进行了中文报道。三轮合计金额和估值均未公布",
+        "source_type": "官方公布",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html"
+      },
+      {
+        "label": "出货与客户（公司自述，未见独立交叉）",
+        "value": "英文通稿称核心产品上线仅半年，serve 70%-80% of clients in the embodied intelligence industry，获得数百家企业和数十家龙头订单，shipped nearly 1,000 units cumulatively within a year，超 60% 成交客户进入长期合作，并称自己是 one of the very few profitable teams in embodied intelligence。X1 起售价为人民币 1.98 万元，L1 为 2.88 万元，K1 起售价 1.98 万元。这些运营和盈利数字目前只有公司通稿来源，点名客户名单亦未经逐一核实",
+        "source_type": "官方公布",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html"
+      }
+    ],
+    "why_it_works": "双臂操作机器人长期卖到数十万甚至上百万元，把研发门槛锁在少数实验室和龙头整机厂里。未来动力用不到两万元的标准化本体去打这个切口，先卖给其他机器人公司和高校做数据与算法平台，再谈自己的量产。价格带和「半年出货近千台」如果经得起核对，会是这条产业链里少见的硬件放量信号；眼下这些数字和「已经盈利」都还只出自同一份通稿。",
+    "takeaway": "这是本窗口中国侧出货叙事最强的一条，但融资额缺失，覆盖率和盈利都是公司自述。引用时只写「公司称一年内出货近千台」，不要把 70%-80% 行业覆盖写成已证实的市场份额。下一看具体融资金额，以及出货和盈利能否被合同、财报或第三方统计交叉。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "具身智能",
+      "双臂机器人",
+      "天使轮",
+      "量产",
+      "中国"
+    ],
+    "website": "https://www.vlai.cn",
+    "sources": [
+      "https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html",
+      "https://www.bbtnews.com.cn/2026/1202/612914.shtml"
+    ],
+    "uncertain_points": "三轮天使轮未披露金额和估值。「覆盖具身智能行业 70%-80% 客户」缺乏行业总客户数的定义和独立统计。「一年内累计出货近千台」和「少数已盈利团队」目前仅见公司通稿。通稿中的客户名单为公司列举，本运行未逐一向客户核实。英文通稿与《北京商报》在投资方名单上基本一致，但后者报道较短，未复核全部运营数字。"
+  },
+  {
+    "id": "yunzhi-ruantong-hundreds-of-millions-cny-embodied-midbrain",
+    "date_collected": "2026-12-03",
+    "status": "new",
+    "type": "both",
+    "name": "云智软通",
+    "one_liner": "云智软通于 12 月 2 日宣布连续完成数亿元 A+/A++ 轮融资，为具身智能场景建设「云端大脑＋边缘中脑＋终端小脑」的网算协同平台；精确金额、估值和收入均未披露",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "北京云智软通信息技术有限公司成立于 2018 年 4 月，核心团队多来自华为无线研究部，创始人兼 CEO 任剑曾在华为工作 13 年，离职前负责无线研究部 5G 工业相关业务。公司从 5G/6G 行业专网出发，在云端大模型和机器人终端之间加一层「边缘中脑」，把通信、边缘算力、AI 推理、多机调度和安全管控做在一起，产品包括融合边缘算力的智能基站、可给不同品牌机器人和无人机接入的具身智能背包，以及负责任务编排的网算融合操作系统。投资界 2026-12-02 13:07 报道，公司连续完成数亿元 A+/A++ 轮融资，由云航资本、国新国证投资、泰益投资、海睿投资、岳阳市财金投资、佰彦基金、科技部科技成果转化子基金（同科晟华管理）、济南科投等联合投资；投中网同日亦作报道。公司公布的技术指标包括端到端控制时延小于 10 毫秒、覆盖半径超过 25 公里、覆盖高度达 3000 米、单基站可接入超过 100 台智能终端，并称平台已适配宇树、云深处、优必选、智元等机器人厂商产品，客户包括运营商、大型行业用户和本体厂商。精确融资金额、估值和收入均未披露。官网为 https://www.yunzhiruantong.com/。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道公司宣布，金额为区间）",
+        "value": "投资界 2026-12-02 报道：云智软通连续完成数亿元 A+/A++ 轮融资，投资方包括云航资本、国新国证投资、泰益投资、海睿投资、岳阳市财金投资、佰彦基金、科技部科技成果转化子基金（同科晟华管理）、济南科投。投中网同日交叉报道了同一轮次和「数亿元」口径。精确金额和估值未公布，不能写成某一确定人民币数字",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/572696.shtml"
+      },
+      {
+        "label": "产品指标与适配（公司公布）",
+        "value": "投资界引述公司数据：自研网络端到端控制时延小于 10ms，覆盖半径超过 25 公里、覆盖高度达 3000 米，单基站可接入超过百台智能终端；平台已适配宇树、云深处、优必选、智元等多家机器人厂商产品，并在推进与无人机厂商合作。商业化被概括为运营商、大型行业客户和本体厂商三类，未见合同额或收入",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/572696.shtml"
+      }
+    ],
+    "why_it_works": "单机更聪明解决不了机器人集群在现场的时延、调度和安全问题。云智软通不从本体或大模型切入，而是把 5G 专网升级成靠近作业面的「中脑」，让不同品牌的机器人和无人机接到同一套边缘控制和通信上。这条路径是否成立，要看巡检、巡逻这些它自己点名的场景能否复制，而不是只看时延指标。",
+    "takeaway": "这是本窗口少数从通信和边缘调度而非本体切入具身智能的融资，但「数亿元」是区间，收入和订单额都没有公布。适配名单可以写，不宜把小于 10 毫秒的时延或 25 公里覆盖直接写成已大规模商用的业绩。下一看精确金额，以及行业客户是否形成可复核的部署规模。",
+    "innovation_score": 7,
+    "business_score": 6,
+    "tags": [
+      "具身智能",
+      "5G专网",
+      "边缘计算",
+      "A轮",
+      "中国"
+    ],
+    "website": "https://www.yunzhiruantong.com",
+    "sources": [
+      "https://news.pedaily.cn/202612/572696.shtml",
+      "https://www.chinaventure.com.cn/news/114-20261202-394300.html"
+    ],
+    "uncertain_points": "「数亿元」未给出精确金额或估值，A+ 与 A++ 各自规模未拆分。时延、覆盖半径和单站接入数为公司公布的技术指标，未见独立测试报告。已适配厂商名单为报道转述，本运行未向宇树、优必选等逐一核实商用部署规模。收入和订单额未披露。部分页面自动摘要曾误写 2023 年 12 月 2 日，正文和投资界更新时间为 2026-12-02，以正文为准。"
+  }
+]
