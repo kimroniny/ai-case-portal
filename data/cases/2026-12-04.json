@@ -1,0 +1,592 @@
+[
+  {
+    "id": "cognition-devin-1b-arr-robinhood",
+    "date_collected": "2026-12-04",
+    "status": "update",
+    "type": "profitable",
+    "name": "Cognition（Devin）",
+    "one_liner": "Devin 开发商于 12 月 3 日宣布新一轮融资超过 30 亿美元、估值 780 亿美元，并称收入 run-rate 已从 9 月的 nearly 9 亿美元增至超过 14 亿美元；这是对 10 月 24 日既有条目的重大更新",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Cognition 向企业工程团队销售自主软件工程智能体 Devin，覆盖规划、编码、测试、部署与安全扫描，按席位或用量订阅。公司于 2026-12-03 在官网发文称，已完成超过 30 亿美元新一轮融资，估值 780 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。同一篇文章写，自 9 月上一轮以来，每日合并的 Devin PR 增加 95%，收入 run-rate 从 nearly $900M 增至 over $1.4B，并推出增长最快的产品 Devin Bots 以及 Devin Security 2.0，同时称所有 Devin session 成本效率最高提升 40%。The Next Web 同日转述 Bloomberg，确认融资金额、含新钱的 780 亿美元投后估值和领投名单，并写这是 2026 年第三轮（5 月估值 260 亿美元、9 月 480 亿美元）。官网点名的客户包括 NVIDIA、Elevance Health、Fireworks、GE Aerospace、Mercedes-Benz、Goldman Sachs、Citi、NASA 和美国海军；并转述 Gap 称上线不到三个月挽回了本会因停机损失的数百万美元销售，Citi 在 1.4 万名工程师中部署 Devin，称技术供应商支出节省 30%、ROI 超过 20 倍。既有 2026-10-24 条目曾记录：公司博客称 2026-09-25 跨越 10 亿美元年化 run-rate，Fortune 则写 9 月 E 轮时接近 9 亿美元。本次官方表述改回 nearly $900M，应与旧口径并存，不能抹平。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方公布，主流媒体交叉）",
+        "value": "官网 2026-12-03 写道：Cognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir。The Next Web 同日转述 Bloomberg，写 raised more than $3B at a $78B valuation including the new money，并称这是 2026 年第三轮，5 月估值 260 亿美元、9 月 480 亿美元",
+        "source_type": "官方公布",
+        "source_url": "https://cognition.com/blog/cognition-at-78b"
+      },
+      {
+        "label": "收入 run-rate（公司自述；与 9 月旧口径不完全一致）",
+        "value": "官网称 since our last round in September ... our revenue run-rate has grown from nearly $900M to over $1.4B。TNW 转述为 annual revenue run rate rose from $900M in September to more than $1.4B this month。既有条目中，公司 9 月博客曾写 2026-09-25 跨越 10 亿美元 run-rate，Fortune 则写 E 轮时接近 9 亿美元。三种表述不能合并成单一已审计收入",
+        "source_type": "官方公布",
+        "source_url": "https://cognition.com/blog/cognition-at-78b"
+      },
+      {
+        "label": "使用与客户效果（官方转述 / 公司口径）",
+        "value": "官网称每日合并的 Devin PR 较上一轮增加 95%，约 20% 的 Devin session 涉及安全工作，Devin Security 扫描过去两个月增长 5 倍。Citi 被写成在 14,000 名工程师中部署，称技术供应商支出节省 30%、ROI 超过 20x；Gap 称上线不到三个月挽回了本会因停机损失的数百万美元销售。这些效果数字均为公司转述，未见独立审计。TNW 引述知情人士称 Avenir 累计投入约 10 亿美元，此为非官方口径，不作为主数字",
+        "source_type": "官方公布",
+        "source_url": "https://cognition.com/blog/cognition-at-78b"
+      }
+    ],
+    "why_it_works": "编码代理赛道已经从演示走进大企业的工程流程。Cognition 这次要讲的不是又一个模型榜，而是 Devin 开始以团队同事的方式盯住一整块软件，并把安全扫描做成增长极。超大规模融资和公司自己给出的新 run-rate，让它继续站在这个品类的最前端，但收入口径前后并不完全咬合，引用时必须把 9 月和 12 月的数字分开写。",
+    "takeaway": "这是本窗口金额最大、且有官网公告与 Bloomberg / TNW 交叉的一条，也是对 10 月 24 日既有条目的重大更新，沿用同一 id。官方确认的是超过 30 亿美元融资和 780 亿美元估值；14 亿美元是公司自称的 run-rate，不是已审计年收入。9 月「跨越 10 亿美元」与本次「nearly $900M」应并存。Avenir 累计约 10 亿美元只来自知情人士。下一看绝对收入和安全产品是否改写收入结构。",
+    "innovation_score": 8,
+    "business_score": 10,
+    "tags": [
+      "Devin",
+      "编码Agent",
+      "run-rate",
+      "重大更新",
+      "超大规模融资"
+    ],
+    "website": "https://cognition.com",
+    "sources": [
+      "https://cognition.com/blog/cognition-at-78b",
+      "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"
+    ],
+    "uncertain_points": "官网未给出精确到分钟的时区戳，TNW 标注 2026-12-03 18:34 UTC。9 月公司博客曾写跨越 10 亿美元 run-rate，本次改称 nearly $900M，口径如何衔接未见解释。14 亿美元、PR 增幅、安全扫描 5 倍、Citi 与 Gap 的效果数字均为公司或客户口径。Avenir 累计投入约 10 亿美元仅为 TNW 所引知情人士，不作官方数字。"
+  },
+  {
+    "id": "baseten-3b-series-g-30b-inference-os",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "profitable",
+    "name": "Baseten",
+    "one_liner": "为企业提供训练、推理与智能体执行统一平台的旧金山公司，于 12 月 3 日宣布 30 亿美元 G 轮、估值 300 亿美元，并称自上一轮以来 ARR 增至三倍；未公布 ARR 绝对值",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Baseten 自称是「智能的操作系统」，把模型训练、推理和智能体执行放在同一平台上，产品包括负责路由与治理的 Grid、给智能体用的隔离沙箱 Sandboxes，以及用于开源权重量模型微调与强化学习的 Loops，并与 Dedicated Inference、Model APIs 和 Training 一起运行。公司 2019 年成立于旧金山。联合创始人兼 CEO Tuhin Srivastava 于 2026-12-03 在官网宣布完成 30 亿美元 G 轮，估值达到 300 亿美元，由 Sands Capital 与 Altimeter Capital 领投；GlobeNewswire 同日 11:00 ET 发出官方新闻稿，写明资金按 260 亿美元和 300 亿美元两档估值分两笔募集，累计融资超过 50 亿美元。官方称自上一轮融资以来 ARR 增长 3 倍，过去 12 个月净美元留存超过 400%，企业业务环比增长 6 倍，但未给出 ARR 绝对值。具名客户包括 Canva、Cognition、Coinbase、Datadog、HubSpot。新闻稿还写有 thousands of customers now running production AI，此为公司口径。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方公布）",
+        "value": "官网写道：Today we're thrilled to announce our $3B Series G, bringing Baseten to a $30B valuation。GlobeNewswire 确认由 Sands Capital 与 Altimeter Capital 领投，并写 Capital was raised across two tranches at $26 billion and $30 billion, respectively；About 栏写 valued at $30 billion and has raised more than $5 billion",
+        "source_type": "官方公布",
+        "source_url": "https://www.baseten.co/blog/announcing-our-series-g/"
+      },
+      {
+        "label": "ARR 与留存（公司自述，无绝对值）",
+        "value": "官网与新闻稿均称 grow ARR 3x since our last fundraise, maintain net dollar retention of more than 400% over the past 12 months, and grow our enterprise business 6x QoQ。未公布 ARR 绝对金额",
+        "source_type": "官方公布",
+        "source_url": "https://www.baseten.co/blog/announcing-our-series-g/"
+      },
+      {
+        "label": "客户（官方公布）",
+        "value": "官网与 GlobeNewswire 点名 Canva、Cognition、Coinbase、Datadog、HubSpot 等在平台上运行生产负载。新闻稿另称 thousands of customers，此为公司口径，未见独立客户总数核验",
+        "source_type": "官方公布",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html"
+      }
+    ],
+    "why_it_works": "企业把开源模型搬进生产之后，真正花钱的地方变成了路由、隔离执行和持续训练。Baseten 把这三件事收进一个平台，并用 Canva、Datadog、HubSpot 这类已在生产中的客户来证明它不只是又一层推理 API。本轮的看点是 300 亿美元估值和官方给出的 ARR 倍数、留存，而不是已经公开的绝对收入。",
+    "takeaway": "这是本窗口规模上仅次于 Cognition 的一条，有官网博客和 GlobeNewswire 官方稿交叉。引用时要写清：300 亿美元是公告口径，资金按 260 亿和 300 亿两档估值分两笔募集，两笔各自金额未拆开；ARR 三倍和 400% NDR 是公司口径，没有绝对值。下一看绝对 ARR 能否披露。",
+    "innovation_score": 8,
+    "business_score": 9,
+    "tags": [
+      "推理基础设施",
+      "G轮",
+      "开源模型",
+      "ARR倍数",
+      "企业服务"
+    ],
+    "website": "https://www.baseten.co",
+    "sources": [
+      "https://www.baseten.co/blog/announcing-our-series-g/",
+      "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html"
+    ],
+    "uncertain_points": "未披露 ARR 绝对金额。「数千家客户」为公司口径。两档估值（260 亿 / 300 亿美元）如何对应两笔 tranche、各自募集多少，公告未拆开。"
+  },
+  {
+    "id": "aikido-370m-series-c-4b-autonomous-cyber",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "both",
+    "name": "Aikido Security",
+    "one_liner": "比利时 AI 原生网络安全公司于 12 月 3 日宣布由现有投资人 PSG Equity 领投的 3.70 亿美元 C 轮、估值 40 亿美元；官方称收入自 B 轮以来增至五倍，近 1 亿美元收入仅见 FT 经 TechCrunch 转述",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Aikido Security 总部位于比利时根特，由 Willem Delbare 等人于 2022 年创办，做覆盖代码、云、运行时和进攻性安全的统一平台，目标是用智能体发现并自动修复漏洞，而不是再堆一套检测工具。公司于 2026-12-03 在官网宣布完成 3.70 亿美元 C 轮，估值 40 亿美元；GlobeNewswire 同日 11:54 ET 发出官方新闻稿，写明这是一场由现有投资人 PSG Equity 领投的预先轮，距 DST Global 领投的 6000 万美元 B 轮约 10 个月，当时成为欧洲最快达到独角兽的网络安全公司。新投资人包括阿布扎比投资局全资子公司、Headline、Macquarie Capital Venture Capital，以及安大略教师养老金计划旗下 Teachers’ Venture Growth。官方新闻稿称 Since then, revenue has grown five fold，超过 20 万个团队使用 Aikido，客户包括 Revolut、Deel、ŌURA、Runway、Lovable 和 Toyota，并计划员工从 400 人增至 2027 年 700 人以上。TechCrunch 同日报道交叉了金额与估值，并写累计融资 4.55 亿美元（称来自公司网站）；另转述 Financial Times：收入自 1 月以来 surged 400% to nearly $100 million。近 1 亿美元这一绝对数字未见官方稿，不能写成公司已公布的收入。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方公布）",
+        "value": "官网写 Ten months after our Series B, we've raised $370M at a $4B valuation。GlobeNewswire 确认由现有投资人 PSG Equity 领投，并写明距 DST Global 领投的 $60 million Series B 约 10 个月，估值由此前的独角兽水平增至四倍",
+        "source_type": "官方公布",
+        "source_url": "https://www.aikido.dev/blog/funding-series-c"
+      },
+      {
+        "label": "收入（官方只给倍数；绝对数字为媒体转述）",
+        "value": "GlobeNewswire 官方稿写 Since then, revenue has grown five fold，未给基数或绝对金额。TechCrunch 转述 Financial Times：Its revenue has surged 400% since January to nearly $100 million。近 1 亿美元仅见 FT / TechCrunch，不是官网原文。累计约 4.55 亿美元融资为 TechCrunch 称来自公司网站",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+      },
+      {
+        "label": "客户规模（官方公布，与部分页面文案不一致）",
+        "value": "官方新闻稿称 More than 200,000 teams use Aikido，并点名 Revolut、Deel、ŌURA、Runway、Lovable 和 Toyota。TechCrunch 写 used by more than 200,000 teams globally, up from 100,000 in January。检索时官网部分营销文案仍可见 100k+ teams，与新闻稿 20 万口径不一致，不能合并成单一用户数",
+        "source_type": "官方公布",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3415108/0/en/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense.html"
+      }
+    ],
+    "why_it_works": "漏洞被公开到被利用的窗口已经从按月变成按小时，Aikido 把卖点从「再做一层检测」改成「自动修复」。欧洲网络安全公司里，它用 10 个月内估值翻四倍和官方给出的收入五倍，成为本窗口应用叙事较完整的一条欧洲案例。对观察站来说，要把官方已确认的融资、估值、团队数，和只出现在 FT 里的近 1 亿美元收入拆开写。",
+    "takeaway": "官方确认的是 3.70 亿美元 C 轮和 40 亿美元估值，以及收入增至五倍、超过 20 万个团队。将近 1 亿美元写成「官方公布的年收入」会比实际材料更满。官网营销文案与新闻稿的团队数也不一致。下一看官方是否亲自确认绝对收入，以及 10 万 / 20 万口径能否统一。",
+    "innovation_score": 8,
+    "business_score": 9,
+    "tags": [
+      "网络安全",
+      "C轮",
+      "自动修复",
+      "欧洲",
+      "收入倍数"
+    ],
+    "website": "https://www.aikido.dev",
+    "sources": [
+      "https://www.aikido.dev/blog/funding-series-c",
+      "https://www.globenewswire.com/news-release/2026/12/03/3415108/0/en/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense.html",
+      "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    ],
+    "uncertain_points": "近 1 亿美元收入仅见 Financial Times，经 TechCrunch 转述，官方新闻稿只写五倍、未给基数。累计 4.55 亿美元来自 TechCrunch 对官网的转述。官网部分页面仍写 100k+ teams，与新闻稿超过 20 万团队不一致。"
+  },
+  {
+    "id": "method-security-140m-series-b-1-4b-sovereign-cyber",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "profitable",
+    "name": "Method Security",
+    "one_liner": "面向关键机构与政府的主权网络能力平台于 12 月 3 日宣布，由 Elad Gil 与 Thrive Capital 领投的 1.40 亿美元 B 轮、估值 14 亿美元；未公布收入或客户家数",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Method Security 由曾在美国政府担任网络行动人员、并在 Palantir 和 Shield AI 工作过的 Sam Jones、Sean Hacker 和 Daniel Kelly 于 2023 年创办，做面向关键机构和政府的「主权网络能力」平台：在客户完全可控的前提下，用 AI 做受控压力测试、技战法开发和自动修复。公司于 2026-12-03 在官网宣布完成 1.40 亿美元 B 轮，估值 14 亿美元，由 Elad Gil 与 Thrive Capital 领投。官网称平台已部署于 Fortune 100、美国政府及 Department of War，客户用它按前沿对手的方式对全球资产做受控压力测试、开发技战法、自动修复并狩猎威胁。PYMNTS 同日确认周四（12 月 3 日）宣布，估值为 14 亿美元，并提到华尔街日报亦有报道。公司未公布收入、ARR 或客户家数绝对值。引用官方客户范围时，应保留其自称的 Department of War，不要自行改写。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方公布）",
+        "value": "官网 2026-12-03 写道：Method Security has raised a $140M Series B at a $1.4B valuation, led by Elad Gil and Thrive Capital。PYMNTS 确认 The company’s Series B round, announced Thursday (Dec. 3), values Method at $1.4 billion",
+        "source_type": "官方公布",
+        "source_url": "https://www.method.security/blog/series-b"
+      },
+      {
+        "label": "部署范围（公司自述）",
+        "value": "官网称 Today, Method is deployed across the Fortune 100, U.S. Government, and Department of War。未公布收入、ARR 或客户家数",
+        "source_type": "官方公布",
+        "source_url": "https://www.method.security/blog/series-b"
+      }
+    ],
+    "why_it_works": "关键机构和政府要的不是又一套外包红队，而是能在自己可控环境里持续做压力测试和自动修复的系统。Method 的创始团队同时有政府网络行动和 Palantir、Shield AI 的软件交付经验，这条故事对它要服务的客户很匹配。本窗口能核实的是已关闭的超 1 亿美元融资和 14 亿美元估值，不是已经公开的收入。",
+    "takeaway": "有官网公告和 PYMNTS 交叉，融资与估值写得清楚。不要补写未披露的收入或客户数；Department of War 是官方用词，引用时不要改成其他机构名。下一看是否出现可复核的收入或具名商业客户。",
+    "innovation_score": 7,
+    "business_score": 8,
+    "tags": [
+      "网络安全",
+      "B轮",
+      "政府",
+      "主权能力",
+      "压力测试"
+    ],
+    "website": "https://www.method.security",
+    "sources": [
+      "https://www.method.security/blog/series-b",
+      "https://www.pymnts.com/news/investment-tracker/2026/method-security-raises-140-million-amid-ai-attack-concerns/"
+    ],
+    "uncertain_points": "无公开收入或客户家数。官网未给出精确到分钟的时区戳，PYMNTS 写明周四（12 月 3 日）宣布。华尔街日报报道本运行未打开原文，不以 WSJ 未核过的额外数字为准。"
+  },
+  {
+    "id": "channel-talk-30b-krw-500b-krw-arr-alf-agent",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "both",
+    "name": "Channel Talk",
+    "one_liner": "韩企 Channel Corporation 于 12 月 3 日宣布再获 Atinum、Krafton 与 Kiwoom 合计 300 亿韩元投资，并称 AI 代理 ALF 带动 ARR 突破 500 亿韩元；引用时按官方原文，不另做美元换算",
+    "category": "客服销售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Channel Corporation 运营客户 AI 平台 Channel Talk（채널톡），把聊天客服、CRM、影像通话、团队通讯与 AI 代理 ALF、语音 ALF 放在一起，面向中小企业和大企业的客户咨询。韩国官网 2026-12-03 宣布，公司获得 Atinum Investment、Krafton、Kiwoom Investment 合计 300 亿韩元投资，累计融资约 810 亿韩元，并称因 ALF 客户增加，年经常性收入（ARR）已突破 500 亿韩元；ALF 在无咨询坐席介入下自行解决的咨询月均 130 万件，平台被用于全球 22 个国家、约 25 万家企业。日本法人同日 11:20 JST 在 PR TIMES 发布对应稿，按 2026-11-25 汇率将本轮写作约 35 亿日元（300 亿韩元），累计约 96 亿日元（约 810 亿韩元），ARR 约 50 亿日元（500 亿韩元），并写截至 2026 年 10 月全球 22 国、25 万以上渠道，日本国内 ARR 亦已突破 10 亿日元。韩文稿代表为최시원，日文公司栏写代表取締役 CEO 崔在鎔，职务名称不要自行合并成同一人。韩国官网正文有一处「30일 밝혔다」，与页面日期 12 月 3 日及日本稿时间戳不一致，更像套话或笔误，不宜写成 11 月 30 日宣布。美元换算非官方，不以第三方汇率作为主数字。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "韩国官网 2026-12-03 写：에이티넘인베스트먼트, 크래프톤, 키움인베스트먼트로부터 300억원의 투자를 유치，누적 투자 유치 금액은 약 810억원。PR TIMES 日文官方稿写约 35 亿日元（300 亿韩元），累计约 96 亿日元（约 810 亿韩元），并注明按 2026-11-25 汇率",
+        "source_type": "官方公布",
+        "source_url": "https://channel.io/kr/blog/articles/funding-2026-press-64115fe1"
+      },
+      {
+        "label": "ARR 与使用量（官方公布）",
+        "value": "韩国官网称因 ALF 导入客户增加，ARR 500억원을 돌파，ALF 在无咨询坐席介入下自行解决的咨询月均 130만 건，并写全球 22 개국 25만여 기업。日文官方稿对应为 ARR 约 50 亿日元（500 亿韩元），月均 130 万件，截至 2026 年 10 月 22 国、25 万以上渠道，日本国内 ARR 突破 10 亿日元。引用时用官方原文，不另做美元换算",
+        "source_type": "官方公布",
+        "source_url": "https://prtimes.jp/main/html/rd/p/000000197.000029184.html"
+      }
+    ],
+    "why_it_works": "客服 AI 代理常停留在演示或单点机器人，Channel Talk 把它嵌进已经在用的咨询渠道里，并用官方 ARR 和使用量来证明这不只是功能更新。本窗口少有同时给出已关闭融资和经常性收入绝对数字的应用案例，这条因此值得单列。换算和代表姓名不要自行加工。",
+    "takeaway": "官方确认的是 300 亿韩元新投资和 ARR 突破 500 亿韩元，以及月均 130 万件由 ALF 独立解决的咨询。不要用第三方美元换算替代官方数字；也不要把韩国官网那句「30日宣布」写成另一天。下一看日本和美国扩张是否继续反映在 ARR 上。",
+    "innovation_score": 7,
+    "business_score": 9,
+    "tags": [
+      "客服Agent",
+      "ARR",
+      "韩国",
+      "ALF",
+      "官方收入"
+    ],
+    "website": "https://channel.io",
+    "sources": [
+      "https://channel.io/kr/blog/articles/funding-2026-press-64115fe1",
+      "https://prtimes.jp/main/html/rd/p/000000197.000029184.html"
+    ],
+    "uncertain_points": "韩国官网正文有一处「30일 밝혔다」与 12 月 3 日页面日期、日本稿 12 月 3 日 11:20 不一致，不宜写成 11 月 30 日宣布。日元与韩元对 ARR 的换算与融资所用 11-25 汇率并不严格成比例，引用时用官方原文。韩文代表최시원与日文代表取締役 CEO 崔在鎔不要自行合并为同一人。第三方美元 ARR 换算非官方。"
+  },
+  {
+    "id": "pangram-50m-series-a-a16z-ai-detection",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "profitable",
+    "name": "Pangram",
+    "one_liner": "纽约 AI 生成内容检测公司（文本、图像和视频）于 12 月 3 日宣布由 a16z 领投的 5000 万美元 A 轮；本轮估值官方未披露，不得写成 2.50 亿美元",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Pangram Labs（曾用名 Checkfor.ai）由 CEO Max Spero 等人在纽约创办，做 AI 生成内容检测，覆盖文本、图像，并扩展到视频。Spero 于 2026-12-03 在官网宣布完成 5000 万美元 A 轮，由 Andreessen Horowitz（a16z）领投，FirstMark、Menlo Ventures、ScOp Venture Capital 和 Haystack 参与，资金将用于推进文本、图像和视频检测。Bloomberg Law 同日报道交叉了 5000 万美元和领投方，并写明 The company did not disclose its current valuation；彭博还回溯其 7 月 900 万美元一轮当时估值约 5000 万美元，那是上一轮的既有报道，不是本轮估值。Silicon Republic 曾出现估值数字，但又在当日修订，删除「早期融资公告中误放的不准确信息」；The Next Web 一度转述 Silicon Republic 的 2.50 亿美元估值。鉴于官方未公布、彭博明确写未披露、且 Silicon Republic 已删除不准确信息，本轮估值不得写成 2.50 亿美元。公司称误报率约万分之一，TNW 标明未经独立核查；Substack 于 7 月接入其检测器，为媒体报道。本轮未见公开收入。",
+    "metrics": [
+      {
+        "label": "融资（官方公布，彭博交叉）",
+        "value": "官网 2026-12-03 写道：we've raised $50 million in Series A led by Andreessen Horowitz (a16z), with participation from FirstMark, Menlo Ventures, ScOp Venture Capital, and Haystack。Bloomberg Law 确认金额与领投方",
+        "source_type": "官方公布",
+        "source_url": "https://www.pangram.com/blog/series-a"
+      },
+      {
+        "label": "估值（官方未披露）",
+        "value": "Bloomberg Law 原文：The company did not disclose its current valuation。Silicon Republic 一度出现估值数字后已修订删除不准确信息；TNW 曾转述的 2.50 亿美元不得作为本轮估值使用",
+        "source_type": "媒体报道",
+        "source_url": "https://news.bloomberglaw.com/artificial-intelligence/andreessen-horowitz-leads-round-for-ai-detection-startup-pangram"
+      }
+    ],
+    "why_it_works": "生成式内容已经进入出版和平台审核流程，检测器不再只是实验室指标。Pangram 用 a16z 领投的 A 轮和已有外部使用（如 Substack 接入）进入本窗口，但它卖的仍是检测准确率故事，官方没有给出收入或本轮估值。",
+    "takeaway": "可以写的是已关闭的 5000 万美元 A 轮和领投方。不能写的是 2.50 亿美元估值。误报率是公司口径，收入未披露。下一看估值若被官方确认，以及付费客户是否公开。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "AI检测",
+      "A轮",
+      "a16z",
+      "内容安全"
+    ],
+    "website": "https://www.pangram.com",
+    "sources": [
+      "https://www.pangram.com/blog/series-a",
+      "https://news.bloomberglaw.com/artificial-intelligence/andreessen-horowitz-leads-round-for-ai-detection-startup-pangram",
+      "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection"
+    ],
+    "uncertain_points": "本轮估值官方未披露，不得使用曾被 Silicon Republic 删除、又被 TNW 转述的 2.50 亿美元数字。无公开收入。误报率约万分之一为公司自述，TNW 标明未经独立核查。"
+  },
+  {
+    "id": "roger-healthcare-30m-series-a-home-health-ai",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "both",
+    "name": "Roger Healthcare",
+    "one_liner": "面向居家护理机构的 AI 平台于 12 月 3 日宣布由 M13 领投的 3000 万美元 A 轮，称已处理超过 400 万次访视、服务 350 多家机构，自种子轮以来收入增长 17 倍；无绝对 ARR",
+    "category": "医疗健康",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Roger Healthcare 由 Yusef Iskandar、Keyur Shah 和 Yunus Ansari 在旧金山创办，为居家护理机构自动完成访视文档、编码和入院评估：临床人员在访视中打开应用，由环境 AI 采集对话并生成 OASIS 评估和临床笔记，供人工审阅后写入机构的 EHR。公司于 2026-12-03 在官网宣布完成 3000 万美元融资，由 M13 领投，SignalFire、Digital Health Venture Partners、Underdog Labs、Berkeley SkyDeck 和 Alumni Ventures 参与，M13 的 Karl Alomar 与 Morgan Blumberg 加入董事会。官网称已处理超过 400 万次居家访视，服务超过 350 家机构，自一年多前的种子轮以来收入增长 17 倍；并称文档时间可从两小时降到 15 分钟，机构报告同一编制下收入能力提升 17%、临床人员流失降低 40%。Fortune 独家报道交叉了 3000 万美元 A 轮、领投方、350 家机构和 17 倍收入，但投资人名单未列 Alumni Ventures。具名客户包括 Concierge Home Care（官网称企业级采用率 95%，部署编码产品后报销率提升 9%）和为超过 1.7 万名患者服务的 New Day Healthcare（文档时间从 3 小时以上降到 45 分钟）。这些效果数字为公司或客户口径，无绝对 ARR。",
+    "metrics": [
+      {
+        "label": "融资（官方公布，Fortune 交叉）",
+        "value": "官网 2026-12-03 写 today announced $30 million in funding led by M13, with participation from SignalFire, Digital Health Venture Partners, Underdog Labs, Berkeley SkyDeck and Alumni Ventures。Fortune Exclusive（6:55 AM ET）确认 3000 万美元 A 轮及 M13 领投，但投资人名单未列 Alumni Ventures",
+        "source_type": "官方公布",
+        "source_url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+      },
+      {
+        "label": "使用量与收入倍数（公司自述，无绝对 ARR）",
+        "value": "官网称 Roger has powered more than 4 million patient visits and serves more than 350 home health agencies，since its seed round just over a year ago, Roger has grown revenue 17x。Fortune 交叉了 350 家机构和 17 倍收入。未公布绝对 ARR",
+        "source_type": "官方公布",
+        "source_url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+      },
+      {
+        "label": "效果指标（公司或客户口径）",
+        "value": "官网称文档时间从两小时降到 15 分钟，机构报告同一编制下收入能力提升 17%、人员流失降低 40%。New Day Healthcare（官网称服务超过 1.7 万名患者）称文档时间从 3 小时以上降到 45 分钟。Concierge Home Care 的 95% 采用率和报销提升 9% 同为官网转述。均未见第三方审计报表",
+        "source_type": "官方公布",
+        "source_url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+      }
+    ],
+    "why_it_works": "居家护理的文档负担发生在客厅而不是诊室，背景噪音和家人插话让通用医疗录音工具不好使。Roger 把评估、编码和入院做成一条工作流，并用访视量、机构数和收入倍数来证明它已经进入日常作业。本窗口它比很多只公布融资的医疗 AI 案例更完整，但绝对收入仍未公开。",
+    "takeaway": "官方确认了 3000 万美元融资、超过 400 万次访视、350 多家机构和 17 倍收入增长。17%、40%、15 分钟等效果是公司或客户口径；Fortune 与官网的投资人名单略有出入。下一看绝对 ARR 和独立效果复核。",
+    "innovation_score": 8,
+    "business_score": 8,
+    "tags": [
+      "居家护理",
+      "A轮",
+      "临床文档",
+      "医疗健康",
+      "收入倍数"
+    ],
+    "website": "https://www.rogerhealthcare.com",
+    "sources": [
+      "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back",
+      "https://www.fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/"
+    ],
+    "uncertain_points": "无绝对 ARR。文档耗时、收入能力 17%、流失降低 40%、报销提升 9% 等为公司或客户口径。Fortune 投资人名单未列官网中的 Alumni Ventures。"
+  },
+  {
+    "id": "hiverge-40m-plural-nvidia-algorithm-discovery",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "profitable",
+    "name": "Hiverge",
+    "one_liner": "剑桥算法发现公司于 12 月 3 日宣布获得 Plural 领投、NVIDIA 参与的 4000 万美元融资，并称已与空客合作改进观测卫星拍摄影像规划算法；官网未自称 A 轮",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Hiverge 由前 DeepMind 与剑桥研究者在英国剑桥创办，产品 Hive 编排研究型 AI 智能体，为企业按自有问题、数据和评估标准并行提出、测试并进化算法，应用场景包括高性能计算、物流、金融、量子计算和航空航天。公司于 2026-12-03 在官网宣布完成 4000 万美元融资，由 Plural 领投，NVIDIA 及既有投资人 Ahren、AIC、Flying Fish、10x Founders、1st Kind、Vela 参与。官网写明技术已被空客用于改进观测卫星规划拍摄影像、减少昂贵机动的算法，并引用 Airbus Defence and Space 优化工程师 Vincent Baudoui 的评价。Tech.eu 同日报道交叉了 4000 万美元、Plural 和 NVIDIA，并称其为 Series A，但官网标题只写 raised $40 million in funding led by Plural，未自称 A 轮；Tech.eu 还写 NVIDIA 的投资此前已宣布、部分新资金有的以前报道过。未见公开收入。轮次表述以官网为准，可注明媒体称为 A 轮。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "官网 2026-12-03 写 has raised $40 million in funding led by Plural, with participation from NVIDIA and existing investors (Ahren, AIC, Flying Fish, 10x Founders, 1st Kind, Vela)。官网未自称 Series A",
+        "source_type": "官方公布",
+        "source_url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on"
+      },
+      {
+        "label": "客户（官方公布）",
+        "value": "官网称技术已用于空客观测卫星的拍摄影像规划算法，并引用 Airbus Defence and Space 优化工程师 Vincent Baudoui：Their state-of-the-art approach delivered ingenious algorithms fitted to our problems, with measurable gains on real satellite mission scenarios。未公布收入或其他客户的量化结果",
+        "source_type": "官方公布",
+        "source_url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on"
+      }
+    ],
+    "why_it_works": "发现新算法长期依赖少数专家，Hiverge 把这件事做成可度量的企业研发产品，而不是再发一篇论文。空客的具名合作让它从研究故事走进可核对的应用场景。需要留在括号里的是：NVIDIA 入股可能早已部分公开，官网也没有把本轮称为 A 轮。",
+    "takeaway": "按 12 月 3 日官网稿收录已关闭的 4000 万美元融资和空客使用。不要把媒体的 Series A 称呼写成官方轮次，也不要忽略 Tech.eu 关于部分资金此前已报道的提醒。下一看是否出现更多生产客户和收入。",
+    "innovation_score": 8,
+    "business_score": 7,
+    "tags": [
+      "算法发现",
+      "DeepMind",
+      "NVIDIA",
+      "空客",
+      "企业研发"
+    ],
+    "website": "https://hiverge.ai",
+    "sources": [
+      "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
+      "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge"
+    ],
+    "uncertain_points": "官网未自称 Series A，轮次仅为媒体说法。Tech.eu 称 NVIDIA 投资此前已宣布，部分资金「有的以前报道过」。无公开收入。团队规模等媒体数字未作为主指标。"
+  },
+  {
+    "id": "inspace-7-5m-eur-nova-geo-ai-search",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "profitable",
+    "name": "InSpace",
+    "one_liner": "荷兰公司于 12 月 3 日宣布获得 ALLSAFE Group 与 Rabobank 领投的 750 万欧元成长资金，用于其面向中小企业的搜索与生成式引擎可见度平台 Nova；称自 2026 年 1 月以来收入增至五倍，现有超过 500 名客户",
+    "category": "营销内容",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "InSpace 总部位于荷兰埃因霍温 High Tech Campus，开发 AI 平台 Nova，帮助中小企业出现在 Google 搜索以及 ChatGPT、Gemini、Perplexity 等生成式答案中，并辅以面向社交媒体的 Aura。公司于 2026-12-03 宣布获得 750 万欧元成长资金，由 ALLSAFE Group 与 Rabobank 领投；GlobeNewswire 同日 03:00 ET 发出官方新闻稿，官网博客电头为 Eindhoven, 3 December 2026。官方称自 2026 年 1 月以来收入增长五倍，现有超过 500 名客户，过去一年团队从 20 人增至 120 人，并已从荷兰扩展到比利时、德国、挪威，最近在美国开设办公室。新闻稿未使用传统的种子轮或 A 轮名称，只写 growth capital / funding round。ALLSAFE Group CEO Eric Stubbé 在官方稿中称自己也在使用该平台。未见绝对 ARR。Google 日搜索量和 ChatGPT 日提示量等是行业背景数字，不应写成 InSpace 自己的指标。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "官网与 GlobeNewswire 均写 InSpace has raised €7.5 million in a funding round led by ALLSAFE Group and Rabobank。未标明传统轮次名称，只称为成长资金",
+        "source_type": "官方公布",
+        "source_url": "https://inspace.io/blog/inspace-raises-7-5-million-euro-growth-capital"
+      },
+      {
+        "label": "收入倍数与客户数（公司自述，无绝对 ARR）",
+        "value": "官网写 Since January 2026, revenue has grown fivefold and the company now has more than five hundred customers。团队过去一年从 20 人增至 120 人。未公布绝对收入",
+        "source_type": "官方公布",
+        "source_url": "https://inspace.io/blog/inspace-raises-7-5-million-euro-growth-capital"
+      }
+    ],
+    "why_it_works": "中小企业正在同时面对传统搜索和 AI 答案框，InSpace 把 SEO 和生成式引擎优化做成一个面向中小客户的产品，而不是只卖给大品牌的咨询。官方同时给出融资、收入倍数和客户数，使这条达到收录线；缺的是绝对收入。",
+    "takeaway": "可以引用的是 750 万欧元成长资金、收入五倍和超过 500 名客户，来源为官网与 GlobeNewswire。不要把行业背景里的搜索或提示量写成公司指标，也不要添写官方英文稿未出现的投资人。下一看绝对 ARR。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "GEO",
+      "SEO",
+      "中小企业",
+      "荷兰",
+      "成长资金"
+    ],
+    "website": "https://inspace.io",
+    "sources": [
+      "https://inspace.io/blog/inspace-raises-7-5-million-euro-growth-capital",
+      "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html"
+    ],
+    "uncertain_points": "无绝对 ARR。「成长资金」未标明传统轮次。部分聚合页提到的其他投资人未出现在官方英文稿中，不以之添写。"
+  },
+  {
+    "id": "resolvd-7m-seed-hospital-supply-chain-ai",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "profitable",
+    "name": "Resolvd",
+    "one_liner": "为美国医院供应链提供「AI 劳动力」的纽约公司于 12 月 3 日宣布由 Flare Capital Partners 领投的 700 万美元种子轮，并点名与 Emory Healthcare 合作；文中节约金额是机会识别案例，不是公司收入",
+    "category": "医疗健康",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Resolvd 由曾在 PepsiCo 做供应链 ERP、后在 Capital One 搭建企业支付基础设施的 Ananth Manivannan 在纽约创办，为美国医院供应链提供可持续识别节约机会、执行对账和供应商协调、并在人工监督下完成系统更正的 AI 劳动力平台。公司于 2026-12-03 在官网宣布完成 700 万美元种子轮，由 Flare Capital Partners 领投，Morningside Ventures、Rock Health Capital 以及 23andMe 创始人 Anne Wojcicki 参与；此前投资人包括 Datadog CEO Olivier Pomel 和 Hugging Face CEO Clément Delangue。官网点名 Emory Healthcare 是合作健康系统之一，用于采购与合约中的财务对账、供应商义务核查和已谈判协议的价值回收。文中列举的 60 万美元超额采购、120 万美元未收回返利等，是平台识别出的机会案例，不是公司收入，也不是已审计的累计节约成果。FinSMEs 同日交叉了金额和投资人。未见公开收入或付费客户总数。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "官网 2026-12-03 写 today announced a $7 million Seed financing led by Flare Capital Partners, with participation from Morningside Ventures, Rock Health Capital, and Anne Wojcicki, Founder of 23andMe。此前投资人包括 Olivier Pomel 与 Clément Delangue。FinSMEs 同日确认金额与投资人",
+        "source_type": "官方公布",
+        "source_url": "https://resolvd.ai/blog/resolvd-raises-7m-seed"
+      },
+      {
+        "label": "合作医院（官方公布）",
+        "value": "官网称 Emory Healthcare is among the health systems working with Resolvd。文中 60 万美元超额采购、120 万美元未收回返利等是机会识别案例，不是公司收入或已审计节约总额",
+        "source_type": "官方公布",
+        "source_url": "https://resolvd.ai/blog/resolvd-raises-7m-seed"
+      }
+    ],
+    "why_it_works": "医院供应链并不缺报表，缺的是有人把对账和追回做完。Resolvd 把「AI 劳动力」放在执行层，并已经与具名的健康系统合作，这使它区别于又一块采购分析看板。本窗口能核实的是种子轮和合作关系，不是已经进账的节约金额。",
+    "takeaway": "官方确认 700 万美元种子轮和与 Emory Healthcare 的合作。不要把案例里的节约机会写成公司收入或已审计成果。下一看付费客户数和可复核的回收金额。",
+    "innovation_score": 7,
+    "business_score": 6,
+    "tags": [
+      "医院供应链",
+      "种子轮",
+      "医疗健康",
+      "AI劳动力"
+    ],
+    "website": "https://resolvd.ai",
+    "sources": [
+      "https://resolvd.ai/blog/resolvd-raises-7m-seed",
+      "https://www.finsmes.com/2026/12/resolvd-raises-7m-in-seed-funding.html"
+    ],
+    "uncertain_points": "无收入或付费客户总数。文中节约金额是机会识别，不是已审计累计成果。"
+  },
+  {
+    "id": "assuric-2m-gbp-seed-healthcare-compliance-agents",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "both",
+    "name": "Assuric",
+    "one_liner": "伦敦医疗合规智能体平台于 12 月 3 日宣布由 Eka Ventures 领投的 200 万英镑种子轮，称已有 120 多家健康科技公司与医疗机构使用；欧元换算不以 EU-Startups 为准",
+    "category": "医疗健康",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Assuric 由仍在执业的 NHS 医生 Paul Jewell 与前 Palantir 工程师 Matt Jennings 于 2024 年在伦敦创办，通过 Entrepreneur First 结识，做医疗合规智能体平台，覆盖临床安全、数据保护、网络安全、质量管理与医疗器械法规，并映射 DCB0129、DCB0160、NHS DTAC、DSPT、ISO 与英欧 MDR 等框架。智能体负责跟踪产品变更、抽取证据、起草文档，关键决策仍由临床安全官等人员签署。公司于 2026-12-03 在官网宣布完成 200 万英镑种子轮，由 Eka Ventures 领投，Founders Capital、Proximo Ventures 及天使参与。官网称超过 120 家健康科技公司与医疗机构已经使用 Assuric，包括 Accurx、DrDoctor、Limbic、Tandem、Circle Health Group，以及英格兰和威尔士的多家 NHS trust；并称客户留存 99%，在数百次评估中没有客户未通过审计。EU-Startups 同日报道交叉了宣布日与领投方，但标题与正文的欧元换算并不一致，主数字以官网 200 万英镑为准。未见 ARR。",
+    "metrics": [
+      {
+        "label": "融资（官方公布）",
+        "value": "官网写 we've raised £2M in seed funding, led by Eka Ventures, with participation from Founders Capital, Proximo Ventures and angel investors。EU-Startups 标题与正文的欧元换算不一致，不以欧元数作为官方数字",
+        "source_type": "官方公布",
+        "source_url": "https://www.assuric.com/blog/2m-seed-round"
+      },
+      {
+        "label": "客户与留存（公司自述）",
+        "value": "官网称 More than 120 healthtech companies and healthcare organisations already use Assuric，并点名 Accurx、DrDoctor、Limbic、Circle Health Group 及英格兰和威尔士的 NHS trust。另称 99% customer retention, and not one of our customers has failed an audit across hundreds of assessments。无 ARR",
+        "source_type": "官方公布",
+        "source_url": "https://www.assuric.com/blog/2m-seed-round"
+      }
+    ],
+    "why_it_works": "医疗软件越来越好写，真正卡住上线的是安全和合规证据。Assuric 由仍在执业的 NHS 医生和前 Palantir 工程师来做这件事，并把智能体放在取证和文档上，而不是绕过监管。120 多家已使用机构和具名 NHS 客户，使这条种子轮有足够的应用信号。",
+    "takeaway": "官方数字是 200 万英镑种子轮和 120 多家客户，不要用 EU-Startups 不一致的欧元换算替代。99% 留存和「审计全通过」是公司自述。下一看 ARR 和英国以外市场能否落地。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "医疗合规",
+      "种子轮",
+      "NHS",
+      "智能体",
+      "英国"
+    ],
+    "website": "https://www.assuric.com",
+    "sources": [
+      "https://www.assuric.com/blog/2m-seed-round",
+      "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/"
+    ],
+    "uncertain_points": "无 ARR。99% 留存和「数百次评估中无客户未通过审计」为公司自述。EU-Startups 欧元换算不一致，主数字以官网 200 万英镑为准。"
+  },
+  {
+    "id": "lexiang-joyin-hundreds-of-millions-cny-pre-a-plus-home-humanoid",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "both",
+    "name": "乐享科技（元点 Zeroth）",
+    "one_liner": "苏州消费级具身智能公司于 12 月 3 日首次正式官宣，已于 9 月完成数亿元 Pre-A+ 轮，并称家用人形机器人「小迷你」截至 11 月底交付超 2000 台；精确金额和估值未披露",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "苏州乐享智能科技有限公司（对外品牌元点 / Zeroth，官网署 Suzhou JoyIn Intelligent Technology Co., Ltd.）做消费级、家用场景的小尺寸人形机器人，产品包括「小迷你」M1 和公司称为万元级本体的「小桥」Bridge。2026-12-03，新京报贝壳财经、澎湃新闻、北京商报等报道，公司宣布已于今年 9 月完成数亿元 Pre-A+ 轮融资，由苏创投、渝富高质基金、吴中创投、吴中经开创投、卓璞资本等联合投资，光源资本任独家财务顾问；并称创业一年半以来连续完成五轮融资，累计融资金额突破 10 亿元。交割发生在 9 月，但面向公众的正式披露落在本窗口。新京报还转述，面向家用场景的「小迷你」自年初发布以来，截至 11 月底已交付超 2000 台，年内单月交付能力将突破 3000 台，目前以 B 端合作为主，已进入康养、幼儿园、智能家居等场景；迪士尼官方 IP 合作的瓦力复刻款「已进入内测待发布阶段，将于 12 月面市」。2026 年 7 月已有媒体专访使用「融资 10 亿」表述，因此「累计突破 10 亿元」不宜当作本窗口才首次跨越的新里程碑。2026-11-26 雪豹财经社引述知情人士所称「投后估值超过 50 亿元」及「已启动新一轮融资」，当时公司未回复置评，不是 12 月 3 日官方口径，不得当作已确认数字。精确轮次金额未见披露。",
+    "metrics": [
+      {
+        "label": "融资（12 月 3 日官方宣布，交割在 9 月）",
+        "value": "新京报贝壳财经 2026-12-03 16:31 报道：12月3日，乐享科技宣布已于今年9月完成数亿元 Pre-A+ 轮融资，创业一年半以来连续完成五轮融资，累计融资金额突破10亿元。澎湃新闻同日确认投资方为苏创投、渝富高质基金、吴中创投、吴中经开创投、卓璞资本等，光源资本任独家财务顾问。精确金额未披露",
+        "source_type": "官方公布",
+        "source_url": "https://www.bjnews.com.cn/detail/1796285582129171.html"
+      },
+      {
+        "label": "交付量（公司自述）",
+        "value": "新京报转述：面向家用场景的小尺寸人形机器人M1——“小迷你”自年初发布以来，截至十一月底已交付超两千台，年内单月交付能力将突破三千台。目前以 B 端合作为主力。未见独立出货审计",
+        "source_type": "创始人自述",
+        "source_url": "https://www.bjnews.com.cn/detail/1796285582129171.html"
+      }
+    ],
+    "why_it_works": "消费级家用人形机器人一直缺少可核对的交付数字。乐享科技在 12 月 3 日把 9 月已经完成的数亿元 Pre-A+ 正式说出来，并给出截至 11 月底超 2000 台的交付口径，使它从持续流传的融资传闻变成可引用的官方宣布。必须同时写清：交割不在今天，精确金额和估值也还没给。",
+    "takeaway": "本窗口收录的是公司首次正式官宣，而不是 9 月交割本身。数亿元是区间，「累计破 10 亿元」与 7 月已出现的「融资 10 亿」如何衔接未见拆账；「逾 50 亿元估值」只来自 11 月未获公司确认的知情人士稿。2000 台交付是公司口径。下一看精确金额、估值和独立出货交叉。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "人形机器人",
+      "具身智能",
+      "Pre-A+",
+      "家用机器人",
+      "交付"
+    ],
+    "website": "https://www.zeroth0.com/",
+    "sources": [
+      "https://www.bjnews.com.cn/detail/1796285582129171.html",
+      "https://www.thepaper.cn/newsDetail_forward_34616194"
+    ],
+    "uncertain_points": "Pre-A+ 精确金额和本轮估值未披露。11 月 26 日知情人士所称「投后估值逾 50 亿元」及「已启动下一轮」未经公司确认。累计「突破 10 亿元」与 7 月已出现的「融资 10 亿」表述如何衔接，未见官方拆账。2000 台交付、3000 台月产能和「全球首款」等均为公司口径。"
+  },
+  {
+    "id": "zhongke-tianta-300m-cny-a-plus-plus-space-ai-driving",
+    "date_collected": "2026-12-04",
+    "status": "new",
+    "type": "profitable",
+    "name": "中科天塔",
+    "one_liner": "中科院西安光机所孵化的商业航天公司于近日宣布完成 3 亿元 A++ 轮，资金用于星载激光通信产线与「华山」航天 AI 大模型；36氪与《证券日报》的领投名单不完全一致",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "西安中科天塔科技股份有限公司是中国科学院西安光学精密机械研究所在商业航天领域的产业化平台，提出「太空智驾」路线：用星载激光通信做高速星间传输和在轨感知，用航天 AI 大模型「华山」做星上研判与自主决策。2026-12-03，每日经济新闻、36氪和《证券日报》先后报道，公司宣布完成 A++ 轮融资，金额 3 亿元，资金主要用于新一代星载激光通信终端产线建设及「华山」大模型研发升级与配套算力迭代，推动企业从软件服务商向「软硬一体型」企业转型。各稿均写「近日宣布完成」，交割日可能略早于见报日，但首次公开报道落在本窗口。投资方名单存在出入：36氪写「由建信投资领投，中银资产、西安财金、长安汇通、中信建投资本跟投」；《证券日报》2026-12-03 19:19 写得更全，「由建信金融资产投资有限公司和西投控股西安恒信资本管理有限公司旗下基金领投」，跟投为中银金融资产投资、西安财金投资集团、长安汇通私募基金、中信建投资本等旗下基金。硬件侧，《证券日报》称西安光机所与中科天塔联合打造的星载激光通信智能产线已正式投产，一期年产 600 套，规划 2027 年产能超千套，速率覆盖 5Gbps 至 100Gbps。软件侧，「华山」的卫星健康管理模块「已搭载“辰光一号”卫星完成在轨验证」。未见本轮披露的收入、利润或外部付费客户数。",
+    "metrics": [
+      {
+        "label": "融资金额（官方宣布，多家媒体交叉）",
+        "value": "36氪 2026-12-03 13:32 快讯：近日，“中科天塔”宣布完成A++轮融资，融资金额3亿元。每日经济新闻 12:28、《证券日报》19:19 均确认 3 亿元 A++ 轮",
+        "source_type": "官方公布",
+        "source_url": "https://www.36kr.com/newsflashes/4096028270952969"
+      },
+      {
+        "label": "投资方（两家媒体名单不完全一致）",
+        "value": "36氪写本轮融资由建信投资领投，中银资产、西安财金、长安汇通、中信建投资本跟投。《证券日报》写由建信金融资产投资有限公司和西投控股西安恒信资本管理有限公司旗下基金领投，跟投名单更完整。是否存在「西安恒信资本」共同领投，两处不一致，不能只采用其中一家的简化写法",
+        "source_type": "媒体报道",
+        "source_url": "http://www.zqrb.cn/gscy/qiyexinxi/2026-12-03/A1796289504917.html"
+      },
+      {
+        "label": "产线与在轨验证（公司 /《证券日报》转述）",
+        "value": "《证券日报》称产线一期年产激光通信终端 600 套，规划 2027 年产能超千套；「华山」卫星健康管理模块已搭载“辰光一号”卫星完成在轨验证。未见本轮收入或外部付费客户数",
+        "source_type": "媒体报道",
+        "source_url": "http://www.zqrb.cn/gscy/qiyexinxi/2026-12-03/A1796289504917.html"
+      }
+    ],
+    "why_it_works": "低轨星座把通信带宽和在轨响应变成瓶颈，中科天塔把激光通信终端和航天大模型捆成一条「太空智驾」产品线，而不是只卖模型。3 亿元是本窗口中国侧最清楚的单笔金额，但投资方名单还需要两家媒体对照着看，收入也还没有公开。",
+    "takeaway": "金额 3 亿元有 36氪、每经和《证券日报》交叉，可以引用。领投名单不要只写「建信投资」，因为《证券日报》还写了西投控股旗下西安恒信资本共同领投。产线和在轨验证是公司口径，本轮没有收入数字。下一看投资方口径能否统一，以及是否出现可核对的商业合同。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "商业航天",
+      "A++轮",
+      "激光通信",
+      "航天大模型",
+      "西安光机所"
+    ],
+    "website": "https://tianta.com.cn/",
+    "sources": [
+      "https://www.36kr.com/newsflashes/4096028270952969",
+      "https://www.nbd.com.cn/articles/2026-12-03/4666799.html",
+      "http://www.zqrb.cn/gscy/qiyexinxi/2026-12-03/A1796289504917.html"
+    ],
+    "uncertain_points": "各稿写「近日宣布完成」，精确交割日未公布。36氪与《证券日报》对是否有西安恒信资本共同领投不一致。未见收入、利润或外部付费客户。产线产能和在轨验证均为公司或报纸转述。"
+  }
+]
