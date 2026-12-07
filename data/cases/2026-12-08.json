@@ -1,0 +1,414 @@
+[
+  {
+    "id": "viktor-100m-series-b-2b-ai-employee",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "both",
+    "name": "Viktor（viktor.com）",
+    "one_liner": "官网 12 月 7 日宣布 DST Global 领投 1 亿美元 B 轮、估值 20 亿美元，并推出把整段业务结果交给 AI 员工的 Viktor Jobs；官方称超过 8 万个团队已注册使用。年化收入 5000 万美元是 9 月的公司口径，不是本次新披露的最新数字。",
+    "category": "生产力办公",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "viktor.com 由前 Meta 工程师 Fryd Wiatrowski 与 Peter Albert 于 2023 年在华沙创立，另有慕尼黑布局，做可以在 Slack 和 Microsoft Teams 里被整个团队共用的「AI 员工」Viktor：接入公司已有工具，拉数据、写报告、做仪表盘、做简单内部应用，也可以按日程执行任务。创始人在 12 月 7 日官方博客中回顾，团队最早做过浏览器代理 Alice 和邮件助手 Jace，因可靠性和成本模型无法规模化，几乎烧完现金后把实验产品放进自家 Slack，再于 2026 年 2 月中旬对外推出 Viktor。公司称演示视频首周播放 250 万次，随后通过 Slack 审核；今日同时发布 Viktor Jobs，让团队交给它的不再是单次任务，而是「把新线索变成客户」「把活动票卖完」这类结果，由它做计划、执行并在需要时拉入同事，不可撤销动作（对外发送或花钱）需先征得同意。Balderton 同日稿称客户已用 Viktor 做出近 3 万个内部工具。商业模式是面向团队的 AI 员工订阅/席位，精确定价未见官方罗列。本轮 1 亿美元 B 轮由 DST Global 领投，估值 20 亿美元；Accel、Balderton、Bek Ventures、QuantumLight、European Tech Collective、Efficient VC 以及 Miro 联合创始人 Andrey Khusid 参与，另有既有投资方跟投。这距 5 月 Accel 领投的 7500 万美元 A 轮仅数月。The Next Web 还点名既有投资方包括 KAYA、Inovo VC、Leonis Capital、s16vc 和 Oxford Seed Fund。",
+    "metrics": [
+      {
+        "label": "本轮融资与估值（官方公布）",
+        "value": "viktor.com 官方博客 2026-12-07：宣布 1 亿美元 B 轮、估值 20 亿美元，由 DST Global 领投；Accel、Balderton、Bek Ventures、QuantumLight、European Tech Collective、Efficient VC 和 Miro 联合创始人 Andrey Khusid 参与，并有其他既有投资方跟投。Balderton 同日投资人稿、Tech.eu 与 The Next Web 交叉了同一轮次和估值。A 轮为 2026 年 5 月 Accel 领投的 7500 万美元，见官方博客及 About 页。",
+        "source_type": "官方公布",
+        "source_url": "https://viktor.com/blog/viktor-series-b"
+      },
+      {
+        "label": "使用规模（官方公布）",
+        "value": "官方博客称「Today more than 80,000 teams ... have signed up to use Viktor」，是注册/签约团队数，不是已核实的付费客户数。官网 About 页同步写「80,000+ teams work with Viktor」，以及「9,800+ tools he works in」（更像可连接的工具数）。Balderton 稿另称客户已用 Viktor 做出 nearly 30,000 个内部工具，与「9,800+ tools he works in」不是同一口径，不能混写。",
+        "source_type": "官方公布",
+        "source_url": "https://viktor.com/blog/viktor-series-b"
+      },
+      {
+        "label": "年化收入（创始人此前自述，非本次新数字）",
+        "value": "官网 About 页时间线写明 2026 年 9 月达到 5000 万美元 run rate；联合创始人 Fryd Wiatrowski 曾于 2026-09-17 在 LinkedIn 宣布「We've hit $50M in annualized revenue. After just 7 months!」。The Next Web 12 月 7 日报道 B 轮时再次援引「公司表示 9 月年化收入达到 5000 万美元、当时团队刚过 50 人」，并写十名工程师每周提交超过 3000 次代码变更、其中代码由 Viktor 编写。这是 9 月的公司口径，官方今日博客正文未给出更新后的收入数字，也不能把它写成 12 月刚披露的最新 ARR。",
+        "source_type": "创始人自述",
+        "source_url": "https://viktor.com/about"
+      }
+    ],
+    "why_it_works": "Viktor 把入口放在团队已经每天打开的 Slack 和 Teams 里，让「AI 员工」先看见工作再提议动手，而不是等人对着空对话框想指令。十个月里从濒临断粮走到 20 亿美元估值，说明这条「全公司共用一个会做内部工具的同事」的形态已经被市场定价。今天能确认的是官方 B 轮条款、Jobs 产品发布，以及 8 万团队和 9 月 5000 万美元年化收入这些公司自己给出的数字；还不能确认的是付费转化、收入是否仍在 9 月水平上增长，以及 Jobs 能否真的从单次任务升级到持续盯结果。",
+    "takeaway": "可以引用的是 12 月 7 日官网宣布的 1 亿美元 B 轮、20 亿美元估值，以及同期推出的 Viktor Jobs。8 万是「已注册使用」的团队，不是付费客户。5000 万美元年化收入要写成 9 月的公司口径，不要写成本次融资稿里的新业绩。下一看能否补上付费客户数和 9 月之后的收入更新。",
+    "innovation_score": 8,
+    "business_score": 8,
+    "tags": [
+      "B轮",
+      "AI员工",
+      "Slack",
+      "团队协作",
+      "欧洲"
+    ],
+    "website": "https://viktor.com/",
+    "sources": [
+      "https://viktor.com/blog/viktor-series-b",
+      "https://viktor.com/about",
+      "https://www.balderton.com/news/viktor-announces-100m-series-b-and-reaches-2bn-valuation/",
+      "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+      "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global"
+    ],
+    "uncertain_points": "8 万是官方所说已注册使用的团队，付费比例和客单价未披露。5000 万美元年化收入是 9 月创始人自述及官网 About 页口径，今日博客未更新，亦无审计或第三方复核。Balderton「近 3 万个内部工具」与 About 页「9,800+ tools he works in」口径不同。官网 About 页「Funded by」名单在本运行时仍未列出 DST Global，可能尚未同步改版。The Next Web 所称每周 3000 次代码提交、50 人团队仅见该报道转述公司说法。"
+  },
+  {
+    "id": "datologyai-100m-series-b-1b-data-refinery",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "profitable",
+    "name": "DatologyAI",
+    "one_liner": "官方 12 月 7 日宣布 Bain Capital Ventures 与 NEA 联合领投 1 亿美元 B 轮，估值 10 亿美元；新闻稿称过去一年收入增至十倍、达到中八位数，并点名 Thomson Reuters、Hudson River Trading 等客户。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "DatologyAI 由 Ari Morcos 等人创办，总部位于旧金山，定位是「数据提炼厂」：把公开、授权和客户私有数据整理成可训练的高质量数据集，让企业在自有环境里训练并拥有专用模型，而不是只通过 API 租用通用模型。产品 Curation Studio 按 Clean、Calibrate、Create、Compose 四步处理数据，官方强调流水线跑在客户私有环境、数据和模型所有权留在客户侧。公司还提到自主数据研究系统 DataSmith。商业上服务大型科技公司、金融机构和下一代模型公司：新闻稿点名 Hudson River Trading（既是客户、本轮也成为投资方），以及 Deepgram、Unconventional AI；并以 Thomson Reuters 的 Thomson-1 法律模型为案例。12 月 7 日 PR Newswire 新闻稿宣布 1 亿美元 B 轮、估值 10 亿美元，由 Bain Capital Ventures 与 New Enterprise Associates 联合领投，Battery Ventures、HRT Ventures 新进，Amplify Partners、Felicis、Radical Ventures 跟投。官方博客由 Morcos 署名发布。",
+    "metrics": [
+      {
+        "label": "本轮融资与估值（官方公布）",
+        "value": "PR Newswire 新闻稿标注 2026-12-07 07:00 ET：DatologyAI 宣布 1 亿美元 B 轮，估值 10 亿美元，由 Bain Capital Ventures 与 NEA 联合领投；Battery Ventures、HRT Ventures 新进，Amplify Partners、Felicis、Radical Ventures 持续跟投。官方博客与路透社同日稿交叉了金额和估值。",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      },
+      {
+        "label": "收入与团队（官方公布）",
+        "value": "同一篇官方新闻稿写：过去一年 DatologyAI「has grown revenue tenfold to the mid-eight figures and doubled its team」。这是公司口径的「中八位数」收入（大约在 1000 万至 9999 万美元区间），没有给出精确 ARR 或时间切点，也未见财务报表。资金将用于扩充研究、工程和 go-to-market，并扩大全球客户部署。",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      },
+      {
+        "label": "客户案例与技术效果（官方公布）",
+        "value": "新闻稿称与 Thomson Reuters 合作，用其法律与新闻资源策展数据，训练专有模型 Thomson-1：官方写推理成本降低 100 倍，在法律任务的盲测中专家以 2:1 更偏好该模型而非 GPT-5.6 Sol，最终训练跑只需 45 万美元算力。官方博客另写，在最新公开基准上，用 Datology 策展数据训练的模型以 6 倍更少的预训练算力追平其最强开放数据基线；完全后训练的 30B-A3B 模型在 25 项基准上得 46.8%，基线为 37.7%。新闻稿标题和导语中的「高达 100 倍训练算力节省」与博客里 6 倍预训练算力的公开基准不是同一组数字，不能混用。这些效果均为公司披露，未见独立复现。",
+        "source_type": "官方公布",
+        "source_url": "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data"
+      }
+    ],
+    "why_it_works": "通用模型越强，企业越担心自己只是在租别人的智能。DatologyAI 把卖点放在「用你已有的数据把智能变成可拥有的资产」，并用 Thomson Reuters 这样的具名客户来支撑故事。今天能确认的是 1 亿美元、10 亿美元估值，以及官方自己说的中八位数收入和十倍增长；还不能确认的是收入的精确值和口径，以及 100 倍、6 倍这两套效率数字能否被第三方复现。",
+    "takeaway": "可以引用的是 12 月 7 日官方新闻稿中的 1 亿美元 B 轮和 10 亿美元估值，以及「收入增至十倍、达到中八位数」这一公司口径。不要把新闻稿里的「高达 100 倍训练算力节省」和博客里 6 倍预训练算力的公开基准写成同一件事，也不要把 Thomson-1 的效果写成已经过独立评测的行业通例。",
+    "innovation_score": 7,
+    "business_score": 8,
+    "tags": [
+      "B轮",
+      "独角兽",
+      "训练数据",
+      "企业模型",
+      "数据策展"
+    ],
+    "website": "https://www.datologyai.com/",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+      "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data",
+      "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
+    ],
+    "uncertain_points": "「mid-eight figures」没有精确金额和截止月份，十倍增长的起点也未公布。新闻稿「高达 100 倍训练算力节省」与官方博客公开基准中的 6 倍预训练算力不是同一组结果。Thomson-1 相对 GPT-5.6 Sol 的 2:1 偏好、100 倍推理成本下降和 45 万美元训练成本均为公司披露，未见独立评测。客户名单只公开了部分名称。"
+  },
+  {
+    "id": "kairos-materials-kaiwuji-nearly-100m-pre-a",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "both",
+    "name": "开物纪（Kairos Materials）",
+    "one_liner": "多篇媒体 12 月 7 日报道，AI 材料公司开物纪宣布完成近 1 亿美元 Pre-A 轮，由北京市人工智能基金和北京市新材料产业基金领投；官网在本运行时尚未挂出本轮公告，收入和量产进展也未披露。",
+    "category": "企业服务",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "开物纪（Kairos Materials）由曾在微软研究院工作的陆子恒、杨孟洋创办，聚焦 AI for Materials，试图把材料数据、预测/生成基础模型和实验、工艺放大连成一套从原子级设计到工业级制造的研发体系。公司称已构建第一性原理材料基座数据集 ELEMENTA（约 2.1 亿个计算标注构型、覆盖约 190 万种化学组成），材料预测模型 Prophet 于 2026 年 9 月登上 Matbench Discovery 综合榜，生成模型为 Creator，并以此打造自进化研发平台 KAIROS SYS。官网 kairosmaterials.com 可打开，但新闻页在本运行时仍只列到 2026 年 3 月的天使+轮和 9 月的模型发布，未见今日这轮融资公告。光源资本作为本轮独家财务顾问在 36氪刊出通稿；证券日报称记者从北京开物纪智能科技有限公司获悉，投资界则写作北京开物纪创材智能科技有限公司，工商全称存在口径差别。本轮近 1 亿美元 Pre-A 由北京市人工智能基金和北京市新材料产业基金领投，中关村科学城基金、临港科创、信宸资本、中金资本旗下基金、中科创星、元禾控股、普洛斯隐山、华夏瓴投、领阳投资等跟投，老股东 Monolith、光合创投、BV 百度风投加注。北京一轻控股作为产业战略投资方，通过股权投资并已设立合资公司，合作方向是半导体等关键材料。智东西称公司 2025 年 11 月完成约亿元天使轮，今年 3 月完成数亿元天使+轮。稿件称上海实验室已投入使用、北京实验室在建，但没有公开收入、订单或已量产材料名称。",
+    "metrics": [
+      {
+        "label": "本轮融资（媒体报道）",
+        "value": "36氪 2026-12-07 14:38 刊出光源资本通稿，证券日报同日 14:35 称记者从公司获悉，第一财经 12:21、投资界 13:39、智东西同日均报道：开物纪宣布完成近 1 亿美元 Pre-A 轮，北京市人工智能基金和北京市新材料产业基金领投。精确金额和估值未披露。官网新闻页在本运行时尚未发布本轮公告。",
+        "source_type": "媒体报道",
+        "source_url": "https://eu.36kr.com/zh/p/4101671594890887"
+      },
+      {
+        "label": "历史融资与产业合作（媒体报道）",
+        "value": "智东西 12 月 7 日报道称，开物纪过去一年多已披露三轮融资：2025 年 11 月约亿元天使轮，IDG 资本、蓝驰创投联合领投；2026 年 3 月数亿元天使+轮，Monolith 领投。官网新闻页可核对到 2025-11-26 的「亿元级天使轮」和 2026-03-04 的「天使+轮数亿元融资」。本轮北京一轻控股通过股权投资和合资公司参与，双方合作半导体等关键材料；多家稿件均提到这一产业安排。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.zhidx.com/p/617883.html"
+      },
+      {
+        "label": "技术与实验室进展（公司及媒体口径）",
+        "value": "通稿和智东西均转述公司口径：ELEMENTA 约 2.1 亿个第一性原理标注构型、覆盖约 190 万种化学组成，公司称是全球最大该类基座数据集；Prophet 于 2026 年 9 月登顶 Matbench Discovery 综合榜，晶格热导率预测误差较当期次优约低 30%。上海实验室已投入使用，北京实验室在建。这些是公司披露的技术进展，本窗口未见独立复现或已经对外销售的材料产品数据。",
+        "source_type": "官方公布",
+        "source_url": "https://www.kairosmaterials.com/"
+      }
+    ],
+    "why_it_works": "材料研发周期长、试错贵，开物纪想用大规模数据和生成/预测模型把「发现到可制造」收成同一套体系，并用产业基金和一轻控股的合资来补上后面的工程化。今天能确认的是多家媒体同日报道的近 1 亿美元 Pre-A，以及官网上已经公开的数据集和模型发布；还不能确认的是精确条款、收入，以及这些模型是否已经变成可交付的材料产品。",
+    "takeaway": "可以引用的是 12 月 7 日多家媒体报道的近 1 亿美元 Pre-A，以及双基金领投和一轻控股合资。不要把「近 1 亿美元」写成精确金额，也不要把 Matbench 榜单成绩写成已经产业化的收入。官网尚未挂出本轮公告，工商全称在证券日报和投资界之间还不一致。",
+    "innovation_score": 8,
+    "business_score": 6,
+    "tags": [
+      "Pre-A轮",
+      "AI4Materials",
+      "材料模型",
+      "产业基金"
+    ],
+    "website": "https://www.kairosmaterials.com/",
+    "sources": [
+      "https://eu.36kr.com/zh/p/4101671594890887",
+      "http://www.zqrb.cn/gscy/qiyexinxi/2026-12-07/A1796624972646.html",
+      "https://www.zhidx.com/p/617883.html",
+      "https://www.yicai.com/news/103470653.html",
+      "https://www.kairosmaterials.com/news/"
+    ],
+    "uncertain_points": "精确融资金额和估值未披露。官网新闻页尚未发布本轮公告。证券日报写作北京开物纪智能科技有限公司，投资界写作北京开物纪创材智能科技有限公司，工商全称未在官网核对。ELEMENTA「全球最大」和 Prophet 榜单成绩为公司披露。收入、在手订单和已量产材料名称均未见公开。36氪稿件来源为财务顾问光源资本通稿，需与证券日报、智东西等交叉理解，而不能只当作完全独立调查报道。"
+  },
+  {
+    "id": "arondite-30m-series-a-defence-cobalt",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "profitable",
+    "name": "Arondite",
+    "one_liner": "官网 12 月 7 日宣布 HV 领投 3000 万美元 A 轮；AI 任务编排平台 Cobalt 已用于英国国防体系，公司称已拿下包括 16 空中突击旅战斗队和英国皇家海军突击队在内的数百万英镑合同。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Arondite 是伦敦的防务科技公司，由前英国陆军军官、曾任职 Palantir 与 Helsing 的 Will Blyth，以及前 BAE 工程师 Rob Underhill 于 2023 年 12 月创立。核心产品 Cobalt 是 AI 原生的任务编排平台，把不同厂商的无人机、地面机器人和传感器收到同一套界面里，做实时协同和决策支持，并强调关键决策仍由人来拍板。官网 12 月 7 日宣布 3000 万美元 A 轮，由 HV（HV Capital）领投，Schroders Capital、Paladin Capital Group 参与，Index Ventures、Concept Ventures、Creator Fund 继续跟投。官方称自 1200 万美元种子轮以来，已获得一系列英国国防部与政府合同，包括与英军两支全球反应部队——英国陆军 16 Air Assault Brigade Combat Team 和皇家海军 UK Commando Force——的数百万英镑协议，以及英国政府 Sovereign AI 计划下、用于在国防体系扩展 Cobalt 的数百万英镑合同，并称这是该计划资助的首个防务项目。公司现有 80 余人，预期到 2027 年夏把人数再翻一倍，并已宣布向挪威扩张。Tech.eu 同日交叉了轮次、领投方和合同表述，但把种子轮写成 Index Ventures 于 2025 年 5 月领投的 1000 万美元，与官网「1200 万美元种子轮」不一致，应以官网为准。精确收入、合同总金额和估值均未披露。",
+    "metrics": [
+      {
+        "label": "本轮融资（官方公布）",
+        "value": "Arondite 官网 2026-12-07：宣布 3000 万美元 A 轮，HV 领投，Schroders Capital 与 Paladin Capital Group 参与，Index Ventures、Concept Ventures、Creator Fund 继续支持。Tech.eu、The Next Web 同日交叉了金额和领投方。估值未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe"
+      },
+      {
+        "label": "政府合同与团队（官方公布）",
+        "value": "官网称 Cobalt 已在英国国防及更广泛的国家安全体系中使用；种子轮之后获得多份英国国防部与政府合同，其中包括与 16 Air Assault Brigade Combat Team、UK Commando Force 的数百万英镑协议，以及 Sovereign AI 计划下将 Cobalt 扩展到英国防务的数百万英镑合同（并称是该计划首个防务项目）。团队超过 80 人，预期 2027 年夏再翻倍。合同是「数百万英镑」量级，没有公布总金额、期限或已确认收入。",
+        "source_type": "官方公布",
+        "source_url": "https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe"
+      }
+    ],
+    "why_it_works": "欧洲军队正在快速采购无人机和传感器，却缺少把这些异构设备编排到一起的软件。Arondite 用有防务背景的创始团队先打进英国反应部队，再把合同当成下一轮融资的证据。今天能确认的是官网宣布的 3000 万美元 A 轮，以及公司自己列出的数百万英镑级合同；还不能确认的是这些合同已经确认了多少收入，以及 Cobalt 在实战中的效果。",
+    "takeaway": "可以引用的是 12 月 7 日官网宣布的 3000 万美元 A 轮和 HV 领投，以及公司所述与英军反应部队、Sovereign AI 计划的数百万英镑合同。不要把「数百万英镑」加总成精确收入，也不要把 Tech.eu 的 1000 万美元种子轮写成官方数字——官网写的是 1200 万美元。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "A轮",
+      "防务AI",
+      "任务编排",
+      "英国",
+      "政府采购"
+    ],
+    "website": "https://www.arondite.com/",
+    "sources": [
+      "https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe",
+      "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m",
+      "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai"
+    ],
+    "uncertain_points": "估值和精确收入未披露。合同金额只写到数百万英镑，期限、是否已全部确认收入未知。Tech.eu 将种子轮写成 2025 年 5 月 Index Ventures 领投的 1000 万美元，与官网 1200 万美元不一致。英政府部长和防务合同表述均来自公司稿，未见合同文本。向挪威扩张的进展仍是官方叙述。"
+  },
+  {
+    "id": "zeroerr-hundreds-of-millions-cny-c-plus-plus-plus-plus-joints",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "profitable",
+    "name": "零差云控",
+    "one_liner": "36氪硬氪 12 月 7 日首发，机器人关节公司零差云控近日完成数亿元 C++++ 轮融资；官方数据称 2025 年营收同比增长 100%、预计 2026 年营收达数亿元，已服务下游客户超过 2000 家。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "零差云控（深圳）科技股份有限公司成立于 2016 年，官网 zeroerr.cn，长期做一体化谐波关节模组和磁性编码器，产品面向工业自动化、医疗手术设备、电力作业以及人形与具身智能机器人，走标准化 eRob 关节模组路线。36氪硬氪 12 月 7 日 14:28 首发报道，公司近日完成数亿元 C++++ 轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本，一苇资本和源式资本等担任财务顾问。精确金额和估值未披露，「C++++」应是多轮追加后的命名，不是独立可核对的标准轮次标签。硬氪转述官方数据：2025 年营收同比增长 100%，预计 2026 年营收达数亿元；其中人形机器人相关订单快速放量，成为重要增长引擎；已服务下游客户超过 2000 家，覆盖海内外机器人、医疗、自动化、汽车领域。创始人贾玺庆向硬氪表示，工业和医疗是稳健基本盘，人形业务增速更高，但目前大量仍是测试、验证类订单。公司策略是编码器、驱动器与控制算法自研，谐波减速器则与哈默纳科等国际厂商合作并储备国内供应商。这是具身智能上游零部件公司，主业是关节模组而不是模型或应用软件；收录依据是本窗口首发的融资，以及已经披露的营收和客户规模。",
+    "metrics": [
+      {
+        "label": "本轮融资（媒体报道）",
+        "value": "36氪硬氪 2026-12-07 14:28 首发：零差云控近日完成数亿元 C++++ 轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。精确金额和估值未披露。投资界、张通社同日交叉了同一轮次和投资方。",
+        "source_type": "媒体报道",
+        "source_url": "https://eu.36kr.com/zh/p/4085007142038147"
+      },
+      {
+        "label": "营收与客户（官方数据，经媒体转述）",
+        "value": "硬氪写「官方数据显示，2025 年营收同比实现 100% 增长，预计 2026 年营收达数亿元；其中人形机器人相关订单快速放量，成为重要增长引擎。目前，零差云控已服务下游客户超过 2000 家」。2026 年「数亿元」是预测，不是已经完成的财年数字；同比增长的绝对基数未披露。创始人贾玺庆同时表示，人形业务里大量仍是测试、验证类订单。",
+        "source_type": "官方公布",
+        "source_url": "https://eu.36kr.com/zh/p/4085007142038147"
+      }
+    ],
+    "why_it_works": "整机还在验证，上游关节却可以先靠工业和医疗的存量订单活下来，再用标准化模组吃下人形机器人的测试单。零差云控把故事讲成「先把动力单元做成可交付的产品」。今天能确认的是硬氪首发的数亿元融资，以及公司给出的营收增速和 2000 多家客户；还不能确认的是精确融资和营收金额，以及人形订单里有多少已变成稳定批量。",
+    "takeaway": "可以引用的是 12 月 7 日硬氪首发的数亿元 C++++ 轮，以及官方所述 2025 年营收同比翻倍、2026 年预计数亿元、客户超 2000 家。不要把预测营收写成已实现数字，也不要把这家关节模组公司写成 AI 模型公司。创始人也承认人形侧仍有大量验证类订单。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "机器人关节",
+      "具身智能",
+      "谐波模组",
+      "营收"
+    ],
+    "website": "https://www.zeroerr.cn/",
+    "sources": [
+      "https://eu.36kr.com/zh/p/4085007142038147",
+      "https://news.pedaily.cn/202612/572886.shtml",
+      "https://www.zeroerr.cn/"
+    ],
+    "uncertain_points": "融资金额只写到数亿元，估值未披露，「C++++」轮次命名不易与标准轮次对照。2026 年营收「数亿元」是预测。2025 年同比 100% 的绝对基数未公布。2000 多家客户的统计口径（是否含历史累计、是否含小额试样）不清楚。人形订单「快速放量」与「大量仍是测试验证单」需要一起读。官网在本运行中未单独核对到本轮新闻稿。"
+  },
+  {
+    "id": "hoid-7-8m-seed-agentic-ai-compiler",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "innovative",
+    "name": "Hoid",
+    "one_liner": "SiliconANGLE、The Next Web 等 12 月 7 日报道，前 Databricks 与 Tenstorrent 工程师创办的 Hoid 宣布完成由 Inovo.vc 领投的 780 万美元种子轮，做把模型自动调优到不同芯片上的 agentic AI compiler。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Hoid 由 Momčilo Mrkaić、Pavle Pađin、Vladimir Zeljković 于 2026 年 6 月创立，基地在旧金山和贝尔格莱德。三人分别来自 Databricks 与 Tenstorrent，要把过去按芯片手工调优模型的工作交给一个 agent：测量瓶颈、尝试改动、只保留确实变快的结果，再交由自研低延迟运行时执行。官网 runhoid.com 称这是「在任意硬件上更快、更便宜地跑任意模型」的推理软件栈，并提供试点合作。The Next Web 12 月 7 日 13:00 GMT 报道，公司宣布累计种子轮 780 万美元，由 Inovo.vc 领投，Triatomic Capital、a16z Speedrun 以及来自 OpenAI、NVIDIA、DeepMind、Palantir 的天使投资人参与。SiliconANGLE 同日 08:00 ET 更新的报道交叉了金额和领投方，并把第二家机构拼写作 Triamotic Capital，应以更常见的机构名 Triatomic 及 TNW 写法为准。Axios Pro 亦作独家预告。公司称目前支持 NVIDIA 与 AMD，并计划扩展到更多硬件、做成完整推理平台。需要分清的是：官网和稿件里反复出现的「26 天」「约 100 倍/110 倍」说的是 AMD 工程师手工调优 DeepSeek-V4-Pro 到 MI355X 的公开案例，不是 Hoid 产品已经公开复现的客户结果；SiliconANGLE 把同一案例写成「快 10 倍」，与 TNW 的「约 110 倍」也不一致。Hoid 自己的主张是把「周级专家手工」变成「天级自动」，但本窗口未见具名客户或第三方基准。",
+    "metrics": [
+      {
+        "label": "本轮融资（媒体报道，公司宣布）",
+        "value": "The Next Web 2026-12-07：Hoid 宣布累计种子轮 780 万美元，Inovo.vc 领投，Triatomic Capital、a16z Speedrun 及来自 OpenAI、NVIDIA、DeepMind、Palantir 的天使参与。SiliconANGLE 同日交叉了 780 万美元和 Inovo.vc 领投。未见公司官网博客，估值未披露。",
+        "source_type": "媒体报道",
+        "source_url": "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo"
+      },
+      {
+        "label": "产品与性能主张（公司口径）",
+        "value": "官网与媒体均把 Hoid 写成 agentic AI compiler，当前支持 NVIDIA 与 AMD，并开放试点。稿件中 26 天、约 100 倍或 110 倍吞吐提升，指的是 AMD 工程师为 DeepSeek-V4-Pro 在 MI355X 上手工调优的案例，用来说明问题有多重，不是 Hoid agent 的实测成绩。SiliconANGLE 把同一案例写成 10 倍，口径冲突。Hoid 称自身能把周级工作压缩到天级，但未见具名客户或公开基准。",
+        "source_type": "官方公布",
+        "source_url": "https://runhoid.com/"
+      }
+    ],
+    "why_it_works": "新模型默认只在一种芯片上跑得快，别的加速卡往往被闲置，瓶颈在软件而不在晶圆。Hoid 想把「芯片调优工程师」做成自动循环。今天能确认的是 780 万美元种子轮和可访问的产品网站；还不能确认的是这套 agent 在客户环境里到底能追平或超过手工调优多少。",
+    "takeaway": "可以引用的是 12 月 7 日多家媒体报道的 780 万美元种子轮和 Inovo.vc 领投。不要把 AMD 手工调优 DeepSeek 的 26 天和 100 倍/110 倍写成 Hoid 的产品成绩，也不要忽视 SiliconANGLE 与 TNW 对同一案例 10 倍与 110 倍的出入。下一看能否补上客户试点数据。",
+    "innovation_score": 7,
+    "business_score": 5,
+    "tags": [
+      "种子轮",
+      "AI编译器",
+      "推理优化",
+      "AMD",
+      "NVIDIA"
+    ],
+    "website": "https://runhoid.com/",
+    "sources": [
+      "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo",
+      "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "https://runhoid.com/"
+    ],
+    "uncertain_points": "未见公司官网融资公告，估值未披露。SiliconANGLE 将跟投机构拼为 Triamotic Capital，TNW 写 Triatomic Capital。AMD 手工调优案例的性能倍数在 SiliconANGLE（10 倍）与 TNW（约 110 倍）之间冲突。Hoid agent 本身没有公开客户基准。收入和付费客户未披露。"
+  },
+  {
+    "id": "color-12-5m-seed-voice-ai-guardian",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "both",
+    "name": "Color",
+    "one_liner": "Color Technologies 于 12 月 7 日公开推出主动式语音 AI 助手，并披露由 NFX 领投、a16z Speedrun 参与的融资；Pulse2 等报道累计融资 1250 万美元，用户量和收入均未公布。",
+    "category": "生产力办公",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Color 是旧金山 Color Technologies, Inc. 推出的消费级 AI 助手，创始人兼 CEO 为 Kevin Jiang，此前做过 AI 伴侣应用 Otherhalf。产品定位不是「等你下指令的助手」，而是会提前提醒、起草、协调甚至先做完下一步再请你确认的「守护者」：支持语音和文本，宣称可连接 1700 多款应用和 7 万种工具，能根据邮件、日历、消息和文档发现待办。NFX 合伙人 James Currier 的投资说明写，Color 没有免费档，因为不做广告、不卖用户数据，花钱前会先询问。官网 colorapp.com 已上线，服务条款生效日为 2026 年 12 月 7 日，覆盖 colorapp.com 与 withcolor.com。Pulse2 12 月 7 日报道，公司累计融资 1250 万美元并宣布对美国等地公开推出，本轮种子轮由 NFX 领投、a16z Speedrun 参与，资金用于扩充基础设施、改进语音并招人。Axios Pro 独家稿标题亦写 1250 万美元种子轮。另有 Unite.AI 把本轮写成 1000 万美元、累计 1250 万美元，与「本轮即 1250 万美元」的写法冲突，本刊采用更一致的「累计 1250 万美元、NFX 领投种子轮」并保留分歧。估值未见官方披露。NFX 称 Jiang 团队的 Otherhalf 曾接近 100 万用户，这是前作数据，不是 Color 的现有用户数。",
+    "metrics": [
+      {
+        "label": "融资与上线（媒体报道）",
+        "value": "Pulse2 2026-12-07：Color Technologies 累计融资 1250 万美元，并宣布公开推出 Color；种子轮由 NFX 领投，a16z Speedrun 参与。Axios Pro 同日独家稿标题写作 1250 万美元种子轮。Unite.AI 则写本轮 1000 万美元、累计 1250 万美元，与前两者不完全一致。估值未见可靠披露。公司官网和 12 月 7 日生效的服务条款可核对本日公开上线。",
+        "source_type": "媒体报道",
+        "source_url": "https://pulse2.com/color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks/"
+      },
+      {
+        "label": "产品形态与前作（投资方及公司口径）",
+        "value": "NFX 12 月投资说明把 Color 写成有面孔和声音的「guardian angel」，并称没有免费档、不做广告、不卖数据。Pulse2 转述公司说法：支持语音和文本，可在 1700 多款应用和 7 万种工具上工作，并计划在上线首月与 Hugging Face 开源部分语音技术。NFX 称创始人团队此前的 Otherhalf 接近 100 万用户。Color 本身的下载量、付费用户和收入均未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://www.nfx.com/post/why-nfx-invested-in-color"
+      }
+    ],
+    "why_it_works": "消费级助手已经拥挤，Color 想靠「先把下一步做完再请你点头」和「多个 Color 可以协同」把自己从工具做成关系。今天能确认的是公开上线和 NFX 领投的累计 1250 万美元融资；还不能确认的是有多少人在用、是否愿意为没有免费档的产品付费，以及 1700 款应用深度到底如何。",
+    "takeaway": "可以引用的是 12 月 7 日公开上线，以及 NFX 领投、累计 1250 万美元的融资表述。不要把 Otherhalf 的近百万用户写成 Color 的数据，也不要采用未经官方确认的估值。Unite.AI 与 Pulse2/Axios 对「本轮金额」的写法有出入，引用时以累计 1250 万美元为准并注明分歧。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "种子轮",
+      "语音助手",
+      "消费级AI",
+      "公开上线"
+    ],
+    "website": "https://colorapp.com/",
+    "sources": [
+      "https://pulse2.com/color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks/",
+      "https://www.nfx.com/post/why-nfx-invested-in-color",
+      "https://colorapp.com/",
+      "https://live.withcolor.com/terms"
+    ],
+    "uncertain_points": "未见公司官方融资博客。Pulse2/Axios 的 1250 万美元种子轮与 Unite.AI「本轮 1000 万美元、累计 1250 万美元」存在分歧。估值未见官方披露，聚合页中的 5000 万美元估值未采用。用户数、留存和收入未公布。1700 款应用、7 万种工具为公司自述。Otherhalf 近百万用户是前作口径。"
+  },
+  {
+    "id": "pengnao-tens-of-millions-cny-angel-plus-consumer-bci",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "both",
+    "name": "鹏脑科技",
+    "one_liner": "投资界、北京商报 12 月 7 日报道，创维生态孵化的消费级无创脑机公司鹏脑科技宣布完成千万元天使+轮，由长鹏投资独家投资；精确金额、销量和收入未披露。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "深圳鹏脑科技有限公司成立于 2024 年，是创维生态孵化的消费级无创脑机接口公司，官网 pengbci.com。业务聚焦穿戴睡眠和脑机头环，自称已做成「脑机硬件终端、端侧 AI 算法、场景应用」闭环，并布局专用脑机芯片，依托创维供应链和渠道。投资界 12 月 7 日 16:20 和北京商报同日报道，公司宣布完成千万元天使+轮，由长鹏投资独家投资，是继同创伟业、肆贰伍投资之后的又一轮融资；资金用于自研 EEG 算法迭代、居家睡眠大数据、产品体验和产品矩阵升级。同创伟业官微同日转发，确认自己是早期投资方。公司称核心睡眠算法经过数百例医院 PSG 医疗级数据对标标定。官网产品包括助眠设备和儿童专注力训练系统等。本窗口未见精确融资金额、估值、销量和收入；个别转载把本轮写成「近千万天使轮」或把成立时间写成三年，与投资界、北京商报的「2024 年成立、天使+」不一致，不以这些转载为准。",
+    "metrics": [
+      {
+        "label": "本轮融资（媒体报道）",
+        "value": "投资界 2026-12-07 16:20、北京商报同日：鹏脑科技宣布完成千万元天使+轮，长鹏投资独家投资，此前还有同创伟业、肆贰伍投资。同创伟业官微同日确认其早期股东身份并提及本轮。精确金额和估值未披露。",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/572894.shtml"
+      },
+      {
+        "label": "产品与算法（公司口径，经媒体转述）",
+        "value": "投资界和北京商报均转述：公司已实现硬件、端侧 AI 算法和场景应用闭环，核心睡眠算法经数百例医院 PSG 数据对标，并推出面向大众的普惠级脑机监测终端，做居家睡眠监测和睡前陪伴。官网列出助眠设备与学习/专注力训练系统等产品线。销量和是否构成医疗器械级效果，均未见第三方数据；报道也未把产品称为医疗器械。",
+        "source_type": "官方公布",
+        "source_url": "https://www.pengbci.com/"
+      }
+    ],
+    "why_it_works": "消费级脑机想先从睡眠和专注力这种愿意被戴在头上的场景起步，再靠创维的供应链把硬件铺出去。今天能确认的是投资界和北京商报报道的千万元天使+轮，以及长鹏投资、同创伟业这些股东名字；还不能确认的是卖了多少、算法在家用场景里到底准不准。",
+    "takeaway": "可以引用的是 12 月 7 日投资界、北京商报报道的千万元天使+轮和长鹏投资独家投资。不要写成精确金额，也不要把「数百例 PSG 对标」写成已经大规模验证的临床效果。个别转载把轮次和成立时间写错，以投资界和北京商报为准。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "天使轮",
+      "脑机接口",
+      "消费硬件",
+      "睡眠监测"
+    ],
+    "website": "https://www.pengbci.com/",
+    "sources": [
+      "https://news.pedaily.cn/202612/572894.shtml",
+      "https://www.bbtnews.com.cn/2026/1207/613309.shtml",
+      "https://www.pengbci.com/"
+    ],
+    "uncertain_points": "融资金额只写到千万元，估值、销量和收入未披露。睡眠算法「数百例 PSG 对标」为公司自述，未见独立评测。官网在部分页面与创维相关域名并存，品牌与渠道关系的细节不完全清晰。个别转载将本轮写成普通天使轮或改写成立时间，已排除。"
+  },
+  {
+    "id": "general-inference-7-6m-aud-seed-mesh-llm",
+    "date_collected": "2026-12-08",
+    "status": "new",
+    "type": "innovative",
+    "name": "General Inference",
+    "one_liner": "官网 12 月 7 日宣布由 Blackbird 领投、超额认购的 760 万澳元（官方折合 500 万美元）种子轮，做把已有电脑连成可本地运行 AI 的网络；首款商业产品要到 2027 年才面向早期用户。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "General Inference 是悉尼公司，由曾在 Atlassian 和 Canva 任职的 James Dumay、Daniel Winter-Wijntjes 创办，两人都参与过 Atlassian 应用市场平台的产品与工程。官方 12 月 7 日新闻稿宣布完成超额认购的 760 万澳元（官方折合 500 万美元）种子轮，由 Blackbird 领投，Side Stage Ventures 与 Hivemind 参与。公司主张把个人和团队已经拥有的电脑连成一台自己控制的「AI 超级计算机」，私有工作留在本地，只有必要时再调用云，以应对 Copilot、Claude Enterprise 等走向按量计费后的成本不确定性。两人先做了开源项目 Mesh LLM，官方称九个月内接近 4300 个 GitHub star、超过 40 名贡献者，公司是最大贡献方。本轮资金用于在澳大利亚扩充研究与工程团队、让开源模型更稳定地跑在已有电脑上，并推进首款产品商业化；官方明确预期 2027 年才向早期用户提供第一款产品。也就是说，今天落地的是融资和开源项目，不是已经开售的产品，收入亦未披露。",
+    "metrics": [
+      {
+        "label": "本轮融资（官方公布）",
+        "value": "General Inference 官网新闻稿 2026-12-07：宣布超额认购的 760 万澳元（官方写明合 500 万美元）种子轮，Blackbird 领投，Side Stage Ventures、Hivemind 参与。估值未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://generalinference.xyz/news/seed-round/"
+      },
+      {
+        "label": "开源进展与产品时间表（官方公布）",
+        "value": "同一篇官方稿：Mesh LLM 在九个月内接近 4300 个 GitHub star、超过 40 名贡献者，公司是最大贡献方。首款商业产品「expects to make its first product available to early users in 2027」，因此本窗口没有可核对的付费用户或收入。star 数为公司披露，本运行未逐一核对 GitHub 实时数字。",
+        "source_type": "官方公布",
+        "source_url": "https://generalinference.xyz/news/seed-round/"
+      }
+    ],
+    "why_it_works": "当云端 AI 越来越按 token 计费，把办公室里已经买来的电脑连起来跑模型，是一个清楚的成本和工作隐私故事。今天能确认的是官方 760 万澳元种子轮，以及公司所述的 Mesh LLM 社区规模；还不能确认的是 2027 年的产品能不能卖出去，以及多机聚合推理在真实办公网里是否够稳。",
+    "takeaway": "可以引用的是 12 月 7 日官网宣布的 760 万澳元（官方折合 500 万美元）种子轮和 Blackbird 领投。不要把开源 star 写成商业用户，也不要把 2027 年才计划交付的产品写成已经上线的收入来源。",
+    "innovation_score": 6,
+    "business_score": 4,
+    "tags": [
+      "种子轮",
+      "本地推理",
+      "开源",
+      "澳大利亚"
+    ],
+    "website": "https://generalinference.xyz/",
+    "sources": [
+      "https://generalinference.xyz/news/seed-round/"
+    ],
+    "uncertain_points": "估值、收入和付费用户均未披露。首款产品要到 2027 年才面向早期用户，商业化尚未开始。Mesh LLM 的 4300 star、40 余名贡献者为公司披露，本运行未打开 GitHub 做实时核对。本地多机推理的性能和安全性未见第三方评测。除官方新闻稿外，独立媒体报道较少。"
+  }
+]
