@@ -1,0 +1,534 @@
+[
+ {
+  "id": "litellm-24-7m-kleiner-perkins-25m-arr-ai-gateway",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "profitable",
+  "name": "LiteLLM",
+  "one_liner": "PR Newswire 12 月 8 日 12:00 ET（北京时间 12 月 9 日 01:00）宣布 Kleiner Perkins 领投 2470 万美元融资；这家开源 AI 网关公司自称 ARR 已超过 2500 万美元、过去 12 个月增长 6 倍，Okta、NASA、NVIDIA、AT&T、Pfizer 等在用。",
+  "category": "编程开发",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "LiteLLM 由 Krrish Dholakia（CEO）和 Ishaan Jaffer（CTO）创立，总部旧金山，是一个自托管的开源 AI 网关，放在企业应用和各家 AI 模型之间：开发者用同一套 API 调用 140 多家模型/推理服务商；企业则在一处统计 AI 花费，按团队、用户、应用和模型拆分，覆盖按调用计费的 API、定制合同、AWS Bedrock 等云市场以及自有 GPU，并可设置预算、规定哪些人/agent 能用哪些模型。每个请求按公司设定的规则（最低成本、最快响应等）自动路由，某一家服务商宕机时自动切换到备用方，同样的控制延伸到 agent 及其工具。新闻稿强调企业采购 AI 已经碎片化：同一公司可能同时按 token 付费、签合同、走云市场，还有自建 GPU，导致说不清花了多少、花在哪里、谁有权限用哪个模型；而大模型服务商今年出现过持续数小时的宕机。商业模式是开源项目带动企业版/托管与企业级治理功能，Kleiner Perkins 合伙人 Aditya Naganath 称开发者每月下载它「数千万次」，而公司此前「还没有雇销售、融资也没超过 300 万美元」。本轮 2470 万美元由 Kleiner Perkins 领投，First Harmonic、Y Combinator、Gravity Fund、Pioneer Fund 参与；新闻稿没有标注轮次，Axios 称之为种子轮加 A 轮。资金用于扩充工程与管理团队，并从「追踪 AI 花费」扩展到「主动降低 AI 花费」（可观测性、自动路由、模型评测）。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "PR Newswire 2026-12-08 12:00 ET（北京时间 12 月 9 日 01:00）：宣布 2470 万美元融资，由 Kleiner Perkins 领投，First Harmonic、Y Combinator、Gravity Fund 和 Pioneer Fund 参与。新闻稿正文未写明轮次名称，Axios Pro 同日报道标题写作种子轮与 A 轮。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html"
+   },
+   {
+    "label": "年经常性收入 ARR（公司自述）",
+    "value": "新闻稿称 LiteLLM「has surpassed $25M in annual recurring revenue, growing ARR 6x in the past 12 months」，即 ARR 超过 2500 万美元、12 个月增长 6 倍。这是公司在融资稿中的自述，没有审计或第三方复核，也没有说明按合同口径还是按用量年化。",
+    "source_type": "公司自述",
+    "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html"
+   },
+   {
+    "label": "使用规模与客户（公司/投资方口径）",
+    "value": "新闻稿列出 Okta、NASA、NVIDIA、AT&T、Pfizer 为用户；开源项目 GitHub star 超过 6 万，Docker 累计安装超过 5 亿次。Kleiner Perkins 的 Aditya Naganath 称「今天已有超过一半的财富 1000 强在用它」。AT&T 数据办公室副总裁 Mark Austin 称，使用 LiteLLM 路由之后，部分编码等高级 AI 任务的成本最多下降 56%。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html"
+   }
+  ],
+  "why_it_works": "开源网关先让开发者免费解决「一套接口调所有模型」，等企业开始把 AI 当成大额成本项，再把预算、权限、路由和故障切换打包成治理产品卖给企业。KP 的说法是公司在几乎没有销售团队的情况下靠下载量起量。今天能确认的是 12 月 8 日的 2470 万美元融资和领投方，以及公司自称的 2500 万美元以上 ARR 与 6 倍增长；还不能确认的是 ARR 的统计口径、付费客户数量，以及财富 1000 强「超过一半在用」里有多少是付费企业版。",
+  "takeaway": "可以引用的是 PR Newswire 12 月 8 日的 2470 万美元融资、Kleiner Perkins 领投，以及公司自述的 ARR 超 2500 万美元、12 个月 6 倍。写收入时要注明「公司自述」。不要把开源下载量和 star 数写成付费客户，也不要把轮次写成确定的「A 轮」——新闻稿本身没有标注。",
+  "innovation_score": 6,
+  "business_score": 8,
+  "tags": [
+   "AI网关",
+   "开源",
+   "AI成本治理",
+   "Kleiner Perkins",
+   "ARR"
+  ],
+  "website": "https://www.litellm.ai/",
+  "sources": [
+   "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+   "https://www.kleinerperkins.com/perspectives/litellm-the-worlds-most-popular-ai-gateway/",
+   "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing"
+  ],
+  "uncertain_points": "ARR 超 2500 万美元、6 倍增长均为公司自述，无审计。「财富 1000 强超过一半在用」是投资方 KP 的说法，未说明是否付费。轮次名称新闻稿未标注，Axios 写作种子轮加 A 轮。估值、付费客户数未披露。"
+ },
+ {
+  "id": "brain-co-150m-series-b-1b-enterprise-agents",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "both",
+  "name": "Brain Co.",
+  "one_liner": "官网 12 月 8 日（页面发布时间 16:30 UTC，北京时间 12 月 9 日 00:30）宣布 Kleiner Perkins 领投 1.5 亿美元 B 轮、估值 10 亿美元；面向保险、金融机构、房地产和州/地方政府部署安全、可审计的 AI agent，公司称客户获得「5 倍于 AI 投入的影响」，未披露收入。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Brain Co. 是旧金山的企业 AI 公司，成立约两年，CEO 为 Dan Ashton。官网称世界大机构上季度在 AI 上投入约 1000 亿美元，但很难把通用智能变成业务结果，因为结果取决于系统集成、机构自身的知识和运营规则，单靠模型做不到。Brain Co. 的做法是和客户团队一起重构流程，把机构知识接进来，部署能把工作从实施一路带到结果的 agent。产品由四部分组成：针对许可审批、核保、理赔、财务结账等流程的预置 agent 组合（含领域知识、规则和集成）；一张连接文档、系统、流程和决策的「机构运作地图」；用于监督 AI 的控制台（展示进度、准确度、多少需要人工复核、每个决策的成本）；以及提供安全、集成和 Decision Engine 的底层平台。部署通常从单个流程开始，公司称数周内即可上生产，并按事先约定的结果衡量。客户类型包括保险公司、金融机构、房地产公司和州/地方政府。本轮 1.5 亿美元 B 轮由 Kleiner Perkins 领投，估值 10 亿美元，KP 合伙人 Ilya Fushman 加入董事会；Bezos Expeditions、Uncork Capital、Diffusion、Audacious Ventures 以及 Nikesh Arora、Brian Armstrong、Fidji Simo、Jack Altman 等个人投资者参与，既有投资方 Gil Capital 和 Affinity Partners 跟投。公司另列出早期支持者包括 Ali Ghodsi、Andrej Karpathy、Naval Ravikant、Reid Hoffman、Patrick Collison 等。资金用于平台和行业产品、工程与部署团队，以及国际扩张。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（官方公布）",
+    "value": "Brain Co. 官网 2026-12-08：宣布 1.5 亿美元 B 轮，由 Kleiner Perkins 领投，估值 10 亿美元；Ilya Fushman 加入董事会。Dealroom（12 月 8 日 19:26 UTC）和 Coverager 同日交叉了金额、领投方和估值。",
+    "source_type": "官方公布",
+    "source_url": "https://brain.co/blog/brain-co-raises-150-million-series-b"
+   },
+   {
+    "label": "客户与效果（公司自述）",
+    "value": "官网称客户包括保险公司、金融机构、房地产公司和州/地方政府；部署从许可审批、核保、理赔、财务结账等单个流程开始，「数周内」进入生产；「customers are seeing 5x the impact of their spend on AI」。公司未列出具体客户名称、合同金额或收入，「5 倍」没有给出计算方式。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://brain.co/blog/brain-co-raises-150-million-series-b"
+   }
+  ],
+  "why_it_works": "它卖的不是通用助手，而是带机构知识、监督和审计的行业流程 agent，从审批、核保、理赔、结账这类有明确产出的流程切入，并用「按约定结果衡量」来回应机构对 AI 回报的追问。今天能确认的是官方公布的 1.5 亿美元 B 轮和 10 亿美元估值；还不能确认的是收入、客户数量、「5 倍影响」的衡量方式。",
+  "takeaway": "可以引用的是 12 月 8 日官网宣布的 1.5 亿美元 B 轮、10 亿美元估值和 Kleiner Perkins 领投。不要把「5 倍于 AI 投入的影响」写成可量化 ROI，也不要把它理解成收入。下一看是否披露具体客户或收入。",
+  "innovation_score": 7,
+  "business_score": 7,
+  "tags": [
+   "B轮",
+   "企业agent",
+   "保险",
+   "政府",
+   "独角兽"
+  ],
+  "website": "https://brain.co/",
+  "sources": [
+   "https://brain.co/blog/brain-co-raises-150-million-series-b",
+   "https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/"
+  ],
+  "uncertain_points": "收入、合同金额、客户数量未披露；官网只按行业描述客户。「5x the impact of their spend on AI」为公司自述，没有定义。"
+ },
+ {
+  "id": "formal-35m-series-a-a16z-agent-least-privilege",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "both",
+  "name": "Formal",
+  "one_liner": "PR Newswire 12 月 8 日 10:00 ET（北京时间 23:00）宣布 a16z 领投 3500 万美元 A 轮，Thrive、YC 参与；用网络层可编程代理对 AI agent 和人的每次请求做最小权限控制，客户包括 Cursor、Notion、Decagon、Lovable 等，自称每天保护数十亿次请求。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Formal 总部位于旧金山，2023 年创立，创始人兼 CEO Mokhtar Bacha 少年时在 ConsenSys 做以太坊基础设施，公司经 Y Combinator。核心产品是可编程代理，放在人、服务、agent 与它们访问的系统之间，原生理解 Postgres、Snowflake、SSH、Kubernetes、HTTP、MCP、LLM 流量等协议，从而能对单次请求做决定：放行查询但遮蔽社保号、只返回一百行而非一百万行、允许 agent 开 PR 但不允许合并，并完整记录每个动作。同一个二进制有两种部署：Formal Endpoint 作为出口代理跑在笔记本、虚拟机和 agent 沙箱上；Formal Connector 作为反向代理部署在客户云里、放在数据库和内部 API 前面。它还能通过代理代为注入凭证，让 agent 访问授权系统而不直接接触密码或 API key，并控制 agent 能用哪些 MCP server 和 skills。商业上面向安全团队卖「在数据流动的地方执行最小权限」，a16z 的投资说明称 Notion 用它为员工访问 MCP server、skills 和数据库铺一条标准通道，Cursor 的云端编程 agent 原本因风险太高无法访问内部系统，接入 Formal 后获得了与发起任务的员工绑定的受限访问。新闻稿列出的客户有 Cursor、Notion、Decagon、Lovable、Granola、EliseAI、Asana、Rillet、Mercury。本轮 3500 万美元 A 轮由 a16z 领投，Thrive Capital、Y Combinator、Definition Capital 参与；TechCrunch 引创始人说累计融资约 4000 万美元，团队 23 人。",
+  "metrics": [
+   {
+    "label": "本轮融资与累计融资（官方公布／创始人自述）",
+    "value": "PR Newswire 2026-12-08 10:00 ET：宣布 3500 万美元 A 轮，a16z（Zane Lackey）领投，Thrive Capital、Y Combinator 和 Definition Capital 参与。TechCrunch（12 月 8 日 8:41 AM PST，北京时间 12 月 9 日 00:41）引创始人 Mokhtar Bacha 称累计融资约 4000 万美元。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html"
+   },
+   {
+    "label": "使用规模与客户（公司自述）",
+    "value": "新闻稿称 Formal「secures billions of requests daily」，客户包括 Cursor、Notion、Decagon、Lovable、Granola、EliseAI、Asana、Rillet 和 Mercury；在 Cursor，Formal 用于管控对模型权重、训练数据和基础设施的访问，每周处理约 60 万个会话。均为公司自述，收入和付费客户数未披露。",
+    "source_type": "公司自述",
+    "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html"
+   }
+  ],
+  "why_it_works": "身份系统只能回答「谁在连接」，回答不了「这一次请求实际碰到了什么数据」，而 agent 会继承人的宽权限并以机器速度执行成千上万次操作。Formal 把控制点放在网络层的每个请求上，正好对应 agent 带来的新风险。今天能确认的是官方公布的 3500 万美元 A 轮和公开客户名单；还不能确认的是收入和付费规模。",
+  "takeaway": "可以引用的是 12 月 8 日官方宣布的 3500 万美元 A 轮、a16z 领投，以及 Cursor、Notion 等客户案例。累计约 4000 万美元是 TechCrunch 引创始人的说法。不要把「每天数十亿次请求」写成客户数或收入。",
+  "innovation_score": 7,
+  "business_score": 7,
+  "tags": [
+   "A轮",
+   "AI安全",
+   "最小权限",
+   "agent安全",
+   "a16z"
+  ],
+  "website": "https://formal.ai/",
+  "sources": [
+   "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+   "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "https://a16z.com/announcement/investing-in-formal/"
+  ],
+  "uncertain_points": "收入、估值未披露。累计融资约 4000 万美元来自 TechCrunch 引创始人。每天数十亿次请求、Cursor 每周约 60 万会话均为公司自述。"
+ },
+ {
+  "id": "white-circle-60m-series-a-500m-agent-supervision",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "both",
+  "name": "White Circle",
+  "one_liner": "12 月 8 日（BusinessWire 7:00 AM、TNW 10:20 GMT）宣布 DST Global Partners 领投 6000 万美元 A 轮，标题估值 5 亿美元；做实时监督 AI agent 的独立控制层，客户来自金融科技、教育和软件行业，包括 Lovable。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "White Circle 是巴黎的 AI 安全实验室兼控制平台，联合创始人为 CEO Denis Shilov 和 Elena Iumagulova。公司的论点是监督没有跟上 AI 能做的事：一次与自主 agent 的对话可能触发数百个相互关联的决策，而按单条提示词和回复判断的护栏，在系统拿到敏感数据和外部工具之后就不够用了。它的平台是一个独立控制层：客户写下自己对 AI 的规则，White Circle 的模型实时把规则应用到提示词和回复、文件和图像，以及 agent 整条执行轨迹上，拦截有害、被注入或有风险的内容。TNW 引公司说法，这种监督的成本是 2023 年前后聊天机器人每次交互 API 调用量的 100 到 400 倍，其模型需要在 100 毫秒以内对很长的 agent 轨迹做出判断。公司近期开源了后训练框架 Halo，让机构用自己的数据和内部规则微调模型，并于 12 月 1 日至 13 日举办后训练竞赛，合作方包括 AWS、Google DeepMind、Hugging Face、Meta、Mistral、Nvidia、OpenAI，提供 500 万美元算力额度和 40 万美元奖金。本轮 6000 万美元 A 轮由 DST Global Partners 领投，标题估值 5 亿美元，距 5 月 1100 万美元种子轮不到七个月；BOND、QuantumLight 新加入，既有投资方 Abstract、BoxGroup、Saga VC、SV Angel 和种子轮领投方 Hummingbird 跟投，天使包括 OpenAI 的 Romain Huet、Mistral 的 Guillaume Lample、Hugging Face 的 Thomas Wolf。资金将用于购买专用 GPU 集群以及扩充研究与工程团队。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（官方新闻稿／媒体报道）",
+    "value": "BusinessWire 2026-12-08 7:00 AM；The Next Web 2026-12-08 10:20 GMT（北京时间 18:20）；Tech.eu、Sifted 同日报道：6000 万美元 A 轮，DST Global Partners 领投，标题估值 5 亿美元；BOND、QuantumLight 加入，Abstract、BoxGroup、Saga VC、SV Angel 和 Hummingbird 跟投。种子轮为 2026 年 5 月的 1100 万美元（TNW）。",
+    "source_type": "媒体报道（引公司宣布）",
+    "source_url": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision"
+   },
+   {
+    "label": "客户与技术指标（公司自述）",
+    "value": "TNW 称客户来自金融科技、教育和软件行业，Lovable 在列；公司称监督 agent 的成本是 2023 年前后聊天机器人每次交互 API 调用量的 100 到 400 倍，模型需在 100 毫秒内对长 agent 轨迹做出判断。收入、付费客户数未披露。",
+    "source_type": "公司自述（经媒体转述）",
+    "source_url": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision"
+   }
+  ],
+  "why_it_works": "agent 开始自主调用工具和访问数据之后，企业需要一个不依赖模型厂商、能看懂整条执行轨迹的监督层。White Circle 把研究和产品放在同一团队，并用开源框架和竞赛扩大影响力。今天能确认的是媒体报道的 6000 万美元 A 轮和 5 亿美元标题估值；还不能确认的是收入和实际部署规模。",
+  "takeaway": "可以引用的是 12 月 8 日多家媒体报道的 6000 万美元 A 轮、5 亿美元估值和 DST Global Partners 领投。注意 BusinessWire 原稿本次未能直接打开，信息来自 TNW、Tech.eu、Sifted 的报道。不要把估值或竞赛奖金额度当成收入。",
+  "innovation_score": 7,
+  "business_score": 6,
+  "tags": [
+   "A轮",
+   "AI安全",
+   "agent监督",
+   "法国",
+   "DST Global"
+  ],
+  "website": "https://whitecircle.ai/",
+  "sources": [
+   "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision",
+   "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+   "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation"
+  ],
+  "uncertain_points": "BusinessWire 原稿抓取失败（HTTP/2 错误），轮次信息来自 TNW、Tech.eu、Sifted。5 亿美元是「标题估值」（headline valuation），投前/投后未说明。收入和付费客户未披露。"
+ },
+ {
+  "id": "reflexivity-52m-series-c-lseg-ai-investment-research",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "profitable",
+  "name": "Reflexivity",
+  "one_liner": "GlobeNewswire 12 月 8 日 02:30 ET（北京时间 15:30）宣布 LSEG（伦敦证券交易所集团）领投 5200 万美元 C 轮；面向机构投资者的 AI 投资研究引擎，公司称客户合计管理资产超过 3250 亿美元。",
+  "category": "法律金融",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Reflexivity 2019 年创立，联合创始人兼 CEO 为 Jan Szilagyi，总部纽约，另有伦敦、东京办公室，是面向机构投资者的 AI 投资研究引擎。产品以知识图谱为核心，映射公司、产品、行业和全球市场之间数以百万计、带证据的加权关联；在此之上有两类能力：持续监测，捕捉市场变化并追踪其对投资者所覆盖持仓的影响；以及 AI 分析师「Alfred」，可按需规划并执行复杂研究、检验投资假设和做情景分析。创始人信中称，所有投资机构都已能买到大致相同的数据，优势在于知道该把研究精力放在哪里、市场还没定价什么，因此他们提供的是让机构能围绕自己的研究方式搭建 agent 层的基础能力。两家公司已在把 LSEG 的金融数据与 Reflexivity 的知识图谱和 AI 推理结合，LSEG 领投这一轮是合作加深。客户包括对冲基金、资管、财富管理和银行，fintech.global 报道称全球最大的银行之一用其知识图谱做主题分析，并与 Interactive Brokers、Microsoft 合作把工具嵌入投资工作流。本轮 5200 万美元 C 轮由 LSEG 领投，既有投资方参与；估值未披露。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "GlobeNewswire 2026-12-08 02:30 ET（来源：Reflexivity）：宣布 5200 万美元 C 轮，由 LSEG 领投，既有投资方参与。Reflexivity 官网创始人信（2026-12-08）、Dow Jones（经 Morningstar 转载）、fintech.global 同日交叉。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html"
+   },
+   {
+    "label": "客户资产规模（公司自述）",
+    "value": "fintech.global 报道称 Reflexivity 的客户包括全球的对冲基金、资管、财富管理和银行，「together they oversee more than $325bn in assets」，即客户合计管理资产超过 3250 亿美元。这是客户自身的资产管理规模，不是 Reflexivity 的收入，收入未披露。",
+    "source_type": "公司自述（经媒体转述）",
+    "source_url": "https://fintech.global/2026/12/08/reflexivity-raises-52m-series-c-led-by-lseg/"
+   }
+  ],
+  "why_it_works": "机构研究的瓶颈不是缺数据，而是缺「该研究什么」的判断。Reflexivity 用知识图谱把市场之间的关联显式化，再叠加可按需执行研究的 AI 分析师，并借 LSEG 的数据和渠道进入更多机构。今天能确认的是 LSEG 领投的 5200 万美元 C 轮；还不能确认的是收入、客户数量和续约情况。",
+  "takeaway": "可以引用的是 12 月 8 日官方新闻稿的 5200 万美元 C 轮和 LSEG 领投。「客户合计管理资产超 3250 亿美元」只能写成客户的 AUM，不能写成 Reflexivity 的收入或交易量。",
+  "innovation_score": 6,
+  "business_score": 7,
+  "tags": [
+   "C轮",
+   "金融AI",
+   "投资研究",
+   "知识图谱",
+   "LSEG"
+  ],
+  "website": "https://reflexivity.com/",
+  "sources": [
+   "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+   "https://reflexivity.com/en/blog/lseg-partnership",
+   "https://fintech.global/2026/12/08/reflexivity-raises-52m-series-c-led-by-lseg/",
+   "https://www.morningstar.com/news/dow-jones/202612081519/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-update"
+  ],
+  "uncertain_points": "GlobeNewswire 原页本次返回 403，公告日期和时间（02:30 ET）来自搜索结果摘要，官网创始人信同日标注 2026-12-08。3250 亿美元是客户合计 AUM。收入、估值、客户数量未披露。"
+ },
+ {
+  "id": "overland-ai-360m-series-b-1-5b-autonomous-ground-vehicles",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "profitable",
+  "name": "Overland AI",
+  "one_liner": "官网 12 月 8 日（美国时间上午，北京时间当日夜间）宣布 Benchmark 领投 3.6 亿美元 B 轮、估值 15 亿美元，其中 6000 万美元为扩展的风险债务；公司称累计融资超 5 亿美元、拿下超过 2.3 亿美元合同，将建高产量机器人工厂。",
+  "category": "硬件与端侧",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Overland AI 2022 年成立、总部西雅图，是防务地面自主公司，为美军及盟友制造全自主地面车辆（AGV）。产品包括 IBEX、ULTRA 两款车辆、OverDrive 自主软件栈，以及能把普通车辆改造成 AGV 的 SPARK 套件；公司称已集成超过 35 种载荷，一名操作员可以指挥整支车队。技术已在美国陆军、海军陆战队和特种作战部队中使用，并在 African Lion 2026 等演习中让两辆 ULTRA 全自主完成联合兵种地形塑造和破障任务。本轮资金用于建设面向高产量制造的专用机器人工厂，公司称将使产量翻倍以上并显著降低单位能力成本，并推出新的国家安全产品。本轮 3.6 亿美元 B 轮由 Benchmark 领投，新投资方包括 Paradigm、NEA、Sands Capital、Manhattan Venture Partners 等，8VC、Point72 Ventures、Valor、Atreides、StepStone、Ascend 等跟投；其中 6000 万美元来自 TriplePoint Capital 领投、Erebor Bank 参与的扩展风险债务额度。距 8VC 领投的 1 亿美元一轮约十个月（Tectonic）。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（官方公布）",
+    "value": "Overland AI 官网 2026-12-08：宣布 3.6 亿美元融资，Benchmark 领投 B 轮，估值 15 亿美元；其中 6000 万美元来自 TriplePoint Capital 领投的扩展风险债务。GeekWire（12 月 8 日 9:39 am PT）、Tectonic、InsideDefense 同日交叉。",
+    "source_type": "官方公布",
+    "source_url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+   },
+   {
+    "label": "累计融资与合同（公司自述）",
+    "value": "官网称公司累计融资超过 5 亿美元，并「won more than $230 million in contracts」，即拿下超过 2.3 亿美元合同。合同金额不等于已确认收入，收入未披露。",
+    "source_type": "公司自述",
+    "source_url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+   }
+  ],
+  "why_it_works": "地面自主比空中、海上更难，因为地形复杂、常无 GPS；Overland 把越野自主软件和车辆、载荷、套件做成完整产品，并先在美军和演习中拿到实战化验证，再用大额融资建工厂把「演示」变成「批量交付」。今天能确认的是官网的 3.6 亿美元 B 轮、15 亿美元估值，以及公司自称的超过 2.3 亿美元合同；还不能确认的是收入确认进度和工厂量产时间。",
+  "takeaway": "可以引用的是 12 月 8 日官网宣布的 3.6 亿美元 B 轮、15 亿美元估值，并注明其中 6000 万美元是风险债务。合同超过 2.3 亿美元是公司自述，不要写成收入。本条偏防务硬件，AI 体现在地面自主软件栈上。",
+  "innovation_score": 6,
+  "business_score": 8,
+  "tags": [
+   "B轮",
+   "防务",
+   "地面自主",
+   "机器人",
+   "Benchmark"
+  ],
+  "website": "https://www.overland.ai/",
+  "sources": [
+   "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems",
+   "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+  ],
+  "uncertain_points": "3.6 亿美元中含 6000 万美元风险债务，股权部分约 3 亿美元。有聚合站写成 3 亿美元，以官网 3.6 亿美元为准。超过 2.3 亿美元是合同金额，非收入。收入和工厂投产时间未披露。"
+ },
+ {
+  "id": "concept-18m-seed-a16z-operator-company-aligned-agent",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "innovative",
+  "name": "Concept · Operator",
+  "one_liner": "官网博客与 BusinessWire 12 月 8 日宣布走出隐身、a16z 领投 1800 万美元种子轮，并发布「Operator」：按岗位而非按任务「雇佣」的公司对齐 agent，给它职位说明、使命和首月目标；早期客户 Mecka 已部署 3 个 Operator。",
+  "category": "生产力办公",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Concept 位于旧金山，联合创始人兼 CEO TK Kong 是 Ramp 第 20 号员工，曾创办被 Ramp 收购的采购公司 Venue；联合创始人兼 CTO Phil Chen 曾在 OpenAI 和 Google DeepMind 做研究。公司认为今天的 agent 擅长完成被交办的任务，做完就等下一条指令，但不擅长「一份工作」：不知道公司目标、谁负责什么、这周什么最重要。Operator 的上手方式像给新员工入职：一份职位说明、一个使命、首月目标，以及 Slack、邮箱和团队已有工具的访问权限；之后它围绕业务重点工作，而不只做被分配的事，会记住反馈，卡住时主动找合适的人求助，每个 Operator 对应一个岗位，一家公司可以部署多个。官方案例：物理 AI 数据公司 Mecka 请 Operator 帮忙管算力，第一天它在没人要求的情况下发现公司还在付费的闲置 GPU 服务，经团队同意后关掉，现在 Mecka 在工程和运营团队部署了 3 个 Operator；Backblaze 看到 Mecka 的效果后也在接入，先从基础设施项目开始。公司还称自用的客户成功 Operator 发现新客户在设置前卡在同样的问题上，并与产品工程 Operator 协作重做了设置流程。Operator 运行在自研模型 Opera-1 上，公司称在其内部团队沟通评测中胜过测试过的前沿模型且成本更低，属内部评测。本轮 1800 万美元种子轮由 a16z 领投，官网列 Abstract、Definition、Conviction 参与，天使包括 Ramp 联合创始人 Eric Glyman、Karim Atiyeh 及前沿实验室研究人员。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "Concept 官网博客「Concept raises $18M seed round led by Andreessen Horowitz to launch Operator」（页面时间 2026-12-08 17:00 UTC，北京时间 12 月 9 日 01:00）；BusinessWire 2026-12-08 12:00 PM：1800 万美元种子轮，a16z 领投。官网列 Abstract、Definition、Conviction 参与；Pulse 2.0 写作 Abstract 和 Conviction Embed，未提 Definition。",
+    "source_type": "官方公布",
+    "source_url": "https://concept.dev/blog/introducing-operator"
+   },
+   {
+    "label": "早期客户（公司/客户自述）",
+    "value": "官网称 Mecka 现在在工程和运营团队运行 3 个 Operator，首次部署时发现闲置 GPU 服务并经同意关闭；Backblaze 正在接入。没有收入、定价或付费客户数量。",
+    "source_type": "公司自述",
+    "source_url": "https://concept.dev/blog/introducing-operator"
+   }
+  ],
+  "why_it_works": "把 agent 的单位从「任务」换成「岗位」，让企业按招人的方式配置它，是对「AI 员工」形态的一次明确产品化。今天能确认的是官方公布的 1800 万美元种子轮和产品发布，以及两家早期客户的案例；还不能确认的是它在没有人工兜底时能否持续做出对公司有利的判断，以及商业化进展。",
+  "takeaway": "可以引用的是 12 月 8 日官方宣布的 1800 万美元种子轮、a16z 领投和 Operator 发布。Opera-1 的评测是公司内部评测。不要把 Mecka 的「闲置 GPU」案例外推成普遍效果，也不要把参与投资方写死——官网与 Pulse 2.0 的名单不完全一致。",
+  "innovation_score": 8,
+  "business_score": 5,
+  "tags": [
+   "种子轮",
+   "AI员工",
+   "公司对齐agent",
+   "a16z",
+   "走出隐身"
+  ],
+  "website": "https://concept.dev/",
+  "sources": [
+   "https://concept.dev/blog/introducing-operator",
+   "https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-By-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents",
+   "https://pulse2.com/concept-raises-18-million-in-seed-funding-led-by-andreessen-horowitz-and-launches-operator/"
+  ],
+  "uncertain_points": "参与投资方名单：官网写 Abstract、Definition、Conviction，Pulse 2.0 写 Abstract 和 Conviction Embed。BusinessWire 原稿本次抓取失败，时间和标题来自搜索摘要。无收入、定价、估值。"
+ },
+ {
+  "id": "obin-28m-series-a-peak-xv-governed-financial-agents",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "profitable",
+  "name": "Obin",
+  "one_liner": "官网博客 12 月 8 日宣布 Peak XV 领投 2800 万美元 A 轮，纽约人寿战略投资、Motive Partners 参与，累计融资 3500 万美元（博客标题写「$35M」）；为金融机构部署受治理、可审计的 AI agent。",
+  "category": "法律金融",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Obin 由 Apoorv Saxena（CEO）和 Valliappa Lakshmanan（CTO）创立，两人此前在 Google、JPMorgan、Silver Lake 工作，团队约 70 人。公司为金融机构构建受治理的 AI agent，主张金融核心流程涉及机构自身的 alpha，因此机构需要拥有知识产权、不被锁定、不把差异化泄露给模型供应商；Obin 采用开放架构，运行在客户自己的基础设施和控制之下。技术上强调「模型负责阅读、金融编译器负责决定」：在一家全球最大的另类资产管理机构，每份借款人通知要经过 40 多项经济一致性校验才进入数据集，不通过的交给人工，机构因此能实时看到私募信贷账面风险；在一家美国头部保险网络，顾问原本跨 70 多个互不相通的系统工作，Obin 把分散的客户数据整合成一个 agent 可推理的基础，首版从启动到上生产用了六个月，而大型咨询公司报价超过一年半。公司称每个从单一流程开始的客户现在都在多个业务单元使用 Obin，覆盖核保、投后监控到理赔。Obin 是 Google Cloud 合作伙伴、Gemini Enterprise for Financial Services 发布合作伙伴，以及 Claude Partner Network 的 Select Partner。本轮 2800 万美元 A 轮由 Peak XV Partners 领投，纽约人寿战略投资，既有投资方 Motive Partners 参与，累计融资 3500 万美元。",
+  "metrics": [
+   {
+    "label": "本轮融资与累计融资（官方公布）",
+    "value": "Obin 官网博客 2026-12-08：宣布 2800 万美元 A 轮，由 Peak XV Partners 领投，纽约人寿战略投资，既有投资方 Motive Partners 参与，「The round brings our total funding to $35 million」。博客标题写「Obin raises $35M」，指的是累计融资；Axios Pro、Finextra 同日写作 2800 万美元 A 轮。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+   },
+   {
+    "label": "客户案例（公司自述）",
+    "value": "官网博客描述两家未具名客户：一家全球最大的另类资产管理机构（借款人通知经 40 多项一致性校验）；一家美国头部保险网络（70 多个系统整合，首版六个月上生产）。收入、客户数量未披露。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+   }
+  ],
+  "why_it_works": "金融机构对 AI 的顾虑集中在准确、审计和数据主权上。Obin 用「模型阅读、编译器校验」的分工和客户自有基础设施部署来回应，并由纽约人寿这类战略投资方背书。今天能确认的是官方博客的 2800 万美元 A 轮和累计 3500 万美元；还不能确认的是收入和客户规模。",
+  "takeaway": "可以引用的是 12 月 8 日官网的 2800 万美元 A 轮、Peak XV 领投、累计 3500 万美元。引用时要区分本轮 2800 万和累计 3500 万，不要照博客标题写成「3500 万美元 A 轮」。",
+  "innovation_score": 6,
+  "business_score": 6,
+  "tags": [
+   "A轮",
+   "金融AI",
+   "受治理agent",
+   "Peak XV",
+   "纽约人寿"
+  ],
+  "website": "https://www.obin.ai/",
+  "sources": [
+   "https://www.obin.ai/blog/obin-raises-35m-series-a",
+   "https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows",
+   "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services"
+  ],
+  "uncertain_points": "博客标题「$35M」与正文「$28M Series A、累计 $35M」口径不同，以正文为准。客户均未具名，收入未披露。"
+ },
+ {
+  "id": "logic-acquired-by-brex-reliable-finance-agents",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "profitable",
+  "name": "Logic（被 Brex 收购）",
+  "one_liner": "Brex 官网 12 月 8 日宣布收购西雅图创业公司 Logic，用其「让 agent 可靠」的基础设施为财务团队构建可审计的 AI agent；交易金额未披露，Logic 此前累计融资 430 万美元，自称有数百家机构用它把 agent 投入生产。",
+  "category": "法律金融",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Logic 2024 年由 CEO Steve Krenzel 和 CTO Jess Garms 在西雅图创立。Krenzel 2020 年至 2024 年初在 Brex 任首席工程师，期间负责大模型相关工作；Garms 曾负责 Lyft 西雅图工程办公室。Logic 做的是让 AI agent 在高风险的真实业务中可靠运行的基础设施。Brex CEO Pedro Franceschi 在博客中说，财务团队大量时间花在跨系统收集数据、核对和追溯上，但财务和会计中一个错误就可能意味着重述、审计失败或结账失败，所以 agent 需要规则、检查、人工审批和完整审计轨迹。Brex 称其内部会计团队通过重构流程、让工程师与会计一起用 AI 构建，把月度结账从 8 天缩短到 1.5 天，收购 Logic 是为了把这种能力做成面向客户的产品。Brex 今年早些时候被 Capital One 以 51.5 亿美元现金加股票收购（GeekWire）。交易金额未披露，Logic 团队将加入 Brex 西雅图办公室。",
+  "metrics": [
+   {
+    "label": "收购（官方公布）",
+    "value": "Brex 官网博客 2026-12-08「Brex is acquiring Logic to build the infrastructure for reliable finance agents」；GeekWire 2026-12-08 10:04 am PT（北京时间 12 月 9 日 02:04）报道。交易金额未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.brex.com/journal/building-brex/brex-acquires-logic"
+   },
+   {
+    "label": "Logic 此前融资与使用方（媒体报道／公司自述）",
+    "value": "GeekWire 称 Logic 此前从 Founders' Co-op、Audacious、Neo（Ali Partovi）、Convoy 联合创始人 Dan Lewis 以及 Brex 现任和前任高管处融资 430 万美元。Brex 博客称金融科技、医疗、电商等行业「数百家机构」依赖 Logic 把 agent 投入生产。",
+    "source_type": "媒体报道",
+    "source_url": "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/"
+   }
+  ],
+  "why_it_works": "财务是对错误最不宽容的职能之一，agent 要进入结账、对账，关键不在模型更聪明，而在可控、可审计。Brex 收购一家做可靠 agent 基础设施的团队，说明大平台开始用并购补这块能力。今天能确认的是官方宣布的收购；还不能确认的是交易金额和 Logic 原有客户的规模。",
+  "takeaway": "可以引用的是 12 月 8 日 Brex 官方宣布收购 Logic，交易金额未披露。不要猜测收购价格；「数百家机构」是 Brex 博客转述的公司说法。",
+  "innovation_score": 6,
+  "business_score": 6,
+  "tags": [
+   "收购",
+   "财务agent",
+   "Brex",
+   "可审计AI",
+   "西雅图"
+  ],
+  "website": "https://www.brex.com/",
+  "sources": [
+   "https://www.brex.com/journal/building-brex/brex-acquires-logic",
+   "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/"
+  ],
+  "uncertain_points": "交易金额未披露。Logic 的收入、客户数未披露，「数百家机构」为公司自述口径。Brex 官网博客页面只标注日期 2026-12-08，具体时刻以 GeekWire 10:04 am PT 为参照。"
+ },
+ {
+  "id": "donna-12m-series-a-voice-field-sales-ai",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "profitable",
+  "name": "Donna",
+  "one_liner": "12 月 8 日（新闻稿落款 December 8, 2026）宣布 Newion 领投 1200 万美元 A 轮；比利时根特的语音驱动外勤销售 AI 同事，会在拜访前主动打电话给销售做简报、拜访后自动更新 CRM，客户包括 ABB、Atlas Copco、Puratos。",
+  "category": "客服销售",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Donna 位于比利时根特，由 CEO Nicolas Christiaen、COO Jonas Deprez、CTO Xander Berkein 创立，做专为外勤销售设计的语音驱动 AI 助手。创始人指出全球约有 2800 万人面对面做 B2B 销售，但过去二十年的销售软件几乎只为坐在办公桌前的人设计。Donna 在客户拜访前主动联系销售，简报此前的沟通；拜访后收集讨论要点，自动更新 Salesforce、SAP、Microsoft 等 CRM，并起草跟进邮件。公司正从服务单个销售扩展到服务整个销售组织：拜访中收集的信息可以为销售经理和市场团队提供客户需求、竞争对手动态和产品需求变化的洞察，并帮助经理做辅导；同时扩展与 ERP 等企业系统（订单、库存、开票）的集成。商业模式是面向企业外勤销售团队的订阅。本轮 1200 万美元 A 轮由阿姆斯特丹的 Newion 领投，既有投资方参与，投资方名单包括 Pitchdrive、Fortino Capital、Syndicate One、NewSchool VC、Frontline Ventures、Everywhere Ventures、WeLoveFounders 和 BNP Paribas Fortis。资金用于欧洲和北美扩张、技术研发和团队扩充。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布／媒体报道）",
+    "value": "Donna 官网博客新闻稿落款「GHENT, Belgium / AMSTERDAM / NEW YORK, December 8, 2026」，宣布 1200 万美元 A 轮，Newion 领投；Tech.eu（2026-12-08 07:04 UTC，北京时间 15:04）、投资方 Everywhere Ventures 12 月 8 日文章、TFN 同日报道。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.askdonna.com/blog/donna-raises-12-million-in-series-a-funding-to-bring-ai-to-field-sales-teams-worldwide"
+   },
+   {
+    "label": "客户（投资方／媒体报道）",
+    "value": "Everywhere Ventures 文章称 Donna 已与 ABB、Atlas Copco、Puratos 等全球企业合作；TFN 摘要同样列出 ABB、Atlas Copco、Puratos。收入、客户数量未披露。",
+    "source_type": "媒体报道（引公司）",
+    "source_url": "https://ideas.everywhere.vc/p/donna-raises-12m-series-a"
+   }
+  ],
+  "why_it_works": "外勤销售一天大部分时间在路上和客户那里，没法坐在电脑前填 CRM；语音交互让记录和准备发生在开车、拜访的间隙。Donna 用「拜访前打电话简报、拜访后自动回写」的闭环切入这个被忽视的人群。今天能确认的是 1200 万美元 A 轮和公开的企业客户；还不能确认的是收入和使用深度。",
+  "takeaway": "可以引用的是 12 月 8 日新闻稿的 1200 万美元 A 轮、Newion 领投，以及 ABB、Atlas Copco、Puratos 等客户。官网博客页面同时出现 Dec 7 与 Dec 8 两个日期，以新闻稿落款 December 8, 2026 为准。",
+  "innovation_score": 6,
+  "business_score": 5,
+  "tags": [
+   "A轮",
+   "语音AI",
+   "外勤销售",
+   "CRM",
+   "比利时"
+  ],
+  "website": "https://www.askdonna.com/",
+  "sources": [
+   "https://www.askdonna.com/blog/donna-raises-12-million-in-series-a-funding-to-bring-ai-to-field-sales-teams-worldwide",
+   "https://tech.eu/2026/12/08/donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globally/",
+   "https://ideas.everywhere.vc/p/donna-raises-12m-series-a"
+  ],
+  "uncertain_points": "Donna 官网博客页面显示 Dec 7, 2026 与 December 8, 2026 两个日期，新闻稿落款为 December 8, 2026，Tech.eu 发布时间 07:04 UTC 在窗口内。收入、客户数、估值未披露。"
+ },
+ {
+  "id": "pimei-tens-of-millions-cny-angel-plus-on-device-voice-muxi",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "both",
+  "name": "媲美科技（Lychee AI）",
+  "one_liner": "36氪 12 月 8 日 12:29 报道数千万元天使+轮融资，国产 GPU 上市公司沐曦股份与孚腾资本领投；做可部署到几十元级芯片的端侧语音模型，与沐曦合作的 AI 玩具「曦仔」已签约 3000 台，收入模式拟从按对话收费转向按设备出厂授权收费。",
+  "category": "硬件与端侧",
+  "region": "中国",
+  "team_type": "初创公司",
+  "business_model": "媲美科技（Lychee AI）总部深圳，创始人张纾翔在华为任职 17 年，是华为云创始成员之一，曾任华为云副总裁；2017 年任腾讯云副总裁，2022 年 10 月任燧原科技高级副总裁；团队约 30 人。公司研发语音基础模型，目标是让 AI 生成逼真的声音、像真人一样自然地进行语音交流，并以较低成本部署到端侧设备。三条技术线对应三款模型：约 20 亿参数的 LycheeVoice 2.0，面向短剧、影视配音、游戏等对表现力要求高的内容生产，支持 12 类情感及情绪强度连续调节；5000 万参数的 M5-TTS，支持六种语言和粤语、四川话，可在四核 CPU 上流式合成；全双工实时交互模型 LycheeVoice Live 1.0，面向智能客服、个人助手、AI 陪伴。公司路线是先通过语音生成和企业项目获得收入，再优化实时交互模型，最终切入端侧硬件。端侧的商业逻辑是成本：36氪称媲美接触过的一些 AI 玩具厂商每小时模型调用成本达到 3 元，对售价百余元的玩具而言，售出后的持续开支可能超过产品本身售价。媲美希望把语音理解、生成、交互和一定推理能力集成到 10 亿参数以内的模型，在几十元量级芯片上验证离线运行，收入模式从按每轮对话收费变为每台设备出厂时付一次授权费。目前与沐曦合作的 AI 玩具「曦仔」已签约 3000 台，并与赛力斯、吉利共同定义 AI 陪伴玩偶等产品；语音产品据公司介绍已完成头部云厂商为期五个月的技术测试，进入商务合同流程。本轮数千万元天使+轮由沐曦股份和孚腾资本领投，哇牛资本、盛世投资等为现有股东，沐宸资本担任财务顾问。",
+  "metrics": [
+   {
+    "label": "本轮融资（媒体报道）",
+    "value": "36氪 2026-12-08 12:29（作者赵芮）：媲美科技获数千万元天使+轮融资，由沐曦股份和孚腾资本领投，现有股东包括哇牛资本与盛世投资，沐宸资本担任本轮及后续轮次财务顾问。科创板日报 2026-12-08 15:47 同日报道同一轮次和领投方。金额只写「数千万元」，估值未披露。",
+    "source_type": "媒体报道（36氪）",
+    "source_url": "https://eu.36kr.com/zh/p/4103077275158280"
+   },
+   {
+    "label": "订单与合作（公司自述，经媒体转述）",
+    "value": "36氪：与沐曦股份合作推出的 AI 玩具「曦仔」已签约 3000 台；正与赛力斯、吉利等汽车厂商共同定义 AI 陪伴玩偶；语音产品已完成头部云厂商为期五个月的技术测试，目前进入商务合同流程。签约台数不等于已交付或已确认收入。",
+    "source_type": "公司自述（经媒体转述）",
+    "source_url": "https://eu.36kr.com/zh/p/4103077275158280"
+   }
+  ],
+  "why_it_works": "云端语音模型按用量持续收费，与百元级玩具、家电的成本结构冲突；把语音交互模型压到几十元级芯片上离线运行，可以让厂商一次性付硬件和授权成本。领投方沐曦既是国产 GPU 厂商又是合作方，产业协同明显。今天能确认的是 12 月 8 日两家媒体报道的数千万元天使+轮，以及公司自述的 3000 台签约；还不能确认的是收入、交付情况和端侧离线体验是否达到商用。",
+  "takeaway": "可以引用的是 36氪、科创板日报 12 月 8 日报道的数千万元天使+轮、沐曦股份与孚腾资本领投，以及「曦仔」签约 3000 台（公司自述）。成立时间有冲突：36氪写 2024 年，科创板日报引执中数据写 2023 年，工商信息显示 2023-06-26，写的时候注明口径。",
+  "innovation_score": 7,
+  "business_score": 5,
+  "tags": [
+   "天使轮",
+   "端侧语音",
+   "AI玩具",
+   "沐曦股份",
+   "按设备授权"
+  ],
+  "website": "",
+  "sources": [
+   "https://eu.36kr.com/zh/p/4103077275158280",
+   "https://finance.eastmoney.com/a/202612083950032024.html"
+  ],
+  "uncertain_points": "成立时间冲突：36氪写 2024 年，科创板日报引财联社创投通—执中数据写 2023 年，水滴信用工商信息为 2023-06-26。「签约 3000 台」为公司自述，交付和收入未披露。金额只到「数千万元」。未见官网融资公告。"
+ },
+ {
+  "id": "rayneo-hundreds-of-millions-cny-series-c-unicorn-ai-glasses",
+  "date_collected": "2026-12-09",
+  "status": "new",
+  "type": "profitable",
+  "name": "雷鸟创新（RayNeo）",
+  "one_liner": "12 月 8 日（钛媒体独家 08:12）宣布完成数亿元 C 轮融资，欧洲眼镜集团德礼高（DE RIGO）、广发信德、香江智景等投资，近 10 家既有股东超额追投，官宣投后估值突破 10 亿美元、跻身独角兽；Omdia 数据显示截至 2026 年三季度累计出货突破 100 万台。",
+  "category": "硬件与端侧",
+  "region": "中国",
+  "team_type": "初创公司",
+  "business_model": "雷鸟创新成立于 2021 年 10 月，是消费级 AR/AI 眼镜品牌，钛媒体称其在近眼显示光学设计、自研 AI 算法模型以及多模态人机交互等领域持续布局，旗下有 iO、X 和 V 系列，定位智能眼镜作为个人 AI 入口。CEO 李宏伟认为眼镜正成为继手机之后的新一代核心入口。本轮相比此前融资的变化是引入全球传统眼镜产业资本：德礼高创立于 1978 年、总部位于意大利，是全球最大的眼镜集团之一，旗下有 Police 等自有品牌和保时捷设计、萧邦、FILA 等授权眼镜业务；内部人士称除现金投资外，双方还将在技术创新、时尚设计、高端品牌运营和全球渠道上协同。钛媒体获悉，雷鸟将在本周发布第四代全彩 AR 显示技术，全彩 MicroLED 光引擎体积压缩至 0.15cm³，比上一代缩小近 60%，将在下一代彩色显示 AI 眼镜雷鸟 iO+ 上首发量产。今年 1 月雷鸟曾宣布完成超过 10 亿元融资，由中国移动链长基金与中信金石领投（中国基金报）。知情人士透露雷鸟正在推进 IPO 相关事宜，但尚未正式递表。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（官方宣布，媒体报道）",
+    "value": "雷鸟创新 2026-12-08 宣布完成数亿元 C 轮，德礼高（DE RIGO）、广发信德、香江智景等共同投资，长飞基金、联通创新、金雨茂物、燕创资本、野草创投、鼎兴量子、英诺天使、容亿投资、TCL 等近 10 家既有股东超额追投；钛媒体独家（2026-12-08 08:12）称投后估值突破 10 亿美元、正式跻身独角兽。界面、中国基金报、北京商报、IT之家等同日交叉。金额只写「数亿元」。",
+    "source_type": "官方公布（媒体报道）",
+    "source_url": "https://www.tmtpost.com/8230929.html"
+   },
+   {
+    "label": "累计出货量（第三方数据 Omdia）",
+    "value": "据 Omdia 披露，截至 2026 年第三季度，雷鸟创新智能眼镜累计出货量突破 100 万台，是继 Meta 之后全球第二家达成该规模的智能眼镜品牌（VR陀螺称 Omdia 于 11 月 24 日披露）。这是此前已公开的第三方数据，不是本轮新披露；收入和利润未披露，CEO 李宏伟称行业整体仍处于不赚钱、退货率高的状态。",
+    "source_type": "第三方数据",
+    "source_url": "https://www.bbtnews.com.cn/2026/1208/613405.shtml"
+   }
+  ],
+  "why_it_works": "AI 眼镜要从小众尝鲜走向大众消费，除了显示和 AI 能力，还需要时尚设计和线下眼镜渠道。雷鸟用百万台累计出货作为规模证据，并引入传统眼镜集团德礼高，补设计和渠道短板。今天能确认的是 12 月 8 日宣布的数亿元 C 轮和官宣的独角兽估值；还不能确认的是收入、盈利情况和 IPO 进度。",
+  "takeaway": "可以引用的是 12 月 8 日雷鸟宣布的数亿元 C 轮，以及官宣投后估值突破 10 亿美元。100 万台是 Omdia 截至 2026 年三季度的累计出货，11 月已披露，不要写成本轮新数据。IPO 只是知情人士说法，尚未递表。",
+  "innovation_score": 6,
+  "business_score": 7,
+  "tags": [
+   "C轮",
+   "AI眼镜",
+   "AR",
+   "独角兽",
+   "德礼高"
+  ],
+  "website": "",
+  "sources": [
+   "https://www.tmtpost.com/8230929.html",
+   "https://www.chnfund.com/article/AR7273a1cd-e5a3-3c53-c6c8-3a256558856f",
+   "https://www.jiemian.com/article/15420617.html",
+   "https://www.bbtnews.com.cn/2026/1208/613405.shtml"
+  ],
+  "uncertain_points": "金额只到「数亿元」，独角兽估值来自公司官宣，未见具体估值数字。100 万台出货为 Omdia 数据，11 月 24 日已披露。IPO 进展来自知情人士。AI 属性主要体现在智能眼镜作为 AI 入口和自研 AI 算法，本条偏消费硬件。"
+ }
+]
