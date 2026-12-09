@@ -1,0 +1,385 @@
+[
+ {
+  "id": "exa-500m-series-d-7b-100m-arr-agent-search",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "profitable",
+  "name": "Exa",
+  "one_liner": "Exa 官网博客 12 月 9 日（美东周三）宣布 Menlo Ventures 领投 5 亿美元 D 轮、估值 70 亿美元，距 a16z 领投的 2.5 亿美元 C 轮（估值 22 亿美元）仅 7 个月；领投方 Menlo 称 Exa「过去三年每年增长超过 10 倍，最近 ARR 超过 1 亿美元」，成熟销售不到 10 人。",
+  "category": "编程开发",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Exa（Exa Labs）由哈佛好友 Will Bryk 和 Jeff Wang 创立，约比 ChatGPT 发布早一年，做面向 AI agent 的搜索引擎：自建网页索引和检索模型，按语义理解查询、按意图和关键词重排，并直接返回页面内容的紧凑版本，供模型推理。Menlo 的投资文章称，Exa 可以针对每个大客户调整抓取优先级、数据合作和延迟与质量的取舍，并提供域名、关键词、日期等细粒度过滤。本轮博客的主题是「走出网页」：Exa Flights 可检索超过 3700 万个计划航班及实时状态，Exa for Finance 覆盖超过 20 亿份金融文件，Exa Library 汇集各大城市交通时刻、本地商户、全球天气和实时比分；9 月起正式可用的 Exa Connect 让客户通过 Exa 的 API 购买第三方付费数据。Exa 的说法是，过去的信息工具靠卖注意力赚钱，而它的客户为找到所需数据付费，客户需求决定索引往哪里扩展。客户包括 Cursor、Cognition、Factory 等编码 agent，Legora、Lovable 等应用，银行和投行，以及服务数百万用户的个人 agent。本轮 5 亿美元 D 轮由 Menlo Ventures 领投；Dataconomy 报道 TCV、Tiger Global、Evantic Capital、Sapphire Ventures 参与。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（官方公布）",
+    "value": "Exa 官网博客 2026-12-09：「We just raised $500M at a $7B valuation led by Menlo Ventures」。TechCrunch 12 月 9 日 11:11 AM PST（北京时间 12 月 10 日 03:11）、Dealroom（12 月 9 日 12:29 UTC，北京时间 20:29）交叉了金额、轮次、领投方和估值。7 个月前的 C 轮为 2.5 亿美元、估值 22 亿美元，由 a16z 领投。",
+    "source_type": "官方公布",
+    "source_url": "https://exa.ai/blog/announcing-series-d"
+   },
+   {
+    "label": "年经常性收入 ARR（投资方口径）",
+    "value": "Menlo Ventures 合伙人 Matt Murphy 的投资文章：「Exa has grown over 10x each of the last three years, recently surpassing $100M of ARR」，即过去三年每年增长超过 10 倍、最近 ARR 超过 1 亿美元；并称 Exa 在成熟销售不到 10 人的情况下靠开发者自助使用做到这一规模，财富 100 强约一半是客户。这是领投方的说法，没有审计，也没有说明 ARR 是按合同还是按用量年化。Dealroom 估算本轮估值约为近期 ARR 的 70 倍。",
+    "source_type": "投资方口径",
+    "source_url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/"
+   },
+   {
+    "label": "开发者与公司用户（公司自述）",
+    "value": "Exa 博客称「More than a million developers and 8,000 companies already build on Exa」。Dealroom 和 Dataconomy 转述为「超过 7000 家客户」，并列出 AWS、Cognition、Firefox、Legora、Vercel、Mercor 等。两处数字不一致，且都没有区分付费与免费。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://exa.ai/blog/announcing-series-d"
+   }
+  ],
+  "why_it_works": "搜索从「给人看链接」变成「给 agent 供数据」，调用频率从人每天几次变成 agent 每天成千上万次，按调用收费的 API 因此能随 agent 数量放大。Exa 自建索引和模型，并把航班、金融文件等网页之外的数据接进来，卖的是可直接用于推理的结构化信息。今天能确认的是 12 月 9 日官方宣布的 5 亿美元 D 轮和 70 亿美元估值；ARR 超过 1 亿美元、三年每年 10 倍增长来自领投方 Menlo，而不是公司新闻稿；还不能确认的是 ARR 的统计口径、付费客户数量，以及 8000 家与 7000 家公司用户哪个准确。",
+  "takeaway": "可以引用的是 Exa 官网博客 12 月 9 日的 5 亿美元 D 轮、70 亿美元估值和 Menlo Ventures 领投。写收入时要注明「领投方 Menlo 称 ARR 超过 1 亿美元」，不要写成公司官方公布。不要把「超过 100 万开发者、8000 家公司」写成付费客户，也不要把约 70 倍 ARR 的估值倍数当成公司披露。",
+  "innovation_score": 7,
+  "business_score": 9,
+  "tags": [
+   "D轮",
+   "agent搜索",
+   "搜索API",
+   "Menlo Ventures",
+   "ARR"
+  ],
+  "website": "https://exa.ai/",
+  "sources": [
+   "https://exa.ai/blog/announcing-series-d",
+   "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+   "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "https://dealroom.co/news/180330-exa-raises-500m-series-d-at-7b-for-its-ai-agent-search-engine/",
+   "https://dataconomy.com/2026/12/09/exa-raises-500-million-at-7-billion-valuation-for-ai-agent/"
+  ],
+  "uncertain_points": "ARR 超过 1 亿美元、三年每年 10 倍增长为领投方 Menlo 的说法，无审计，ARR 口径未说明；Exa 官方博客未提收入。「财富 100 强约一半是客户」也是 Menlo 说法。公司用户数有 8000 家（Exa 博客、TechCrunch）和超过 7000 家（Dealroom、Dataconomy）两种说法。参投方 TCV、Tiger Global、Evantic Capital、Sapphire Ventures 来自 Dataconomy，官方博客未列。观察站 2026-11-08 收录过 Exa 的产品条目「Exa Monitors v2」（id exa-monitors-v2-agent-scheduled-web-search），那是定时监测产品发布；本条是公司级融资，另起新 id、status 为 new，没有复用该产品 id。"
+ },
+ {
+  "id": "gojiberry-4m-seed-5m-arr-ai-sales-agent",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "profitable",
+  "name": "Gojiberry",
+  "one_liner": "GlobeNewswire 12 月 9 日 8:00 AM ET（北京时间 21:00）宣布 Y Combinator、Rebel Fund 等参投的 400 万美元种子轮；这家巴黎的 AI 销售 agent 公司自称 12 个月内做到 500 万美元 ARR、超过 4000 家客户，约 55% 在美国。",
+  "category": "客服销售",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Gojiberry 2025 年在巴黎创立，由三位法国创始人创办，CEO 为 Pierre-Eliott Lallemant，参加了 YC 2026 春季批次。产品是面向小型 B2B 销售团队的 AI 销售 agent：先学习客户的业务、产品和目标市场，再根据实时购买信号（网站访问、招聘动态、职位变动、公司扩张和自定义触发条件）找出潜在买家，判断对方最可能回应的时机，并通过邮件和社交渠道做个性化触达和跟进。它会分析哪些人回复、什么话术有效、何时互动最强，据此调整目标人群和触达时间，还能主动建议新的销售策略和市场。公司的主张是「更多外呼不等于更多收入」，关键在识别买家何时表现出兴趣。公司称三位创始人用自己的 AI 销售 agent 赢得了大量美国客户。本轮 400 万美元种子轮的投资方包括 Y Combinator、Rebel Fund、Amino Capital、TRAC、MA7 Ventures 等，资金用于美国扩张（扩充销售团队、建立本地据点）、增强 agent 的学习能力、拓展渠道，并向更大的 B2B 销售组织上探。公司计划之后把 agent 扩展到入站线索筛选、潜在客户培育和停滞商机激活。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "GlobeNewswire/Markets Insider 2026-12-09 8:00 AM ET（北京时间 21:00）新闻稿：宣布 400 万美元种子轮，投资方包括 Y Combinator、Rebel Fund，以及 Amino Capital、TRAC 和 MA7 Ventures 等。SiliconANGLE（更新于 12 月 9 日 08:00 EST）和 Dealroom（12 月 9 日 13:29 UTC，北京时间 21:29）同日报道。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://markets.businessinsider.com/news-release/2026/12/09/3418166/0/en/gojiberry-raises-4m-after-using-its-own-ai-sales-agent-to-hit-5m-arr-and-4-000-customers-in-its-first-year-nssn5t"
+   },
+   {
+    "label": "年经常性收入 ARR（公司自述）",
+    "value": "新闻稿称公司用自己的 AI 销售 agent「grow to $5M ARR in just 12 months」，即 12 个月内做到 500 万美元 ARR。SiliconANGLE 转述为「reached $5 million in annual recurring revenue within its first 12 months」。这是公司在融资稿中的自述，没有审计。",
+    "source_type": "公司自述",
+    "source_url": "https://markets.businessinsider.com/news-release/2026/12/09/3418166/0/en/gojiberry-raises-4m-after-using-its-own-ai-sales-agent-to-hit-5m-arr-and-4-000-customers-in-its-first-year-nssn5t"
+   },
+   {
+    "label": "客户与效果（公司自述）",
+    "value": "新闻稿称已有超过 4000 家客户，约 55% 在美国；自 2026 年 5 月以来，客户借助 Gojiberry 获得了近 3 万条来自感兴趣买家的回复，合格回复率最高可达传统外呼的 5 倍。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/"
+   }
+  ],
+  "why_it_works": "外呼工具过去解决的是「发得更多」，收件箱被自动推销塞满后，回复率成了瓶颈。Gojiberry 把重点放在购买信号和触达时机上，让小团队不必搭一套复杂的销售技术栈。它还拿自己当样板：用自家 agent 去开发美国客户。今天能确认的是 12 月 9 日新闻稿宣布的 400 万美元种子轮及投资方，以及公司自称的 500 万美元 ARR 和 4000 多家客户；还不能确认的是 ARR 的口径、客户留存，「合格回复率最高 5 倍」的比较基准。",
+  "takeaway": "可以引用的是 12 月 9 日新闻稿的 400 万美元种子轮，以及公司自述的 12 个月 500 万美元 ARR、超过 4000 家客户。写收入时要注明「公司自述」。不要把「近 3 万条感兴趣回复」写成成交数，也不要把融资额 400 万美元和 ARR 500 万美元混淆。",
+  "innovation_score": 6,
+  "business_score": 8,
+  "tags": [
+   "种子轮",
+   "AI销售agent",
+   "外呼",
+   "Y Combinator",
+   "ARR"
+  ],
+  "website": "https://www.gojiberry.ai",
+  "sources": [
+   "https://markets.businessinsider.com/news-release/2026/12/09/3418166/0/en/gojiberry-raises-4m-after-using-its-own-ai-sales-agent-to-hit-5m-arr-and-4-000-customers-in-its-first-year-nssn5t",
+   "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/",
+   "https://dealroom.co/news/180357-gojiberry-raises-4m-seed-after-hitting-5m-arr-in-its-first-year/"
+  ],
+  "uncertain_points": "500 万美元 ARR、4000 多家客户、约 55% 在美国均为公司自述，无审计。「合格回复率最高为传统外呼 5 倍」是公司说法，没有给出样本和比较方法。估值未披露。"
+ },
+ {
+  "id": "mecka-126m-series-c-1-4b-robot-training-data",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "profitable",
+  "name": "Mecka",
+  "one_liner": "TechCrunch 12 月 8 日 2:54 PM PST（北京时间 12 月 9 日 06:54）报道，Lightspeed 领投 Mecka 1.26 亿美元 C 轮、估值 14 亿美元，距 Sequoia 领投的 6000 万美元 B 轮约两个月；公司称最近年化收入 run rate 超过 1 亿美元，并认为年底有望达到 3 亿美元。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Mecka 是纽约的机器人训练数据公司，CEO 为 Josh Gao。它用自研的触觉手套和身体传感器，记录人完成各种体力任务的第一视角视频，采集动作、受力和交互数据，整理成数据集卖给 AI 实验室和大型科技公司。TechCrunch 称，人形机器人和工业机械需要大量这类「第一视角」数据来训练操控模型。Crypto Briefing 称，Mecka 通过大规模贡献者网络采集数据，其 EgoVerse 数据集也被已发表的机器人研究论文使用；公司 2024 年成立、2025 年开始扩大运营，在多伦多也有较大规模的业务。本轮 1.26 亿美元 C 轮由 Lightspeed 领投，估值 14 亿美元，Crypto Briefing 称 CapitalG 参与；上一轮是约两个月前 Sequoia 领投的 6000 万美元 B 轮。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（媒体报道）",
+    "value": "TechCrunch 2026-12-08 2:54 PM PST（北京时间 12 月 9 日 06:54）：Lightspeed 领投 1.26 亿美元 C 轮，估值 14 亿美元，公司于周二（12 月 8 日）宣布；约两个月前完成 Sequoia 领投的 6000 万美元 B 轮。",
+    "source_type": "媒体报道",
+    "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+   },
+   {
+    "label": "年化收入 run rate（公司自述）",
+    "value": "TechCrunch 称 Mecka「said that it had recently surpassed $100 million in annualized run-rate revenue」，并认为在 ARR 上「on track to hit $300M by year-end」。但 10 月 8 日 The Latent 报道其 B 轮时已写明公司称年化收入 run rate 在 6 月超过 1 亿美元、预计年底 3 亿美元，所以这不是本窗口新披露的收入。Forbes 12 月 8 日也称其 run rate 收入已超过 1 亿美元。",
+    "source_type": "公司自述",
+    "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+   }
+  ],
+  "why_it_works": "机器人要学会操作物体，缺的是带动作和受力信息的真实人类操作数据。Mecka 用可穿戴的触觉手套和传感器规模化采集第一视角数据，再卖给机器人和 AI 实验室，两个月内连续拿到两轮大额融资，说明投资方愿意为这类数据供给付高价。今天能确认的是 12 月 8 日报道的 1.26 亿美元 C 轮和 14 亿美元估值；年化 run rate 超过 1 亿美元是公司自述，而且 10 月 B 轮时就已披露；还不能确认的是客户集中度、数据的毛利，以及年底 3 亿美元目标能否实现。",
+  "takeaway": "可以引用的是 TechCrunch 12 月 8 日报道的 1.26 亿美元 C 轮、14 亿美元估值和 Lightspeed 领投。写收入时要注明「公司自述的年化 run rate」，并说明这一数字 10 月已出现过，不要写成 12 月新突破。不要把「年底有望 3 亿美元」写成已实现收入。",
+  "innovation_score": 6,
+  "business_score": 8,
+  "tags": [
+   "C轮",
+   "机器人训练数据",
+   "第一视角数据",
+   "Lightspeed",
+   "独角兽"
+  ],
+  "website": "https://mecka.ai/",
+  "sources": [
+   "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "https://cryptobriefing.com/mecka-raises-126m-series-c-lightspeed/",
+   "https://thelatent.co/business/sequoia-leads-60-million-round-for-robotics-ai-startup-mecka-as-annualized-revenue-run-rate-tops-100-million"
+  ],
+  "uncertain_points": "年化 run rate 超过 1 亿美元、年底 3 亿美元目标均为公司自述；10 月 8 日 B 轮报道已有同样的收入说法，本窗口的新进展是 C 轮和 14 亿美元估值。成立年份有两种说法：TechCrunch 写 2025 年 4 月，Crypto Briefing 写 2024 年成立、2025 年开始扩大运营。Crypto Briefing 称累计披露融资超过 2.5 亿美元，未逐项核对。"
+ },
+ {
+  "id": "hercules-41m-series-a-general-catalyst-business-software",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "both",
+  "name": "Hercules",
+  "one_liner": "TechCrunch 12 月 9 日 9:00 AM PST（北京时间 12 月 10 日 01:00）报道，General Catalyst 领投 Hercules 4100 万美元 A 轮，累计融资 4600 万美元；Fig 创始人 Brendan Falk 对新公司的定位是用对话为企业生成 CRM、ERP 等业务软件，他称年化收入 run rate 从 1 月约 100 万美元增至 11 月的「数千万美元」。",
+  "category": "编程开发",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Hercules 由 Brendan Falk 和 Fig 的创始工程师 Grant Gurvis 于 2025 年创立，总部旧金山。Falk 2020 年创立开发者工具公司 Fig，2023 年将其卖给 AWS，之后担任 Amazon Q Developer 的产品负责人。Hercules 面向已经存在的企业，尤其是制造、建筑、物流和批发行业，让没有编程能力的人通过和 AI 对话来搭建客户关系管理、企业资源计划、供应链管理等业务系统。Falk 说他「不想着 Lovable 和 Replit，想的是怎么和 Salesforce、SAP、ServiceNow 竞争」。公司从零自建了托管、身份与权限、支付、邮件发送、文件存储和模型接入等底层系统，客户不必自己注册多家服务商或管理 API key；客户也可以随时导出代码自行托管。针对企业对 AI 生成软件的顾虑，Hercules 提供架构、测试覆盖、可扩展性和数据库设计方面的自动安全检查和审计，并为每个客户配备技术支持团队协助迁移、集成和修复。收入来自软件订阅和 AI credit 消耗。本轮 4100 万美元 A 轮由 General Catalyst 领投，a16z 参与；a16z 还在 2025 年投了 500 万美元此前未披露的种子轮。前 SAP 和 Dropbox CTO Quentin Clark 加入董事会。",
+  "metrics": [
+   {
+    "label": "本轮融资（媒体报道）",
+    "value": "TechCrunch 2026-12-09 9:00 AM PST（北京时间 12 月 10 日 01:00）：4100 万美元 A 轮，General Catalyst 领投，a16z 参与；a16z 2025 年还投了 500 万美元未披露的种子轮。Falk 对 TechCrunch 说累计融资 4600 万美元。估值未披露。",
+    "source_type": "媒体报道",
+    "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   },
+   {
+    "label": "年化收入 run rate（创始人自述）",
+    "value": "Falk 对 TechCrunch 说，Hercules 的年化收入 run rate 从 1 月约 100 万美元增长到 11 月的「tens of millions of dollars」（数千万美元），人均年化收入约 300 万美元。他拒绝披露精确收入、估值、员工数和付费客户数，只说客户每月花费从 50 美元到数万美元不等。",
+    "source_type": "创始人自述",
+    "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   },
+   {
+    "label": "客户案例（创始人/客户自述）",
+    "value": "英国和爱尔兰的小松设备经销商 McHale Komatsu 把整套 CRM 从 Salesforce 迁到了 Hercules 上搭建的系统。货运公司 Petony Transportes 曾拿到软件外包公司 23 万美元、8 个月交付 ERP 的报价，创始人 Pedro Amaral 改用 Hercules 自己搭建，两个月上线，Falk 称该公司此后收入增长 20%。每年服务约 4000 名客户的 MMA Plumbing 用 Hercules 搭了一个 46 个模块的 ERP，替换了 Exact、Visma 等厂商的软件。",
+    "source_type": "创始人自述（未经独立验证）",
+    "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   }
+  ],
+  "why_it_works": "通用的 vibe coding 平台吸引的是想创业的个人，项目不成往往就停用；Hercules 瞄准已经在经营的中小企业，帮它们替换 Salesforce、SAP 这类通用软件，按自己的流程定制系统。自建托管、权限、支付等底层，让企业不用拼装多家服务，代码可导出也降低了被锁定的顾虑。今天能确认的是 TechCrunch 报道的 4100 万美元 A 轮和领投方；收入只有创始人口中的区间「数千万美元」；还不能确认的是精确收入、付费客户数，以及客户「收入增长 20%」的归因。",
+  "takeaway": "可以引用的是 TechCrunch 12 月 9 日报道的 4100 万美元 A 轮、General Catalyst 领投、累计 4600 万美元。写收入时要写成「创始人称年化 run rate 从 1 月约 100 万美元增至 11 月数千万美元」，不要给出具体数字。不要把客户案例中的「收入增长 20%」写成 Hercules 带来的可量化效果。",
+  "innovation_score": 7,
+  "business_score": 7,
+  "tags": [
+   "A轮",
+   "vibe coding",
+   "企业软件",
+   "CRM/ERP",
+   "General Catalyst"
+  ],
+  "website": "https://hercules.app/",
+  "sources": [
+   "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "https://www.unite.ai/ai-app-builder-hercules-raises-41m-series-a-led-by-general-catalyst/"
+  ],
+  "uncertain_points": "收入只有创始人口述的区间，精确收入、估值、员工数、付费客户数均未披露。客户收入增长 20% 为创始人转述。目前只有 TechCrunch 一篇原始报道及其转载，缺少公司官方新闻稿。"
+ },
+ {
+  "id": "valkai-250m-sequoia-index-a16z-life-sciences-agents",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "both",
+  "name": "Valkai",
+  "one_liner": "Business Wire 12 月 9 日宣布，Valkai 在 Sequoia、Index Ventures 和 a16z 领投的几轮融资中合计融资超过 2.5 亿美元；这家成立约 20 个月的生命科学 agent 公司服务 AbbVie、Bausch + Lomb 等药企和医疗器械公司，自称数万名专业人士在用，未披露收入。",
+  "category": "医疗健康",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Valkai 由普林斯顿计算机系同学 Vignesh Rajendran（CEO，29 岁）和 Steven Takeshita 创立，YC W25 批次。它做面向生命科学公司的 agent 系统：连接行业公开资料和企业内部系统，把药企的标准操作规程（SOP）变成可运行的 agent，覆盖临床试验设计、证据生成、监管申报、安全性监测、质量管理和商业化等环节。Sequoia 的文章举例：监管团队可以用自己的数据起草申报材料，质量团队把数周的审查缩短到数小时，医学写作可以生成每一条说法都能追溯到出处的安全性叙述。a16z 的投资文章指出，药企约 80% 的支出在临床试验、制造、分销、销售营销和管理上，Valkai 切入的是发现之后的这段流程。Sequoia 去年领投了 Valkai 的种子轮，之后又领投了 A 轮；a16z 的文章标题写明「a16z 领投 Valkai 的 C 轮」。公司称资金将用于研发和扩大商业化。",
+  "metrics": [
+   {
+    "label": "融资额（官方公布）",
+    "value": "Business Wire 2026-12-09（Morningstar 转载）：Valkai「has raised more than $250 million in rounds led by Sequoia Capital, Index Ventures, and Andreessen Horowitz」，即在几轮融资中合计超过 2.5 亿美元。原文用的是复数 rounds，没有拆分各轮金额。Dealroom 时间戳 12 月 9 日 15:22 UTC（北京时间 23:22）。",
+    "source_type": "官方公布",
+    "source_url": "https://www.morningstar.com/news/business-wire/20261209338025/valkai-raises-250m-to-accelerate-development-in-life-sciences-with-agent-systems"
+   },
+   {
+    "label": "估值（YC 在 X 上的说法）",
+    "value": "Y Combinator 官方账号 2026-12-09 19:40 UTC（北京时间 12 月 10 日 03:40）在 X 发帖祝贺 Valkai「launch with $250M in funding at a $1.5B valuation」。公司和投资方的文章中没有看到估值。",
+    "source_type": "媒体/投资方转述",
+    "source_url": "https://x.com/ycombinator/status/2130749321519808917"
+   },
+   {
+    "label": "客户与使用规模（公司/投资方口径）",
+    "value": "新闻稿称 AbbVie、Bausch + Lomb 等公司的数万名生命科学专业人士在使用 Valkai。a16z 称 Valkai 上线仅一年就与十大药企中的一半合作，数万人在 20 多个部门使用其 agent。Sequoia 称，对几个已在研发中的疗法，公司正在把上市时间缩短数月。",
+    "source_type": "公司/投资方口径（未经独立验证）",
+    "source_url": "https://www.a16z.news/p/investing-in-valkai"
+   }
+  ],
+  "why_it_works": "药物发现之后，申报、质量审查、安全性写作等文档工作分散在十几个系统里，靠高学历专业人员手工拼接。Valkai 把企业 SOP 变成可追溯出处的 agent，从监管和质量这类对可追溯性要求高的环节切入，再向其他部门扩展。今天能确认的是 12 月 9 日新闻稿中的合计融资超过 2.5 亿美元，以及 a16z 领投 C 轮；15 亿美元估值只见于 YC 的帖子；还不能确认的是收入、本轮单独金额，以及「缩短上市数月」的衡量方式。",
+  "takeaway": "可以引用的是 Business Wire 12 月 9 日的「合计融资超过 2.5 亿美元」，领投方为 Sequoia、Index 和 a16z。不要把 2.5 亿美元写成单一一轮的金额，原文说的是几轮合计。15 亿美元估值要注明来自 YC 的 X 帖子。不要把「缩短上市数月」写成已验证的临床或商业结果。",
+  "innovation_score": 7,
+  "business_score": 7,
+  "tags": [
+   "C轮",
+   "生命科学",
+   "企业agent",
+   "a16z",
+   "Sequoia"
+  ],
+  "website": "https://www.valkai.com/",
+  "sources": [
+   "https://www.morningstar.com/news/business-wire/20261209338025/valkai-raises-250m-to-accelerate-development-in-life-sciences-with-agent-systems",
+   "https://www.a16z.news/p/investing-in-valkai",
+   "https://sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients",
+   "https://x.com/ycombinator/status/2130749321519808917"
+  ],
+  "uncertain_points": "新闻稿写的是「in rounds」（几轮合计）超过 2.5 亿美元，C 轮单独金额未披露。15 亿美元估值来自 YC 的 X 帖子，未见公司或领投方确认。收入、合同金额未披露。「缩短上市数月」为 Sequoia 说法，没有给出衡量方式。"
+ },
+ {
+  "id": "astrocade-60m-series-b1-15m-monthly-users-ai-games",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "innovative",
+  "name": "Astrocade",
+  "one_liner": "Astrocade 官网博客 12 月 9 日宣布 Sequoia 与 Peak XV 共同领投的 6000 万美元 B-1 轮，累计融资 1.25 亿美元（TechCrunch 写 1.28 亿美元）；这家用自然语言生成游戏的平台称月活从 5 月约 500 万增至 10 月超过 1500 万，公司目前专注用户增长，未披露收入。",
+  "category": "游戏娱乐",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Astrocade 由 Amir Sadeghian（CEO）和 Ali Sadeghian（CTO）兄弟于 2022 年创立，李飞飞是早期联合创始人之一，总部位于帕洛阿尔托，约 30 人。用户用自然语言描述想法，就能生成可玩的游戏并发布到平台上，玩家在类似信息流的界面里刷游戏。官网称，5 月约 500 万人每月在 Astrocade 上游玩，当月共 1.4 亿次游玩；到 10 月月活超过 1500 万，每月游玩次数超过 3.5 亿。公司自称是「消费级 AI 实验室」，在做能理解玩家每一步决策的互动内容推荐系统，以及「以好玩为训练目标」的前沿模型。创作者奖励按游玩次数发放，官网称排名前 100 的创作者平均每年通过奖励计划赚到数万美元。TechCrunch 称创作者超过 10 万人。本轮 6000 万美元 B-1 由 Sequoia 和 Peak XV 共同领投，Google Ventures 参与；TechCrunch 说这一轮是在 5 月公布 A 轮和 B 轮「之后不久」悄悄完成的，现在才披露。",
+  "metrics": [
+   {
+    "label": "本轮融资与累计融资（官方公布）",
+    "value": "Astrocade 官网博客 2026-12-09：宣布 6000 万美元 B-1 轮，由 Sequoia 和 Peak XV 共同领投，Google Ventures 参与，累计融资 1.25 亿美元。TechCrunch 12 月 9 日 8:33 AM PST（北京时间 12 月 10 日 00:33）称累计 1.28 亿美元，两处不一致。Dealroom（12 月 9 日 17:10 UTC，北京时间 12 月 10 日 01:10）称这是此前未披露的一轮。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.astrocade.com/blog/astrocade-125-million-funding"
+   },
+   {
+    "label": "用户与游玩量（公司自述）",
+    "value": "官网：5 月约 500 万人每月游玩、当月 1.4 亿次游玩；10 月月活超过 1500 万，每月游玩超过 3.5 亿次。TechCrunch 称创作者超过 10 万人，最大爆款游戏约 1000 万次游玩。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://www.astrocade.com/blog/astrocade-125-million-funding"
+   },
+   {
+    "label": "创作者收入（公司自述）",
+    "value": "官网称排名前 100 的创作者平均每年通过创作者奖励计划赚到数万美元；兄弟俩对 TechCrunch 说，部分头部创作者每月收入已达五位数美元。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+   }
+  ],
+  "why_it_works": "做游戏过去需要写代码和做素材，Astrocade 让普通用户用一句话生成可玩内容，再用信息流把这些短时互动内容分发给玩家，瞄准的是比短视频长、比传统游戏短的 10 到 15 分钟体验。月活五个月翻三倍说明这种形态有吸引力。今天能确认的是 12 月 9 日披露的 6000 万美元 B-1 轮和公司自称的 1500 万月活；还不能确认的是这一轮实际完成时间、收入和留存，公司表示目前只专注用户增长。",
+  "takeaway": "可以引用的是官网 12 月 9 日宣布的 6000 万美元 B-1 轮和月活从约 500 万到超过 1500 万。写融资时间时要说明这是此前已完成、现在才披露的一轮。累计融资有 1.25 亿和 1.28 亿美元两种说法。不要把用户增长写成收入。",
+  "innovation_score": 8,
+  "business_score": 5,
+  "tags": [
+   "B-1轮",
+   "AI游戏",
+   "UGC",
+   "Sequoia",
+   "消费AI"
+  ],
+  "website": "https://www.astrocade.com/",
+  "sources": [
+   "https://www.astrocade.com/blog/astrocade-125-million-funding",
+   "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+   "https://dealroom.co/news/180454-astrocade-raises-60m-series-b-as-roblox-google-enter-its-turf/"
+  ],
+  "uncertain_points": "累计融资官网写 1.25 亿美元，TechCrunch 写 1.28 亿美元。B-1 轮是此前已完成、现在才披露的，Dealroom 称「previously undisclosed」，实际完成时间未说明。用户、游玩量和创作者收入均为公司自述。收入未披露。"
+ },
+ {
+  "id": "agentphone-4-5m-seed-phone-numbers-for-ai-agents",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "innovative",
+  "name": "AgentPhone",
+  "one_liner": "TechCrunch 12 月 9 日 7:25 AM PST（北京时间 23:25）报道，Y Combinator 等投资的 AgentPhone 完成 450 万美元种子轮，为 AI agent 提供专属电话号码，打通短信、RCS、iMessage、WhatsApp 和语音；公司称 agent 每天通过它拨打和发送超过 100 万通电话与消息，收入连续六个月至少每月翻倍，但没有给出绝对收入。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "AgentPhone 由兄弟 Manav Modi 和 Meet Modi 创立，YC 2026 春季批次。传统电信开户、合规和 API 都是为人设计的，agent 想要一个自己的电话号码往往需要人工介入。AgentPhone 直接和运营商合作，从零搭建面向 agent 的通信栈：开发者复制一段提示词交给 agent，agent 就能自己完成注册，之后通过一个 Web API 和一个 webhook 处理语音、短信、RCS、iMessage 和 WhatsApp。目前支持美国、加拿大和英国。收费按消息条数和通话分钟数计算，也有部分订阅制产品。公司最初的想法叫 Relay，给每个人一个由 AI 控制的第二号码，后来发现在老牌通信服务商之上开发太困难，转为做底层基础设施。投资方包括 Robinhood Ventures、Swift Ventures、YC、Pioneer Fund 和 Rebel Fund，资金用于招聘首批工程师、扩展到更多国家和渠道；公司希望明年成为运营商。",
+  "metrics": [
+   {
+    "label": "本轮融资（媒体报道）",
+    "value": "TechCrunch 2026-12-09 7:25 AM PST（北京时间 23:25）：450 万美元种子轮，投资方包括 Robinhood Ventures、Swift Ventures、YC、Pioneer Fund 和 Rebel Fund。SiliconANGLE（更新于 12 月 9 日 11:00 EST）同日报道。估值未披露。",
+    "source_type": "媒体报道",
+    "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+   },
+   {
+    "label": "用量与客户（公司自述）",
+    "value": "TechCrunch 称 AgentPhone 4 月才上线，现在 agent 每天通过它拨打和发送超过 100 万通电话与消息；平台有 7500 个客户，包括一家 HR 平台和一家上市房地产公司，约 25% 为付费客户；收入在过去六个月至少每月翻倍。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+   }
+  ],
+  "why_it_works": "agent 要替人打电话、发消息，前提是有一个属于它自己的号码，而传统通信服务的开户和合规流程需要人工。AgentPhone 把注册交给 agent 自己完成，并用一个接口统一多个通信渠道，按用量收费。今天能确认的是 12 月 9 日报道的 450 万美元种子轮；每天 100 万通、7500 个客户和收入连续翻倍是公司自述，没有绝对收入；还不能确认的是付费客户的留存和单位经济性。",
+  "takeaway": "可以引用的是 TechCrunch 12 月 9 日报道的 450 万美元种子轮。「收入连续六个月至少每月翻倍」没有绝对基数，不要据此推算收入规模。7500 个客户中约 25% 付费，不要把 7500 写成付费客户。",
+  "innovation_score": 7,
+  "business_score": 5,
+  "tags": [
+   "种子轮",
+   "agent通信",
+   "电话号码",
+   "Y Combinator",
+   "按用量收费"
+  ],
+  "website": "https://agentphone.ai/",
+  "sources": [
+   "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/"
+  ],
+  "uncertain_points": "用量、客户数、付费比例和收入增速均为公司自述，没有绝对收入。估值未披露。"
+ },
+ {
+  "id": "curium-9m-seed-general-catalyst-nexus-geo",
+  "date_collected": "2026-12-10",
+  "status": "new",
+  "type": "innovative",
+  "name": "Curium",
+  "one_liner": "Business Wire 12 月 9 日宣布，Curium 走出隐身，获得 General Catalyst 与 Nexus Venture Partners 领投的 900 万美元种子轮；三位创始人是 2023 年在普林斯顿发表论文、提出「生成式引擎优化（GEO）」概念的研究者，公司自称六个月内企业客户超过 20 家，未披露收入。",
+  "category": "营销内容",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Curium 帮助品牌在人们向 AI 询问买什么时被选中。它主动创作并发布旨在赢得 AI 推荐的内容，内容以客户的口吻撰写，经品牌团队批准后才上线；同时反复向各个 AI 引擎提问，衡量 AI 引擎如何看待这个品牌，只报告多次运行中稳定出现的结果。三位联合创始人 Vishvak Murahari、Ameet Deshpande（CEO）和 Karthik Narasimhan 来自普林斯顿，2023 年的论文给这一领域命名为「生成式引擎优化」。官网称，论文发表后营销团队纷纷来信询问该怎么做，而市面上的工具只能告诉品牌现状、不替品牌干活，于是作者们做了 Curium。产品在 2026 年上线。Dealroom 指出，同类公司 Profound 2 月完成 9600 万美元 C 轮、9 月完成 1.8 亿美元 D 轮，Bluefish 4 月融资 4300 万美元，Curium 的 900 万美元属于赛道中较小的一笔。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "Business Wire 2026-12-09（Morningstar 转载）：走出隐身，宣布 900 万美元种子轮，由 General Catalyst 和 Nexus Venture Partners 领投。Dealroom 时间戳 12 月 9 日 12:33 UTC（北京时间 20:33），称 CEO Ameet Deshpande 向 Axios Pro 确认了这笔融资。Curium 官网列出的早期投资方还有 Vicus Ventures。",
+    "source_type": "官方公布",
+    "source_url": "https://www.morningstar.com/news/business-wire/20261209443834/curium-emerges-from-stealth-with-9m-from-general-catalyst-and-nexus-to-help-brands-win-buying-decisions-made-on-ai"
+   },
+   {
+    "label": "客户数（公司自述）",
+    "value": "Business Wire 新闻稿摘要：产品上线六个月内企业客户超过 20 家。没有收入、合同金额或客户名单。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://www.morningstar.com/news/business-wire/20261209443834/curium-emerges-from-stealth-with-9m-from-general-catalyst-and-nexus-to-help-brands-win-buying-decisions-made-on-ai"
+   }
+  ],
+  "why_it_works": "越来越多的购买决策从搜索结果页转向 AI 生成的答案，品牌开始关心自己是否出现在这些答案里。Curium 的差异点在于创始人就是提出 GEO 概念的研究者，而且不只给品牌看排名，还直接生产和发布内容。今天能确认的是 12 月 9 日走出隐身和 900 万美元种子轮；还不能确认的是收入，以及「提升 AI 可见度」能否带来可衡量的购买结果。",
+  "takeaway": "可以引用的是 Business Wire 12 月 9 日的 900 万美元种子轮、General Catalyst 和 Nexus 领投。不要把「提出 GEO 概念」写成 Curium 是 GEO 市场的领导者，同类公司融资规模大得多。企业客户超过 20 家是公司自述。",
+  "innovation_score": 6,
+  "business_score": 5,
+  "tags": [
+   "种子轮",
+   "GEO",
+   "AI搜索营销",
+   "走出隐身",
+   "General Catalyst"
+  ],
+  "website": "https://www.curium.ai/",
+  "sources": [
+   "https://www.morningstar.com/news/business-wire/20261209443834/curium-emerges-from-stealth-with-9m-from-general-catalyst-and-nexus-to-help-brands-win-buying-decisions-made-on-ai",
+   "https://dealroom.co/news/180331-curium-raises-9m-to-get-brands-into-ai-answers/",
+   "https://www.curium.ai/about"
+  ],
+  "uncertain_points": "企业客户超过 20 家为公司自述。收入、估值未披露。Business Wire 原文页面未能直接打开，内容依据 Morningstar 转载页的标题与摘要，以及 Dealroom 报道。"
+ }
+]
