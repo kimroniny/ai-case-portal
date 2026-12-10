@@ -1,0 +1,335 @@
+[
+ {
+  "id": "rogo-400m-series-e-3-75b-100m-arr-finance-ai",
+  "date_collected": "2026-12-11",
+  "status": "new",
+  "type": "profitable",
+  "name": "Rogo",
+  "one_liner": "Rogo 官网博客和 PR Newswire 12 月 10 日 9:00 AM ET（北京时间 22:00）宣布 Bessemer 与 General Catalyst 共同领投的 4 亿美元 E 轮、估值 37.5 亿美元；这家面向投行和私募的金融 AI 公司称 ARR 已超过 1 亿美元，今年 1 月以来增长近 6 倍，客户超过 500 家金融机构，Reuters 同日报道。",
+  "category": "法律金融",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Rogo 2021 年在纽约创立，CEO 为前投行从业者 Gabe Stengel，定位是「金融服务业的 AI 操作系统」。平台把前沿 AI 模型、金融机构自己的数据和内部知识接到一起，覆盖从研究分析到建模、备忘录、尽调的完整金融工作流，并提供面向受监管机构的合规层：接入有授权的市场数据、针对重大非公开信息的合规控制、团队级 agent 权限和对每个文件的审计轨迹。今年 4 月上线的 agent Felix 能自主规划和执行多步交易工作，例如筛选标的、起草保密信息备忘录（CIM）、梳理数据室和定制模型。Bessemer 称客户已在平台上自建超过 4.7 万个 agent。公司配有由前投行人员和华尔街运营人员组成的前向部署团队，按客户现有系统和流程搭工作流。客户覆盖投行、私募股权、企业和资产管理，包括全球八大投行中的七家。Reuters 报道，总裁 Rahul Rekhi 称平台有超过 6 万个席位，单一客户收入占比不超过 10%，并点名 Goldman Sachs、JPMorgan、Bank of America、Barclays 和 Nomura；他还说公司在探索一种新模式：对借助 Rogo 找到的并购交易，从客户赚到的并购费用中抽取一部分，计划 2027 年推出，目前仍在早期设计阶段。本轮 4 亿美元 E 轮由 Bessemer 和 General Catalyst 共同领投，Sapphire Ventures、Pershing Square、Hedosophia、Geodesic Capital 参投，老股东 Sequoia、Khosla、Thrive、Kleiner Perkins、J.P. Morgan Equity Growth Partners 等跟投。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（官方公布）",
+    "value": "Rogo 官网博客（Gabe Stengel，2026-12-10）和 PR Newswire 12 月 10 日 9:00 AM ET（北京时间 22:00）新闻稿：宣布 4 亿美元 E 轮，估值 37.5 亿美元，由 Bessemer Venture Partners 和 General Catalyst 共同领投。Dealroom 时间戳 12 月 10 日 14:46 UTC（北京时间 22:46），并称估值较 4 月的 20 亿美元接近翻倍。",
+    "source_type": "官方公布",
+    "source_url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+   },
+   {
+    "label": "年经常性收入 ARR（公司自述）",
+    "value": "官网博客：「We've also passed $100M in ARR, up nearly 6x from where we started the year. It took us almost four years to reach our first $10M. The next $90M took 14 months.」新闻稿小标题写「grown close to sixfold since January」。Reuters 12 月 10 日（Y94 转载，6:07 AM）写「Recurring revenue has risen more than fivefold since January, the company said」，措辞与公司博客略有差异。",
+    "source_type": "公司自述",
+    "source_url": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance"
+   },
+   {
+    "label": "客户与席位（公司/投资方口径）",
+    "value": "官网博客称今年 1 月以来客户数增长两倍多，达到超过 500 家投行、私募股权、企业和资产管理公司，包括全球八大投行中的七家；合作一年以上的 20 大客户的总席位数增长 3 倍多。Reuters 引述总裁 Rahul Rekhi：平台有超过 6 万个席位，单一客户收入占比不超过 10%。Bessemer 的投资文章称 Rogo 服务超过 500 家公司的约 6 万名专业人士，客户已在平台上自建超过 4.7 万个 agent。",
+    "source_type": "公司/投资方口径（未经独立验证）",
+    "source_url": "https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance"
+   }
+  ],
+  "why_it_works": "投行和私募的工作大量是在 Excel、PPT 和数据室之间搬运、核对信息，对准确性和合规要求极高，通用聊天工具很难直接进入这类受监管流程。Rogo 从投行的日常交易工作切入，把授权数据和合规控制做进产品，再用前向部署的金融从业者帮客户把流程落地；4 月上线 Felix 后，使用从试点转向机构级铺开。公司博客给出的节奏很直观：做到第一个 1000 万美元用了近四年，之后的 9000 万美元只用了 14 个月。今天能确认的是 12 月 10 日官方宣布的 4 亿美元 E 轮和 37.5 亿美元估值，以及公司自述的 ARR 超过 1 亿美元；还不能确认的是盈利情况——Reuters 称公司拒绝披露盈利，Dealroom 提到 Bloomberg 审阅的一份文件显示其亏损持续到第三季度还在扩大。",
+  "takeaway": "可以引用的是 12 月 10 日 Rogo 官方宣布的 4 亿美元 E 轮、37.5 亿美元估值，以及公司自述的 ARR 超过 1 亿美元、「今年 1 月以来增长近 6 倍」。增长倍数有两种说法：公司博客是「近 6 倍」，Reuters 转述是「超过 5 倍」，写的时候要注明出处。不要把 1 亿美元 ARR 写成利润，也不要把「抽取并购费用」写成已经落地的收入模式，它仍在设计阶段。",
+  "innovation_score": 7,
+  "business_score": 9,
+  "tags": [
+   "E轮",
+   "金融AI",
+   "投行agent",
+   "ARR",
+   "Bessemer"
+  ],
+  "website": "https://rogo.com/",
+  "sources": [
+   "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+   "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html",
+   "https://y94.com/2026/12/10/rogo-hits-3-75-billion-valuation-on-strong-demand-from-wall-street-banks/",
+   "https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance",
+   "https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/"
+  ],
+  "uncertain_points": "ARR 超过 1 亿美元和增长倍数为公司自述，无审计；增长倍数公司博客写「nearly 6x」，新闻稿写「close to sixfold」，Reuters 写「more than fivefold」。盈利未披露，Dealroom 称 Bloomberg 审阅的文件显示亏损持续扩大到第三季度。Bloomberg 11 月 18 日曾报道 Rogo 接近以 37.5 亿美元估值融资，官方正式宣布是 12 月 10 日，因此按本窗口收录。数据库中此前没有 Rogo 条目，只在其他条目中作为客户被提到。"
+ },
+ {
+  "id": "conduct-100m-series-b-1-35b-enterprise-it-ai",
+  "date_collected": "2026-12-11",
+  "status": "new",
+  "type": "profitable",
+  "name": "Conduct",
+  "one_liner": "Conduct 官网博客 12 月 10 日宣布 ICONIQ 领投的 1 亿美元 B 轮、投后估值 13.5 亿美元，距 6000 万美元 A 轮不到半年；这家由前 Palantir 高管创立的企业 IT AI 平台称今年 1 月以来收入增长 25 倍，TechCrunch 同日 5:00 AM PST（北京时间 21:00）报道，创始人拒绝披露具体收入。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Conduct 由前 Palantir 高管 Jan Philipp Haas（CEO）、Philipp Höfer 和 Henry Thompson 于 2024 年在伦敦创立，在伦敦和纽约设双总部，TechCrunch 称现有约 90 名员工，预计年底超过 100 人。它定位为「企业 IT 的 AI 平台」，连接客户已有的 SAP、Oracle、Salesforce 等核心系统，用 AI 分析其中的代码、配置和文档，帮助 IT 团队弄清软件现在怎么运行、一次改动会牵动哪些地方。Haas 对 TechCrunch 说，写代码只占软件变更工作量的 10% 到 20%，真正的瓶颈在写代码之前的梳理和评估；公司博客称一个十行代码的改动可能要 18 个月才能上线。案例：Rio Tinto 的团队用 Conduct 在 20 分钟内弄清了维护排程工作台的实际行为，以及用户为何不信任其中的红绿灯提示，这个问题存在了近十年；Continental 的核心 ERP 连接 190 多个其他系统，团队理解一个现有定制流程的时间从 3 到 5 天缩短到 2 到 4 小时，并估计 Conduct 能把分析和 IT 工作量减少 70%。客户包括 Rio Tinto、Continental、DHL、Daimler Truck、Heidelberg Materials 等，合作伙伴包括 SAP、PwC、BCG 和 NTT DATA Business Solutions。本轮 1 亿美元 B 轮由 ICONIQ 领投，Index Ventures 和 Creandum 再次投资。",
+  "metrics": [
+   {
+    "label": "本轮融资与估值（官方公布）",
+    "value": "Conduct 官网博客 2026-12-10：「we've raised a $100 million Series B at a $1.35 billion post-money valuation. ICONIQ led the round, with existing investors Index Ventures and Creandum investing again.」距 6000 万美元 A 轮不到半年。TechCrunch 12 月 10 日 5:00 AM PST（北京时间 21:00）称估值较此前 3 亿美元投后估值增长 4.5 倍。",
+    "source_type": "官方公布",
+    "source_url": "https://conduct.ai/blog/conduct-raises-100-million"
+   },
+   {
+    "label": "收入增长与合同规模（公司自述）",
+    "value": "官网博客：「since January, revenue has grown 25x, several Fortune 500 companies have signed multi-year initial contracts worth more than $1 million a year, and we have quadrupled our team.」没有披露绝对收入。TechCrunch 称 Haas 说客户从年初的几家增长到「several dozen paying enterprise customers, with annual contracts often worth millions」，但他拒绝披露收入或确切客户数。",
+    "source_type": "公司自述",
+    "source_url": "https://conduct.ai/blog/conduct-raises-100-million"
+   },
+   {
+    "label": "客户效果（公司自述）",
+    "value": "官网博客：Rio Tinto 团队用 Conduct 在 20 分钟内弄清了存在近十年的维护排程问题；Continental 理解现有定制流程从 3 到 5 天缩短到 2 到 4 小时，并估计能把分析和 IT 工作量减少 70%。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://conduct.ai/blog/conduct-raises-100-million"
+   }
+  ],
+  "why_it_works": "大企业的 ERP、CRM 等核心系统运行着工厂、矿山和仓储，改动前要先弄清楚几十年积累的定制代码到底在做什么，这一步靠人读代码和访谈，耗时几个月甚至几年。AI 编程工具把写代码变便宜了，但没有缩短前面的理解阶段。Conduct 押注的正是这一段：先让 AI 读懂现有系统，再辅助变更。从 SAP 起步，再被客户拉进 Salesforce 等其他系统。今天能确认的是 12 月 10 日官方宣布的 1 亿美元 B 轮和 13.5 亿美元投后估值；公司自述今年 1 月以来收入增长 25 倍，有几家财富 500 强签了每年超过 100 万美元的多年初始合同；还不能确认的是绝对收入和确切客户数。",
+  "takeaway": "可以引用的是 12 月 10 日 Conduct 官方宣布的 1 亿美元 B 轮、13.5 亿美元投后估值，以及公司自述的「今年 1 月以来收入增长 25 倍」。写收入时只能写倍数，不能推算金额，原文没有给出基数。客户效果（20 分钟、2 到 4 小时、减少 70%）是公司转述的客户案例，要注明「公司自述」。",
+  "innovation_score": 7,
+  "business_score": 8,
+  "tags": [
+   "B轮",
+   "企业IT",
+   "SAP",
+   "ICONIQ",
+   "前Palantir"
+  ],
+  "website": "https://conduct.ai/",
+  "sources": [
+   "https://conduct.ai/blog/conduct-raises-100-million",
+   "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+  ],
+  "uncertain_points": "收入增长 25 倍为公司自述，未披露绝对收入和基数；TechCrunch 称 Haas 拒绝披露收入或确切客户数。数据库中已有 2026-11-05 的「meta-acquires-conductor-multi-agent-coding」（Conductor，被 Meta 收购），那是另一家公司，名称相近但不是同一家。"
+ },
+ {
+  "id": "runlayer-90m-series-b-850m-ai-agent-control",
+  "date_collected": "2026-12-11",
+  "status": "new",
+  "type": "profitable",
+  "name": "Runlayer",
+  "one_liner": "Runlayer 官网博客和 PR Newswire 12 月 10 日 11:00 ET（北京时间 12 月 11 日 00:00）宣布 ICONIQ 领投的 9000 万美元 B 轮，累计融资 1.32 亿美元；TNW 转述 The Information 称估值 8.5 亿美元、年化收入 10 月超过 1000 万美元。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Runlayer 是纽约的企业 AI 控制层公司，由 CEO Andy Berman 与 Tal Peretz、Vitor Balocco 创立，三人在 Zapier 相识，曾一起搭建最早的一批 MCP 服务器之一。它给企业提供三件事：控制（每个 agent、工具和模型调用都可见、可治理、可防护）、上下文（让 agent 访问公司的知识、工具、技能和记忆）和自我改进（每次运行让下一次更好），并声称能接入企业已有的任何客户端、框架、模型和云。公司博客称，Klaviyo 的员工两个月内在 Runlayer 上搭建了 750 个 agent；Runlayer 累计治理了超过 1 万亿次 AI 事件；客户包括 AppLovin、Klaviyo、Lemonade、PagerDuty、Hertz、Baseten、Gusto、Benchling、Decagon 和 Betterment；Runlayer 内部每个人对应 10 个 agent 在运行。本轮 9000 万美元 B 轮由 ICONIQ 领投，Headline 新加入，Khosla Ventures 和 Felicis 再次投资，是 12 个月内的第三轮；Satya Nadella、Mustafa Suleyman 和 Jeff Weiner 个人参投，另有来自 Anthropic、OpenAI 和 Datadog 的天使投资人。TNW 指出，微软自己也卖同类的 agent 控制平台 Agent 365。",
+  "metrics": [
+   {
+    "label": "本轮融资与累计融资（官方公布）",
+    "value": "Runlayer 官网博客（2026-12-10）和 PR Newswire 12 月 10 日 11:00 ET（北京时间 12 月 11 日 00:00）新闻稿：宣布 ICONIQ 领投的 9000 万美元 B 轮，Headline 加入，Khosla Ventures 和 Felicis 再次投资，累计融资 1.32 亿美元。Dealroom 时间戳 12 月 10 日 15:03 UTC（北京时间 23:03）。",
+    "source_type": "官方公布",
+    "source_url": "https://www.runlayer.com/blog/series-b"
+   },
+   {
+    "label": "估值与年化收入（媒体报道）",
+    "value": "TNW 12 月 10 日 4:54 pm GMT（北京时间 12 月 11 日 00:54）：「The Information reports an $850M valuation, about triple June's.」并称 CEO Andy Berman 告诉 The Information 这一估值；「Its annualised revenue passed $10M in October, the publication reported.」公司和 PR Newswire 新闻稿中未见这两个数字。",
+    "source_type": "媒体报道",
+    "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella"
+   },
+   {
+    "label": "使用规模（公司自述）",
+    "value": "官网博客：Klaviyo 员工两个月内搭建了 750 个 agent；Runlayer 累计治理超过 1 万亿次 AI 事件；Runlayer 内部每个人对应 10 个 agent 在运行。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://www.runlayer.com/blog/series-b"
+   }
+  ],
+  "why_it_works": "企业里员工开始自己搭 agent，接进公司数据和工具，安全团队却看不到这些 agent 做了什么。Runlayer 把治理做成一层统一的控制面，让安全团队可以放心地「说是」，公司的说法是治理反而加速了 AI 采用。同一赛道的竞品不少：TNW 列举了本周融资 3500 万美元的 Formal、11 月融资 5000 万美元的 Bay、7 月融资 1.13 亿美元的 Onyx Security，微软也有 Agent 365。今天能确认的是 12 月 10 日官方宣布的 9000 万美元 B 轮和累计 1.32 亿美元融资；8.5 亿美元估值和 10 月年化收入超过 1000 万美元来自 TNW 转述的 The Information；还不能确认的是付费客户数和收入口径。",
+  "takeaway": "可以引用的是 12 月 10 日 Runlayer 官方宣布的 ICONIQ 领投 9000 万美元 B 轮、累计融资 1.32 亿美元。8.5 亿美元估值和年化收入超过 1000 万美元要注明来自 The Information 的报道（经 TNW 转述），不是公司官方公布。「超过 1 万亿次 AI 事件」是治理的事件量，不是用户数或收入。",
+  "innovation_score": 6,
+  "business_score": 7,
+  "tags": [
+   "B轮",
+   "AI agent治理",
+   "企业AI安全",
+   "ICONIQ",
+   "MCP"
+  ],
+  "website": "https://www.runlayer.com/",
+  "sources": [
+   "https://www.runlayer.com/blog/series-b",
+   "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html",
+   "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+   "https://dealroom.co/news/180854-runlayer-raises-90m-to-police-ai-agents-with-nadella-backing/"
+  ],
+  "uncertain_points": "8.5 亿美元估值和「10 月年化收入超过 1000 万美元」只见于 TNW 转述 The Information，官方博客和 PR Newswire 新闻稿未提及。付费客户数未披露。「超过 1 万亿次 AI 事件」「Klaviyo 750 个 agent」为公司自述。"
+ },
+ {
+  "id": "black-forest-labs-acquires-mimic-robotics-nine-figure",
+  "date_collected": "2026-12-11",
+  "status": "new",
+  "type": "innovative",
+  "name": "Black Forest Labs 收购 mimic robotics",
+  "one_liner": "GlobeNewswire 12 月 10 日 3:00 AM ET（北京时间 16:00）宣布，FLUX 模型背后的 Black Forest Labs 以「九位数美元」交易收购苏黎世机器人学习公司 mimic robotics，称为欧洲规模最大的机器人初创公司收购案，具体金额未披露；mimic 的 60 多名员工将组成 Black Forest Labs Robotics 部门。",
+  "category": "硬件与端侧",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Black Forest Labs 由 Stable Diffusion 背后的研究者创立，以 FLUX 图像和视频模型闻名；新闻稿称其在最近一次公开融资（B 轮）时估值 32.5 亿美元，累计融资超过 4.5 亿美元。mimic robotics 2024 年由 ETH Zurich 研究者创立，做机器人「视频-动作模型」，同时自研灵巧机械手和可穿戴数据采集设备；此前累计融资超过 2000 万美元，包括 Elaia 和 Speedinvest 领投的 1600 万美元种子轮。两家 7 月已联合推出 FLUX-mimic 世界-动作模型，官方称已在 Audi 测试和部署的机器人上运行；新闻稿称 mimic 与 BMW 集团的联合研究中，FLUX-mimic 在 BMW 工厂多样工业任务上的成功率超过 99%。收购后，新部门一方面为制造商部署端到端机器人系统，负责装配、包装、布线等非结构化工作，另一方面通过开放权重、API 和企业版向机器人公司提供 FLUX 模型。WIRED 报道，公司拒绝透露具体交易条款，只称是九位数美元。",
+  "metrics": [
+   {
+    "label": "收购金额（官方公布，仅区间）",
+    "value": "GlobeNewswire 12 月 10 日 3:00 AM ET（北京时间 16:00）新闻稿副标题：「Nine-figure deal enables Black Forest Labs to build one of the world's most advanced robot-learning systems」，正文称「in a nine-figure deal. The deal is the largest acquisition of a robotics startup in Europe」。具体金额未披露。WIRED 12 月 10 日 3:00 AM 报道同样写公司拒绝透露具体条款。",
+    "source_type": "官方公布",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html"
+   },
+   {
+    "label": "团队与部署（官方公布）",
+    "value": "新闻稿：mimic 60 多名员工全部加入，苏黎世成为 BFL 继弗赖堡和旧金山之后的第三个据点，BFL 总人数超过 175 人。7 月推出的 FLUX-mimic 已在 Audi 测试和部署的机器人上运行；与 BMW 集团的联合研究中，FLUX-mimic 在 BMW 工厂多样工业任务上的成功率超过 99%。",
+    "source_type": "官方公布",
+    "source_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+   }
+  ],
+  "why_it_works": "视频生成模型要学会物体如何运动和相互作用，这和机器人预测任务如何展开在底层相通。BFL 今年把 FLUX 3 训练成同时覆盖图像、视频、音频和动作预测的统一模型，收购 mimic 是把这套模型延伸到机械手、控制系统和工厂部署，形成从预训练到真实工厂数据回流的闭环。信号意义在于：一家以图像生成为主业的模型实验室，愿意用九位数美元买下机器人全栈团队。今天能确认的是 12 月 10 日官方宣布的收购和「九位数美元」这一区间；还不能确认的是具体金额、现金与股票比例，以及 mimic 此前的收入和付费客户规模。",
+  "takeaway": "可以引用的是 12 月 10 日官方新闻稿中的「九位数美元」交易和「欧洲规模最大的机器人初创公司收购案」。不要把「九位数」写成具体金额。99% 成功率是 BFL 新闻稿对与 BMW 联合研究项目的描述，属于特定任务上的研究结果，不要写成量产表现。",
+  "innovation_score": 8,
+  "business_score": 6,
+  "tags": [
+   "收购",
+   "物理AI",
+   "机器人",
+   "世界模型",
+   "FLUX"
+  ],
+  "website": "https://bfl.ai/",
+  "sources": [
+   "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html",
+   "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+  ],
+  "uncertain_points": "交易金额只披露为「九位数美元」，具体数字未公开。mimic 的收入和付费客户未披露，新闻稿只说它与 Audi、BMW、Arvato 及多家财富 500 强公司合作。BFL 是模型实验室，收购对象是机器人公司，应用属性体现在工厂部署和向机器人公司提供模型上。"
+ },
+ {
+  "id": "ascertain-24m-deerfield-healthcare-admin-agents",
+  "date_collected": "2026-12-11",
+  "status": "new",
+  "type": "innovative",
+  "name": "Ascertain",
+  "one_liner": "PR Newswire 12 月 10 日 9:00 AM ET（北京时间 22:00）宣布，医疗行政 agent 公司 Ascertain 获得 Deerfield Management 和 Alive VC 共同领投的 2400 万美元战略融资；公司称过去两年处理了超过 35 万个事前授权、转诊等病例，在 Starling Oncology 把事前授权提交时间缩短 95%，未披露收入。",
+  "category": "医疗健康",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Ascertain 位于纽约，由 Northwell Health 的投资部门 Northwell Holdings 和 Aegis Ventures 孵化，CEO 是医生 Mark Michalski，他也是 Deerfield Management 的首席信息官。它做的不是卖一套独立 SaaS，而是把 agent 和有经验的运营人员一起嵌入专科诊所和医疗集团的现有系统，端到端承接事前授权、资格核验、转诊、护理缺口关闭等患者准入流程。Fierce Healthcare 称，公司在自动外呼、操作保险方门户、按保险方规则处理复杂授权流程上的效果最明显，也自动化了传真收件，并接入多种电子病历系统。它主要和传统的业务流程外包公司竞争。新闻稿称，在 Starling Oncology（原 The Oncology Institute）的 100 多家诊所，事前授权提交时间缩短 95%，部署用了 8 周，预计每年节省 200 万美元；Fierce 引述 Michalski，人工事前授权工作从每周 350 小时降到 10 小时。公司近期还与全美最大的心血管网络 Cardiovascular Associates of America 合作，在其 460 多名心内科医生、100 家诊所中自动化事前授权。Fierce 称公司此前在 2025 年 4 月完成 1000 万美元 A 轮。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "PR Newswire 12 月 10 日 9:00 AM ET（北京时间 22:00）新闻稿：宣布 2400 万美元战略融资，Deerfield Management 和 Alive VC 共同领投，Atlas Health Venture 参投。Fierce Healthcare 12 月 10 日 8:00am 报道，并称此前 2025 年 4 月完成 1000 万美元 A 轮。Dealroom 时间戳 12 月 10 日 14:05 UTC（北京时间 22:05）。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
+   },
+   {
+    "label": "处理量与客户效果（公司自述）",
+    "value": "新闻稿：过去两年处理超过 35 万个病例，涉及事前授权、转诊管理、资格核验、文件收件和护理转接，触及超过 15 万名患者。Starling Oncology 的 100 多家诊所中，事前授权提交时间缩短 95%，部署 8 周，预计每年节省 200 万美元。Fierce Healthcare 引述 CEO：人工事前授权工作从每周 350 小时降到 10 小时。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work"
+   }
+  ],
+  "why_it_works": "美国专科医疗里，事前授权、转诊和保险资格核验是诊所和保险公司之间最耗人力的环节，流程分散在电话、传真和各个保险方门户里。Ascertain 不卖工具让诊所自己用，而是把 agent 加运营团队一起嵌入诊所，对端到端结果负责，这种「AI 加服务」的交付方式更容易拿到结果数据，也更接近外包公司的收费逻辑。今天能确认的是 12 月 10 日官方宣布的 2400 万美元战略融资，以及公司自述的 35 万个病例和 Starling Oncology 的效率数据；还不能确认的是收入、合同金额，以及效率提升是否转化为保险方更快审批。Fierce 称公司仍在收集这方面数据。",
+  "takeaway": "可以引用的是 12 月 10 日新闻稿的 2400 万美元战略融资，以及公司自述的过去两年处理超过 35 万个病例、Starling Oncology 事前授权提交时间缩短 95%。「预计每年节省 200 万美元」是预测值，要写明「预计」。CEO 同时是领投方 Deerfield 的首席信息官，这一关联值得在引用时留意。",
+  "innovation_score": 6,
+  "business_score": 6,
+  "tags": [
+   "战略融资",
+   "医疗行政",
+   "事前授权",
+   "医疗agent",
+   "Deerfield"
+  ],
+  "website": "https://www.ascertain.com/",
+  "sources": [
+   "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html",
+   "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work"
+  ],
+  "uncertain_points": "收入、合同金额未披露。病例数和效率数据为公司自述；「预计每年节省 200 万美元」是预测。「战略融资」未说明轮次。CEO Mark Michalski 同时担任领投方 Deerfield Management 的首席信息官。"
+ },
+ {
+  "id": "zoomlogi-28m-seed-series-a-ai-critical-shipments",
+  "date_collected": "2026-12-11",
+  "status": "new",
+  "type": "innovative",
+  "name": "Zoomlogi",
+  "one_liner": "Zoomlogi 官网博客 12 月 10 日宣布走出隐身，获得 Flare Capital Partners 和 General Catalyst 领投的种子轮加 A 轮合计 2800 万美元；这家为生物制药等高价值货物做 AI 物流运营系统的公司称有超过 20 家客户（含多家财富 15 强），每月监控超过 10 亿美元货值的货物，预计 2026 年年化收入增长 10 倍以上。",
+  "category": "企业服务",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Zoomlogi 2024 年底由前 Uber Freight 副总裁兼总经理 Olivier Causse（CEO）和前 Airspace 首席营收官 Saad Shahzad 在旧金山创立。它自称「关键货物的 AI 操作系统」，首个市场是医疗和生命科学：细胞和基因治疗、温控药品、诊断样本等，一旦延误或温控出问题就可能损失整批货物。平台接入快递、传感器、航班和天气数据，形成每票货物的实时视图，在问题出现前预测风险，并按客户的标准操作规程采取行动；运营语音 agent 会打电话给快递、仓库和收件方，客服 agent 回答患者关于货物的问题，其他 agent 处理发票审计和索赔，并保留完整审计轨迹。官网称客户看到的结果样本是：70% 的告警自主解决、50% 的呼入客服电话自主处理、挽回约 10% 的直接物流支出。本轮 2800 万美元种子轮加 A 轮由 Flare Capital Partners 和 General Catalyst 领投，Cerberus Ventures、Eclipse、Cedars-Sinai Health Ventures 和 Virtue 参投。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "Zoomlogi 官网博客 2026-12-10：「Zoomlogi emerges from stealth with $28 million in combined Seed and Series A funding led by Flare Capital Partners and General Catalyst」，参投方包括 Cerberus Ventures、Eclipse、Cedars-Sinai Health Ventures 和 Virtue。Dealroom 12 月 10 日 12:03 UTC（北京时间 20:03）把这一轮写成 Series A。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments"
+   },
+   {
+    "label": "客户与监控货值（公司自述）",
+    "value": "官网博客：走出隐身时有超过 20 家客户，包括多家财富 15 强公司；每月通过 Zoomlogi 监控的货物价值超过 10 亿美元。Pulse2 指出这一数字是被监控货物的价值，不是 Zoomlogi 的收入或交易额。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments"
+   },
+   {
+    "label": "年化收入增长（公司预期）",
+    "value": "官网博客：「expects its annualized revenue run rate to have grown more than 10x in 2026」，即预计 2026 年年化收入 run rate 增长 10 倍以上，是预期值，且未给出绝对金额。",
+    "source_type": "公司预期",
+    "source_url": "https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments"
+   }
+  ],
+  "why_it_works": "高价值医疗货物的物流至今仍靠表格、邮件和电话在厂商、快递、临床机构和患者之间交接，传统的物流「控制塔」能看到问题却不能处理。Zoomlogi 让 agent 直接去打电话、协调改路线、处理索赔，把监控和处置合成闭环。一个客户案例是，飓风威胁一票货物时平台提前预警，客户在航班取消前把空运转为陆运。今天能确认的是 12 月 10 日官方宣布的 2800 万美元种子轮加 A 轮，以及公司自述的 20 多家客户和每月 10 亿美元以上监控货值；还不能确认的是绝对收入，「年化收入增长 10 倍以上」是公司的年度预期。",
+  "takeaway": "可以引用的是 12 月 10 日 Zoomlogi 官方宣布的 2800 万美元种子轮加 A 轮合计融资。轮次写法有差异：官网写「种子轮加 A 轮」，Dealroom 写 Series A。「每月监控超过 10 亿美元货值」是货物价值，不是收入；「年化收入增长 10 倍以上」是公司预期，没有绝对金额。",
+  "innovation_score": 7,
+  "business_score": 6,
+  "tags": [
+   "走出隐身",
+   "医疗物流",
+   "语音agent",
+   "冷链",
+   "General Catalyst"
+  ],
+  "website": "https://www.zoomlogi.com/",
+  "sources": [
+   "https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments",
+   "https://pulse2.com/zoomlogi-raises-28-million-seed-and-series-a-funding-for-ai-powered-healthcare-logistics/",
+   "https://dealroom.co/news/180772-zoomlogi-lands-28m-for-ai-biopharma-shipping-platform/"
+  ],
+  "uncertain_points": "轮次写法不一致：官网为「combined Seed and Series A」，Dealroom 为 Series A。收入绝对金额未披露，「年化收入增长 10 倍以上」为公司预期。监控货值为货物价值，与公司收入无关。官网页面只标注日期 2026-12-10，具体时刻参照 Dealroom 12:03 UTC。"
+ },
+ {
+  "id": "oolka-45m-series-b-15m-registered-users-personal-finance-agent",
+  "date_collected": "2026-12-11",
+  "status": "new",
+  "type": "innovative",
+  "name": "Oolka",
+  "one_liner": "Z47 新闻页 12 月 10 日宣布，印度个人金融 AI agent 公司 Oolka 完成 Bessemer 领投的 4500 万美元 B 轮，Prosus 及老股东 Z47、Accel、Lightspeed 参投；公司称累计注册用户超过 1500 万，agent Dhruva 11 月处理了 6000 万条消息，未披露收入。",
+  "category": "法律金融",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Oolka 2024 年由前 Meesho 首席商务官 Utkrishta Kumar 在班加罗尔创立。它的 AI agent Dhruva 被定位为「AI 客户经理」：理解用户的收入、目标和人生阶段，记住用户的财务义务和过往对话，通过文字或语音交流，并会主动发起对话，找出提升信用、省钱的机会。在用户同意的前提下，Dhruva 可以代为处理征信报告错误、申请贷款、审查抵押贷款利率、取消不必要的订阅。公司与 30 多家银行和非银行金融公司（NBFC）合作，帮用户找到合适的信贷产品、处理征信争议。技术上，Oolka 把开放权重模型和保留用户金融上下文的自研系统结合，运行在印度本地的专用 GPU 基础设施上。LiveMint 12 月 10 日 06:01 AM IST（北京时间 08:31）称，公司未披露本轮估值，但有网络报道称估值约 2 亿美元；上一轮 A 轮由 Accel 于 4 月 24 日领投，据 Entrackr 估值为 73 亿卢比。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "Z47 新闻页 2026-12-10：Oolka 完成 4500 万美元 B 轮，由 Bessemer Venture Partners 领投，Prosus 及老股东 Z47、Accel、Lightspeed 参投。LiveMint 12 月 10 日 06:01 AM IST（北京时间 08:31）同样写 Bessemer 领投、Prosus 参投；LiveMint 标题写「led by Bessemer Venture and Prosus」。估值未披露。",
+    "source_type": "官方公布",
+    "source_url": "https://z47.com/news/z47-backed-oolka-raises-45-million-series-b-personal-finance-ai-agent"
+   },
+   {
+    "label": "用户与消息量（公司/投资方口径）",
+    "value": "Z47 新闻页：「Since its founding, Oolka has onboarded more than 15 million registered users and works with over 30 bank and NBFC partners.」开头称 Dhruva 11 月处理了 6000 万条对话。LiveMint 同样写超过 1500 万注册用户、11 月 6000 万条消息。Oolka 官网首页写「Trusted by 20M+ users」；Unite.AI 标题写超过 2000 万用户，并把 6000 万条消息写在 10 月。",
+    "source_type": "公司/投资方口径（未经独立验证）",
+    "source_url": "https://z47.com/news/z47-backed-oolka-raises-45-million-series-b-personal-finance-ai-agent"
+   }
+  ],
+  "why_it_works": "印度过去十年让更多人接触到金融产品，但个性化的金融建议仍然只对少数人可得。Oolka 从信用管理切入，用会记忆、会主动沟通、能代办的 agent 充当普通人的「客户经理」，再通过 30 多家银行和 NBFC 把建议接到具体产品上，有了变现路径。消息量（11 月 6000 万条）说明用户确实在和它谈钱。今天能确认的是 12 月 10 日 Z47 公布的 4500 万美元 B 轮，以及公司/投资方口径的 1500 多万注册用户；还不能确认的是收入、估值，以及用户数口径——官网写「20M+ users」，与新闻稿的「1500 多万注册用户」不一致。",
+  "takeaway": "可以引用的是 12 月 10 日 Z47 新闻页的 4500 万美元 B 轮（Bessemer 领投）。用户数要注明口径：新闻稿是「超过 1500 万注册用户」，官网首页写「20M+ users」。约 2 亿美元估值是 LiveMint 提到的网络报道，未经公司确认。不要把注册用户写成付费用户或月活。",
+  "innovation_score": 7,
+  "business_score": 5,
+  "tags": [
+   "B轮",
+   "个人金融agent",
+   "印度",
+   "Bessemer",
+   "消费AI"
+  ],
+  "website": "https://oolka.in/",
+  "sources": [
+   "https://z47.com/news/z47-backed-oolka-raises-45-million-series-b-personal-finance-ai-agent",
+   "https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html",
+   "https://oolka.in/"
+  ],
+  "uncertain_points": "用户数口径不一致：Z47 新闻稿和 LiveMint 写「超过 1500 万注册用户」，Oolka 官网首页写「Trusted by 20M+ users」，Unite.AI 写超过 2000 万用户，并把 6000 万条消息写在 10 月（新闻稿为 11 月）。Prosus 是共同领投还是参投：Z47 写「participation from Prosus」，LiveMint 标题写 Bessemer 和 Prosus 领投。约 2 亿美元估值来自网络报道，公司未披露。收入未披露。"
+ }
+]
