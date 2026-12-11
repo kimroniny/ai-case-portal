@@ -1,0 +1,110 @@
+[
+ {
+  "id": "coconala-acquires-70pct-laplas-nomaris-legal-ai-agent",
+  "date_collected": "2026-12-12",
+  "status": "new",
+  "type": "profitable",
+  "name": "Laplas（Nomaris）",
+  "one_liner": "东证 Growth 上市的技能交易平台ココナラ（Coconala，4176）12 月 11 日 15:40 JST（北京时间 14:40）在 PR TIMES 宣布，董事会决议收购按职能开发 AI agent 的初创公司 Laplas 并将其子公司化，同日签署股份转让合同；TDnet 公告写明收购 70% 股权，股价 4.9 亿日元，加约 500 万日元顾问费用合计约 4.95 亿日元，其中约 9999 万日元以ココナラ股票支付。Laplas 的首款产品是法务 AI agent「Nomaris」，ココナラ称已有近 70 家企业导入，Dealroom 同日 12:19 UTC（北京时间 20:19）报道。",
+  "category": "法律金融",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "Laplas 由前麦肯锡 QuantumBlack 相关项目负责人、曾任该所最年轻副合伙人的秦拓也于 2026 年创立，TDnet 公告写明设立日为 2026 年 9 月 30 日，收购前由秦拓也 100% 持股，资本金 500 万日元。公司目标是开发承担企业核心职能工作的「職種別AIエージェント」，第一款产品 Nomaris 面向企业法务：通过网页或聊天接收委托，AI 追问必要条件，起草合同初稿、修改稿和给对方的回复稿，并在同一系统内完成内部审批（稟議）、与交易对手确认、电子签名，以及签署后的保管和期限管理。技术上，Laplas 以「オントロジー」把法令、判例和指南按概念之间的关系结构化，称法务领域已结构化约 1.6 万件判例和约 1.3 万条法令，AI 沿这套知识体系组织回答并给出原典出处；公司计划把同一技术底座扩展到人事・劳务、会计、营业和经营企划。销售方式上，中小企业用月费制 AI SaaS，大企业则由工程师进入现场按各公司业务定制的 FDE（Forward Deployed Engineer）方式导入；官网价格页显示 Nomaris 有免费版（做到整理签名为止），付费档为 Standard 月 29,800 日元、Business 月 79,800 日元、Enterprise 月 298,000 日元起（均为税前）。ココナラ 9 月 1 日设立支持企业 AI 转型的「AXカンパニー」，此次收购让该部门具备自研、自营 AI agent 的能力；ココナラ称将把 Nomaris 卖给其 62 万家以上的法人会员、代理业务客户，以及通过「みずほココナラ」在瑞穗银行开立法人账户的企业，并计划向「ココナラ法律相談」上的律师推荐，同时让 AI 处理作业、由平台上的专业人才负责判断和谈判。交易结构：ココナラ取得 Laplas 3,500 股普通股，即已发行股份的 70%；股份转让执行日预定为 2027 年 1 月 8 日，Laplas 预计自 2027 年 8 月期第二季度起并入ココナラ合并报表；对价中 99,990,090 日元以 392,118 股ココナラ普通股（按 12 月 10 日收盘价 255 日元计）通过第三方配售自身库存股支付，其余为现金。公告称秦拓也在收购后继续担任 Laplas 代表取缔役。",
+  "metrics": [
+   {
+    "label": "收购比例与对价（官方公布）",
+    "value": "ココナラ TDnet 公告（2026-12-11）：「株式会社Laplasの発行済株式の70％を取得し、子会社化すること」；取得价额「株式会社Laplasの普通株式 490百万円」「アドバイザリー費用等（概算額） 5百万円」「合計（概算額） 495百万円」。注记：「取得価額のうち99,990,090円は本自己株式処分により交付する当社普通株式をもって、残額は現金をもって支払う予定」。Dealroom 12 月 11 日 12:19 UTC（北京时间 20:19）写「terms were not disclosed」，与公告不符，以公告为准。",
+    "source_type": "官方公布",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261211595332.pdf"
+   },
+   {
+    "label": "导入企业数（公司口径）",
+    "value": "ココナラ PR TIMES 新闻稿 2026-12-11 15:40 JST（北京时间 14:40）：「導入企業は大手から中小まですでに70社近くにのぼり、足元でも大手企業を中心にPoCの実施を協議しており、新たな引き合いが続いています。」Dealroom 同样写「Nomaris has been adopted by nearly 70 companies」。未说明其中多少是付费客户。",
+    "source_type": "公司自述",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000132.000045956.html"
+   },
+   {
+    "label": "产品定价（官方网站）",
+    "value": "Nomaris 官网价格页：免费版可做到整理签名为止；「Standard → 月 29,800 円（税別）。中小企業向け」「Business → 月 79,800 円（税別）」「Enterprise → 月 298,000 円〜（税別）」。第三方评测站 ITreview 的产品介绍写「月9,800円から」，与官网价格页不一致。",
+    "source_type": "官方公布",
+    "source_url": "https://nomaris.laplas.co.jp/pricing"
+   },
+   {
+    "label": "交易时间表（官方公布）",
+    "value": "TDnet 公告：董事会决议日和合同缔结日均为 2026 年 12 月 11 日，股份转让执行日预定 2027 年 1 月 8 日；「対象会社は2027年８月期第２四半期連結会計期間より当社の連結子会社となる見込み」，对 2027 年 8 月期合并业绩的影响「現在精査中」。",
+    "source_type": "官方公布",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261211595332.pdf"
+   }
+  ],
+  "why_it_works": "很多中小企业没有专职法务，法务省调查显示用过律师的中小企业只有 40.4%（ココナラ新闻稿引用）。Nomaris 不只回答问题或生成合同，而是把委托受理、起草、审批、电子签名、保管和期限管理串成一条流程，并用结构化的判例和法令给出出处，这让没有法务团队的企业也能把日常法务交给系统，同时保留人工确认和判断的环节。对ココナラ来说，它有 62 万家以上法人会员和平台上的专业人才，可以把 AI agent 和人工专家组合起来卖，这是它 9 月设立 AX 部门之后的一次补齐。今天能确认的是 12 月 11 日董事会决议并签约收购 Laplas 70% 股权、股价 4.9 亿日元（含费用约 4.95 亿日元），以及公司口径的近 70 家导入企业；还不能确认的是 Laplas 的收入和盈利——公告写明首个事业年度（2026 年 9 月 30 日至 12 月 31 日）尚未结束，没有财务数据，「近 70 家」也没有区分付费与试用。",
+  "takeaway": "可以引用的是 12 月 11 日ココナラ官方公告的收购 Laplas 70% 股权、股价 4.9 亿日元、合计约 4.95 亿日元（含约 500 万日元顾问费用）。不要写成已经完成交割：执行日预定为 2027 年 1 月 8 日。「近 70 家导入企业」是公司口径，不等于付费客户。按 70% 对应 4.9 亿日元推算的约 7 亿日元 100% 股权价值是简单折算，不是公司公布的估值。Dealroom 写交易条款未披露，应以 TDnet 公告为准。",
+  "innovation_score": 6,
+  "business_score": 6,
+  "tags": [
+   "收购",
+   "法务AI agent",
+   "日本",
+   "ココナラ",
+   "垂直agent"
+  ],
+  "website": "https://nomaris.laplas.co.jp/",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000132.000045956.html",
+   "https://www.release.tdnet.info/inbs/140120261211595332.pdf",
+   "https://dealroom.co/news/181150-coconala-buys-majority-stake-in-legal-ai-startup-laplas-to-build-busines/",
+   "https://nomaris.laplas.co.jp/pricing"
+  ],
+  "uncertain_points": "Laplas 收入、盈利未披露：TDnet 公告称首个事业年度尚未结束，无可记载的经营成绩。导入企业「近 70 家」为ココナラ新闻稿口径，未区分付费与试用，也未经独立验证。收购已签约但未交割，执行日预定 2027-01-08。Dealroom 称交易条款未披露，与 TDnet 公告不符。按 70% 对价 4.9 亿日元折算的 100% 股权价值约 7 亿日元为推算值。Dellows、BizAIdea、サードニュース等日文报道为同一篇新闻稿的转载，不计为独立来源。数据库此前没有 Laplas、Nomaris 或ココナラ条目。"
+ },
+ {
+  "id": "rematiq-23m-series-a-life-sciences-compliance-ai",
+  "date_collected": "2026-12-12",
+  "status": "new",
+  "type": "profitable",
+  "name": "REMATIQ",
+  "one_liner": "补录：柏林的生命科学产品合规 AI 平台 REMATIQ 官网 12 月 10 日（柏林）宣布完成 2300 万美元 A 轮，由 Acton Capital 和 Karma Ventures 共同领投，老股东 Project A、Amino Collective、HelloWorld 参投；公司称客户包括 Novartis、Johnson & Johnson、B. Braun、Philips 和 Siemens Healthineers。Dealroom 时间戳 12 月 10 日 13:43 UTC（北京时间 21:43），HIT Consultant 为 16:45 UTC（北京时间 12 月 11 日 00:45），落在上一窗口内但昨日未收录，故今日补录。",
+  "category": "医疗健康",
+  "region": "海外",
+  "team_type": "初创公司",
+  "business_model": "REMATIQ 2023 年由 David Boutellier（联合创始人兼 CEO，2015 年创办过一家医疗器械公司）和 Florian Scherer（创始人兼 CTO）创立，总部在柏林和纽约，做面向制药和医疗器械公司的「AI 原生」产品合规平台。它用自有的生命科学知识图谱和本体，把分散在产品生命周期管理（PLM）、法规信息管理（RIM）和质量管理系统里的数据连起来，让 AI agent 对照 FDA、欧盟 MDR/IVDR 等不断变化的法规解读产品规格，自动生成技术文档、判断法规适用性，并保留从最初设计需求到最终监管检查的完整审计轨迹。Unite.AI 介绍，每个 AI 输出都链接回源文件，AI 和人工的修改都会记录，专家负责批准 AI 的提案；公司派领域团队负责集成、验证和客户上线，并与每个客户一起用客户自己的数据建立评估集。公司称采用经过 GxP 验证的方式，以满足受监管环境下对准确性、可复现性、可解释性和变更控制的要求。官网称资金将用于拓展美国市场、扩大商务和技术团队、加快平台开发，并计划把技术从法规文档扩展到制造、质量管理和上市后环节。Dealroom 提到，REMATIQ 此前于 2025 年 4 月完成 540 万欧元种子轮。",
+  "metrics": [
+   {
+    "label": "本轮融资（官方公布）",
+    "value": "REMATIQ 官网公告（落款 BERLIN, Germany - December 10, 2026）：「it has raised $23 million in Series A financing co-led by Acton Capital and Karma Ventures, with participation from existing investors Project A, Amino Collective and HelloWorld.」估值未披露。Dealroom 12 月 10 日 13:43 UTC（北京时间 21:43）：「At $23 million, the round sits above roughly 90% of all German Series A deals in a sample of 1,405.」",
+    "source_type": "官方公布",
+    "source_url": "https://rematiq.com/articles/rematiq-raises-23m-series-a"
+   },
+   {
+    "label": "客户（公司自述）",
+    "value": "官网公告：「REMATIQ has rapidly gained adoption among leading global pharmaceutical and medical technology companies, including Novartis, Johnson & Johnson, B. Braun, Philips and Siemens Healthineers.」官网另有标题「How Philips uses REMATIQ as their operating system for automated product compliance.」未披露客户总数、合同金额或收入。",
+    "source_type": "公司自述",
+    "source_url": "https://rematiq.com/articles/rematiq-raises-23m-series-a"
+   },
+   {
+    "label": "效率与准确率（公司自述）",
+    "value": "官网公告：「Customers have reported efficiency improvements of up to 93% in regulatory intelligence workflows and seen AI accuracy north of 98%」。Unite.AI 指出这些数字针对特定工作流结果和模型输出，并不代表客户整体合规预算的变化。",
+    "source_type": "公司自述（未经独立验证）",
+    "source_url": "https://rematiq.com/articles/rematiq-raises-23m-series-a"
+   }
+  ],
+  "why_it_works": "生命科学产品的合规文档工作量大、容错率低：公司估计行业每年在文档和相关合规工作上花费约 3000 亿美元，一个心脏起搏器这样的植入式器械可能涉及多达 1.5 万条要求，工程师和研究人员最多有一半时间花在文档上。REMATIQ 的卖点不是单纯生成文档，而是把知识图谱、可追溯引擎和 GxP 验证流程做进产品，让每一次 AI 输出都能回溯到来源并由专家审批，这正是大型药企和器械公司敢把合规工作交给 AI 的前提。今天能确认的是 12 月 10 日官方宣布的 2300 万美元 A 轮及领投方，以及公司自述的客户名单；还不能确认的是收入、客户数量、估值，以及「效率提升最高 93%」「准确率超过 98%」这些公司口径数字。",
+  "takeaway": "可以引用的是 REMATIQ 官方 12 月 10 日宣布的 2300 万美元 A 轮（Acton Capital 和 Karma Ventures 共同领投），以及公司自述的 Novartis、J&J、B. Braun、Philips、Siemens Healthineers 等客户。收入未披露，不要把融资额写成收入。本条是上一窗口漏收的补录，公告时间在北京时间 12 月 10 日晚到 12 月 11 日凌晨之间。",
+  "innovation_score": 6,
+  "business_score": 7,
+  "tags": [
+   "A轮",
+   "补录",
+   "生命科学合规",
+   "医疗器械",
+   "Acton Capital"
+  ],
+  "website": "https://rematiq.com/",
+  "sources": [
+   "https://rematiq.com/articles/rematiq-raises-23m-series-a",
+   "https://dealroom.co/news/180816-rematiq-raises-23m-series-a-to-automate-life-sciences-compliance/",
+   "https://hitconsultant.net/2026/12/10/rematiq-raises-23m-series-a-ai-product-compliance-life-sciences/",
+   "https://www.unite.ai/rematiq-raises-23m-series-a-to-expand-ai-product-compliance-in-the-us/"
+  ],
+  "uncertain_points": "补录：官方公告落款为 12 月 10 日（柏林），Dealroom 时间戳 12 月 10 日 13:43 UTC（北京时间 21:43），HIT Consultant 时间戳 16:45 UTC（北京时间 12 月 11 日 00:45），属于上一窗口（北京时间 12 月 10 日 04:00 至 12 月 11 日 04:00）内漏收，按补录规则收录。收入、客户总数、估值均未披露；客户名单和效率、准确率数字为公司自述。HIT Consultant 和 Unite.AI 的报道基本复述官方公告，独立信息有限。数据库此前没有 REMATIQ 条目。"
+ }
+]
