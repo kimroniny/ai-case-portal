@@ -1,0 +1,57 @@
+[
+  {
+    "id": "wonderful-125m-arr-15-months-enterprise-ai-os",
+    "date_collected": "2026-12-14",
+    "status": "new",
+    "type": "profitable",
+    "name": "Wonderful",
+    "one_liner": "以色列企业 AI agent 公司 Wonderful 的联合创始人兼 CTO Roey Lalazar 于 12 月 13 日 18:14 UTC（北京时间 12 月 14 日 02:14）在 X 上发帖称：「$1m to $125m ARR in 15mo has been achieved internally」，即公司内部口径 ARR 在 15 个月内从 100 万美元增长到 1.25 亿美元；CTech 同日 21:44（页面时间，datePublished 19:44 UTC，北京时间 12 月 14 日 03:44）报道称，9 月时公司估计年化收入约 7000 万美元，并预计年底超过 1 亿美元。Wonderful 称自己提供「enterprise operating system for artificial intelligence」，累计融资超过 8 亿美元，9 月 C 轮估值 50 亿美元。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Wonderful 由 Bar Winkler（CEO）和 Roey Lalazar（CTO）于 2025 年 1 月创立。CTech 介绍，公司最初做客服中心的 AI agent，重点是英语以外语言的语音交互，之后扩展到通过聊天、邮件和企业系统执行任务的 agent。如今公司把自己的产品描述为「enterprise operating system for artificial intelligence」：让企业在客服、销售、财务、运营和人力资源等职能上部署和管理 AI agent，并与现有信息系统集成。商业模式的一个核心特点是把工程师和实施专家团队直接派驻到客户组织，把技术接入客户的工作流，接近 FDE（前线部署工程师）式交付。CTech 称其策略是做不绑定特定 AI 模型的平台，并强调把 AI 方案集成进大型复杂组织的能力。融资方面，CTech 梳理：2025 年 7 月 Index Ventures 领投 3400 万美元种子轮，Bessemer 和 Vine Ventures 参投；2025 年 11 月 Index 再领投 1 亿美元，估值 7 亿美元；2026 年 3 月完成 1.5 亿美元融资，估值 20 亿美元；2026 年 9 月 Insight Partners 领投 5.5 亿美元，估值 50 亿美元，Salesforce 作为新投资方加入，同时完成 1.7 亿美元老股转让；成立以来一级市场累计融资超过 8 亿美元。",
+    "metrics": [
+      {
+        "label": "ARR（创始人自述）",
+        "value": "联合创始人兼 CTO Roey Lalazar 2026-12-13 18:14 UTC（北京时间 12 月 14 日 02:14）在 X 发帖：「$1m to $125m ARR in 15mo has been achieved internally」。发帖时约 3.4 万次浏览、385 个赞。未经审计，公司未发布正式公告。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/lalazar/status/2132177350867472747"
+      },
+      {
+        "label": "此前收入口径（媒体报道）",
+        "value": "CTech：「In September, Wonderful reported an estimated annual revenue run rate of $70 million and projected that it would surpass $100 million by the end of 2026.」CTech 同时转述 CTO 的帖文作为 1.25 亿美元 ARR 的来源。",
+        "source_type": "媒体报道（转述公司此前口径）",
+        "source_url": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7"
+      },
+      {
+        "label": "融资与估值（媒体报道）",
+        "value": "CTech：2026 年 9 月完成 5.5 亿美元融资，估值 50 亿美元，Insight Partners 领投，Salesforce 新进；同时完成 1.7 亿美元老股转让；「The company has raised more than $800 million in primary funding since its founding.」",
+        "source_type": "媒体报道",
+        "source_url": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7"
+      },
+      {
+        "label": "团队与客户（媒体报道）",
+        "value": "CTech：截至 9 月约 650 名员工，约一半在以色列，业务覆盖 35 个以上市场；以色列客户包括 Maccabi Healthcare Services、Israel Electric Corporation、Bezeq、Bank Leumi 和若干信用卡公司。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7"
+      }
+    ],
+    "why_it_works": "企业部署 AI agent 的难点往往不在模型，而在接入内部系统、跨语言跨渠道的交互，以及上线后的运维。Wonderful 从非英语语音客服切入，再扩展到聊天、邮件和后台系统，并把工程师派驻客户现场做集成，卖的是「能在大企业里真正跑起来」的交付能力；平台不绑定单一模型，也降低了大客户对供应商锁定的顾虑。今天能确认的是 CTO 在 X 上自述的 1.25 亿美元 ARR，以及 CTech 对这条帖文和公司融资历史的报道；还不能确认的是这个数字的统计口径（ARR 还是年化 run rate、是否含实施服务收入）、起点 100 万美元对应的时间点，以及盈利情况。",
+    "takeaway": "可以引用的是 Wonderful CTO 12 月 14 日凌晨（北京时间）在 X 上的自述：内部口径 15 个月内 ARR 从 100 万美元增长到 1.25 亿美元；以及 CTech 报道的 9 月约 7000 万美元年化收入、累计一级市场融资超过 8 亿美元、9 月估值 50 亿美元。1.25 亿美元是创始人自述，未经审计，不要写成公司官方公告或经审计收入。",
+    "innovation_score": 6,
+    "business_score": 9,
+    "tags": [
+      "ARR",
+      "企业AI agent",
+      "客服",
+      "以色列",
+      "FDE"
+    ],
+    "website": "https://www.wonderful.ai/",
+    "sources": [
+      "https://x.com/lalazar/status/2132177350867472747",
+      "https://www.calcalistech.com/ctechnews/article/juo3n3xc7"
+    ],
+    "uncertain_points": "1.25 亿美元 ARR 来自 CTO 个人在 X 上的帖文，原文用了「achieved internally」，说明是内部口径，未经审计或公司正式公告确认；CTech 的报道也以该帖为来源，并非独立核实。帖文没有说明 ARR 的计算方式、是否包含实施服务收入，以及「15 个月」的起点。CTech 提到 9 月「估计」年化收入约 7000 万美元，若属实，则三个月内增长明显，但两个数字的口径是否一致无法确认。数据库此前没有 Wonderful 条目。"
+  }
+]
