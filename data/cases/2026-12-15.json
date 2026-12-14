@@ -1,0 +1,422 @@
+[
+  {
+    "id": "perplexity-35b-valuation-nvidia-year-end-update",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "profitable",
+    "name": "Perplexity",
+    "one_liner": "Perplexity CEO Aravind Srinivas 于 12 月 14 日 15:55 UTC（北京时间 23:55）在 X 上发布三条「年终更新」，称公司上一轮融资以 350 亿美元估值完成，并获得 Nvidia「substantial backing」；同一串帖文称收入同比增长 4.5 倍、现金消耗下降 47%、毛利率提升 19 个百分点，企业客户贡献 48% 的收入。Bloomberg、TNW 等同日报道。融资额和收入绝对值均未披露。",
+    "category": "生产力办公",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Perplexity 起家于 AI 搜索和「答案引擎」，按订阅收费并逐步加入按用量计费。Srinivas 在这次更新中称公司已从 answer engine 演变为 work agent：企业客户贡献 48% 的收入，客户包括 52 家财富 100 强公司；超过 50% 的收入已按用量计费。他称今年以来公司处理了超过 1 千万亿（quadrillion）个 token，其中 74% 用于 Computer 或 Teammates 中的 agent 任务，并靠前线部署工程师（FDE）把能力带到客户现场。他还称公司正在为企业后训练具备多智能体和持久化能力的 work agent，相关研究会贡献给 Nvidia 的 Nemotron 开放权重模型。TNW 提到，上周 Nvidia 在超过 200 万次会话的试点后，向全球员工开放了 Perplexity Computer。",
+    "metrics": [
+      {
+        "label": "最新一轮估值（CEO 自述）",
+        "value": "Srinivas 2026-12-14 15:55 UTC（北京时间 23:55）在 X 发帖：「Our last round closed at $35B, with substantial backing from NVIDIA.」融资额、Nvidia 持股比例和其他投资方均未披露。Bloomberg 同日报道称，该估值比 2025 年 8 月的 200 亿美元高 75%。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/AravSrinivas/status/2132504862579716497"
+      },
+      {
+        "label": "收入与成本变化（CEO 自述）",
+        "value": "同一帖：「Revenue is up 4.5X YoY, and burn is down 47%. Gross margins are up 19 pts, > 50% of revenue is now usage-based.」均为比例或百分比，没有给出收入的美元绝对值。TNW 指出这些数字不是经审计结果。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/AravSrinivas/status/2132504862579716497"
+      },
+      {
+        "label": "企业收入与用量（CEO 自述）",
+        "value": "第二条帖：「Enterprise is 48% of revenue, including 52 of F100. We've processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates.」",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/AravSrinivas/status/2132504864559452345"
+      },
+      {
+        "label": "媒体报道",
+        "value": "Bloomberg 2026-12-14 17:01 UTC（北京时间 12 月 15 日 01:01）报道 CEO 称公司以 350 亿美元估值完成新一轮融资；TNW 2026-12-14 17:53 UTC（北京时间 12 月 15 日 01:53）报道称，The Information 8 月曾报道 Nvidia 洽谈以超过 300 亿美元估值投资 Perplexity。",
+        "source_type": "媒体报道",
+        "source_url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas"
+      }
+    ],
+    "why_it_works": "Perplexity 的变化在于收入结构：CEO 自述企业客户已贡献 48% 的收入，超过一半收入按用量计费，而 74% 的 token 用量来自 Computer 和 Teammates 的 agent 任务。这说明它卖的不再只是「问一个问题得到一个答案」，而是让企业按实际消耗为 agent 完成的工作付费。毛利率提升 19 个百分点、现金消耗下降 47%，如果口径属实，说明用量增长没有完全被推理成本吃掉。今天能确认的是 CEO 自己公布的估值和一组比例数字，以及 Bloomberg、TNW 的转述；还不能确认的是收入绝对值、融资额和盈利情况。",
+    "takeaway": "可以引用的是 Srinivas 12 月 14 日深夜（北京时间）在 X 上的自述：上一轮融资估值 350 亿美元、Nvidia 为重要投资方，收入同比增长 4.5 倍，企业客户占收入 48%。这些都是 CEO 自述，不要写成公司公告或经审计数据；帖文没有给出收入的美元数字，也不要自行推算。",
+    "innovation_score": 6,
+    "business_score": 9,
+    "tags": [
+      "估值",
+      "融资",
+      "AI搜索",
+      "企业agent",
+      "按用量计费",
+      "Nvidia"
+    ],
+    "website": "https://www.perplexity.ai/",
+    "sources": [
+      "https://x.com/AravSrinivas/status/2132504862579716497",
+      "https://x.com/AravSrinivas/status/2132504864559452345",
+      "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
+      "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+      "https://dealroom.co/news/181777-perplexity-s-valuation-jumps-75-to-35b-as-nvidia-backs-the-round/"
+    ],
+    "uncertain_points": "估值和经营数字都来自 CEO 在 X 上的帖文，媒体报道也以这些帖文为来源，并非独立核实；融资额、Nvidia 持股比例和其他投资方未披露，这一轮具体何时完成也没有说明（「last round closed」）。收入只给了同比 4.5 倍，没有绝对值。数据库此前没有 Perplexity 作为主体的条目。"
+  },
+  {
+    "id": "gain-150m-great-hill-private-markets-ai",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "profitable",
+    "name": "Gain",
+    "one_liner": "阿姆斯特丹的私募市场情报平台 Gain 于 12 月 14 日在官网宣布，获得 Great Hill Partners 约 1.5 亿美元的战略性少数股权投资；Great Hill 自 2023 年起就是 Gain 的客户。官方称全球近 500 家机构在使用 Gain，资金将用于北美扩张、扩充专有数据和推进 AI 产品。",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Gain 把专有的私募市场数据、AI 和人工核验结合在一个平台里，底层是连接公司、投资人、交易、贷款方和顾问的知识图谱，每个答案都能回溯到来源。客户是私募股权机构、投行、并购顾问和管理咨询公司，用来寻找项目、研究交易。官方称用户可以在 Gain 平台、Gain's Agent 中使用，也可以通过 API、CRM 和 MCP 集成把数据接进自己的工作流和 AI 工具。两位联合创始人兼联席 CEO Nicola Ebmeyer 和 Frister Haveman 将继续领导公司并保持重要股东身份。",
+    "metrics": [
+      {
+        "label": "成长投资（官方公布）",
+        "value": "Gain 官网 2026-12-14（页面标注 7:29 AM UTC，北京时间 15:29）宣布：「strategic minority investment of approximately $150 million from Great Hill Partners」。Dealroom 称这是少数股权投资；Superpower Daily 称该投资仍需满足交割条件。",
+        "source_type": "官方公布",
+        "source_url": "https://www.gain.ai/insights/news-and-articles/announcing-gain-150-million-growth-investment-great-hill-partners"
+      },
+      {
+        "label": "客户数（官方自述）",
+        "value": "官网：「Almost 500 organizations globally rely on Gain today, including many of the world's leading private equity firms, investment banks, M&A advisors and management consultants.」",
+        "source_type": "官方公布",
+        "source_url": "https://www.gain.ai/insights/news-and-articles/announcing-gain-150-million-growth-investment-great-hill-partners"
+      },
+      {
+        "label": "媒体报道",
+        "value": "Dealroom News 2026-12-14 06:13 UTC（北京时间 14:13）报道同一笔投资，并称该交易在过去 48 个月荷兰 AI 公司成长型股权交易中排在前 10%。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/181464-gain-raises-150m-from-great-hill-to-scale-private-markets-ai/"
+      }
+    ],
+    "why_it_works": "投资机构用 AI 做项目筛选和尽调时，瓶颈往往是数据本身是否准确、能否追溯来源。Gain 的卖点是把人工核验过的专有数据和知识图谱作为 AI 的底座，并通过 Agent、API 和 MCP 接进客户已有的工作流。投资方 Great Hill 先是客户、后是投资人，加上近 500 家机构客户，说明这套「数据 + AI」的组合已经在专业金融场景里被持续采购。",
+    "takeaway": "可以引用的是 Gain 官方 12 月 14 日的公告：Great Hill Partners 约 1.5 亿美元少数股权投资，近 500 家机构客户。这是成长型少数股权投资，不是传统的融资轮次，估值和收入都没有披露；是否已交割也需留意。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "融资",
+      "私募市场",
+      "金融数据",
+      "知识图谱",
+      "MCP",
+      "荷兰"
+    ],
+    "website": "https://www.gain.ai/",
+    "sources": [
+      "https://www.gain.ai/insights/news-and-articles/announcing-gain-150-million-growth-investment-great-hill-partners",
+      "https://dealroom.co/news/181464-gain-raises-150m-from-great-hill-to-scale-private-markets-ai/",
+      "https://superpowerdaily.com/posts/gain-wins-150-million-investment-to-grow-its-ai-powered-private-markets-business"
+    ],
+    "uncertain_points": "官方写的是「approximately $150 million」，金额为约数；估值、收入和持股比例未披露。Superpower Daily 称投资仍需满足交割条件，是否已完成交割未确认。客户数近 500 家为公司自述。Business Wire 通稿页面返回 403，未能直接核对。"
+  },
+  {
+    "id": "shopperai-9m-brm-supermarket-camera-ai",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "both",
+    "name": "ShopperAI",
+    "one_liner": "以色列零售 AI 公司 ShopperAI 于 12 月 14 日被 CTech 报道完成 900 万美元融资，BRM Group 领投，多家食品零售商参投（包括 Sapir Group），累计融资 1800 万美元；公司称技术已部署在 8 家零售连锁的 100 多家超市，接入 3000 多个摄像头，并与一家 Carrefour 加盟商签约。",
+    "category": "电商零售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "ShopperAI 由 CEO Lanor Daniel 创立。它分析门店已有摄像头的画面，并结合零售商的经营数据，找出货架上缺货的商品，为店员排定任务优先级，再核对任务是否完成。公司把货架有货率看作通往「面向 AI agent 的零售」的第一步：例如替消费者购物的 AI agent 可以直接核实商品是否真的在架上，而不只依赖零售商的库存系统。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道）",
+        "value": "CTech 页面标注 17:54, 14.12.26（以色列时间，北京时间 23:54）：「ShopperAI has raised $9 million in a funding round led by investment group BRM, with participation from several grocery retailers, including the Sapir Group」；本轮后累计融资 1800 万美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.calcalistech.com/ctechnews/article/bjore5tx7e"
+      },
+      {
+        "label": "部署规模（公司向媒体披露）",
+        "value": "CTech：技术目前部署在 8 家零售连锁经营的 100 多家超市，使用 3000 多个摄像头的数据。",
+        "source_type": "官方公布",
+        "source_url": "https://www.calcalistech.com/ctechnews/article/bjore5tx7e"
+      },
+      {
+        "label": "海外拓展（公司向媒体披露）",
+        "value": "CTech：公司同时宣布与全球零售巨头 Carrefour 的一家加盟商签约，作为国际化扩张的一步；协议规模未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://www.calcalistech.com/ctechnews/article/bjore5tx7e"
+      }
+    ],
+    "why_it_works": "超市缺货直接影响销售，但靠人工巡架很难及时发现。ShopperAI 直接利用门店已有的摄像头，不要求零售商更换硬件，并把识别结果变成店员的任务清单和完成核验，容易嵌入现有流程。部分食品零售商直接参与本轮投资，也说明客户对这套方案有实际兴趣。",
+    "takeaway": "可以引用的是 CTech 12 月 14 日的报道：900 万美元融资、累计 1800 万美元，部署在 100 多家超市、接入 3000 多个摄像头。部署数和摄像头数来自公司，收入和付费门店数没有披露。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "融资",
+      "零售AI",
+      "计算机视觉",
+      "超市",
+      "以色列",
+      "AI agent购物"
+    ],
+    "website": "https://shopperai.ai/",
+    "sources": [
+      "https://www.calcalistech.com/ctechnews/article/bjore5tx7e",
+      "https://dealroom.co/news/181713-shopperai-raises-9m-to-put-ai-on-supermarket-floors/"
+    ],
+    "uncertain_points": "部署门店数、摄像头数和 Carrefour 加盟商协议均来自公司向媒体的披露，协议涉及多少门店未说明；收入、付费客户数和估值未披露。官网 shopperai.ai 可访问，但未核对其内容。CTech 页面时间按以色列时间（UTC+2）换算。"
+  },
+  {
+    "id": "stag-10-2m-seed-costanoa-change-simulation",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "innovative",
+    "name": "Stag",
+    "one_liner": "奥兰多的变更仿真平台 Stag 于 12 月 14 日通过 PR Newswire 宣布完成 1020 万美元种子轮，Costanoa 领投；它为客户正在运行的云和 Kubernetes 基础设施建立因果模型，在代码或配置变更上线前仿真其影响，供工程师和 AI 编程 agent 判断变更是否安全。",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Stag 由四位前 Tesla 同事创立：CEO Rob Bird、CPO Eddie Osmani、CTO Adam Leko 和首席 SRE Sean Kelly。产品实时构建客户云和 Kubernetes 基础设施的因果模型，仿真一项拟议变更对云服务、权限和工作负载的影响；例如工程师修改一条网络规则时，Stag 会显示哪些服务可能失去访问以及原因，工程师可以修改后重新仿真再部署。公司称它同样面向 AI 编程 agent，帮助它们在写代码时判断变更的副作用。",
+    "metrics": [
+      {
+        "label": "种子轮（官方公布）",
+        "value": "PR Newswire 2026-12-14 09:40 ET（北京时间 22:40）：「today announced a $10.2 million seed round led by Costanoa, with participation from The CEO's Fund, Aviso Ventures, Lockstep, Spitfire Ventures, and Resilient Thesis.」",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html"
+      },
+      {
+        "label": "客户变更分析（公司自述）",
+        "value": "通稿：「Stag analyzed thousands of customer infrastructure changes and flagged more than 60% as unsafe.」",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html"
+      },
+      {
+        "label": "媒体报道",
+        "value": "SiliconANGLE 2026-12-14 报道同一轮融资；Dealroom 转述 Axios Pro 称 CEO 预计 2027 年上半年进行约 4000 万美元 A 轮。",
+        "source_type": "媒体报道",
+        "source_url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/"
+      }
+    ],
+    "why_it_works": "AI 编程工具让代码和配置变更的数量上升，而很多线上故障源于早已上线、平时不显现的变更。Stag 不在事后排查，而是在变更部署前，用客户当前基础设施的模型推演它会影响哪些服务，把「会不会出事」提前到写代码的阶段。对 AI agent 生成的变更来说，这种上线前的自动检查可能成为一层必要的验证。",
+    "takeaway": "可以引用的是 Stag 官方 12 月 14 日的通稿：1020 万美元种子轮，Costanoa 领投。客户数、收入和「60% 变更不安全」的统计口径都没有公开细节，后者是公司自述。",
+    "innovation_score": 6,
+    "business_score": 4,
+    "tags": [
+      "融资",
+      "种子轮",
+      "开发者工具",
+      "基础设施",
+      "AI编程",
+      "仿真"
+    ],
+    "website": "https://stag.io",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html",
+      "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
+      "https://dealroom.co/news/181648-stag-raises-10-2m-to-catch-bugs-in-ai-written-code/"
+    ],
+    "uncertain_points": "客户数量、收入和估值未披露；「分析数千项客户基础设施变更、超过 60% 被标记为不安全」为公司自述，样本和方法未公开。通稿中「数学突破」的说法无法独立验证。官网按 SiliconANGLE 链接记为 stag.io，未进一步核对。"
+  },
+  {
+    "id": "weimian-facephys-over-100m-cny-angel-ant-camera-physiology",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "innovative",
+    "name": "微面科技（FacePhys）",
+    "one_liner": "清华团队创立的北京微面科技于 12 月 14 日被 36氪硬氪首发报道完成超亿元天使轮，蚂蚁集团、英诺天使基金领投，顺为资本超额跟投；公司自研面部基座模型 FacePhys VLM，用普通摄像头视频实时提取心率、呼吸率、眼动、情绪等 120 多项指标。",
+    "category": "医疗健康",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "微面科技从 rPPG（远程光电容积描记，通过面部皮肤颜色的细微变化推算心率、呼吸）出发，构建了万人级临床标注数据集，并把状态空间模型用于生理信号建模。其 FacePhys VLM 从普通摄像头视频中实时提取 120 多项指标，今年下半年从生理感知扩展到情绪、行为和意图理解，并把视频中的生理和行为特征对齐到视觉语言模型，支持围绕视频的开放式问答。公司提供面向开发者的 API、感知基座模型，并针对手机和芯片做端侧优化；落地场景包括医疗健康、智能汽车、机器人和消费电子。创始人唐健凯为清华大学计算机博士。",
+    "metrics": [
+      {
+        "label": "天使轮（媒体首发）",
+        "value": "36氪硬氪 2026-12-14 10:56 首发：近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与投资。36氪英文快讯时间为 10:18。精确金额未披露。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.163.com/dy/article/LE3S287205118DFD.html"
+      },
+      {
+        "label": "测试精度（公司引用的 CNAS 测试报告）",
+        "value": "36氪：北京软件产品质量检测检验中心出具的 CNAS 测试报告显示，FacePhys 生理信号识别软件 V2.0 在所测场景下心率平均误差 1.10bpm、呼吸率平均误差 1.70bpm、血氧平均误差 0.95%，血压平均误差 7.34/4.93mmHg。",
+        "source_type": "媒体报道（转述检测报告）",
+        "source_url": "https://www.163.com/dy/article/LE3S287205118DFD.html"
+      },
+      {
+        "label": "合作与落地（公司向媒体披露）",
+        "value": "36氪：医疗侧与协和医院、安贞医院、华信医院等推进临床验证，正在申请二类医疗器械注册；与蚂蚁集团合作提供实时音视频感知能力；与首形科技合作，为首形的机器人提供情绪识别；与小米达成合作，「预计」覆盖数百万台摄像头、数十万台汽车及数万台机器人相关设备。",
+        "source_type": "官方公布",
+        "source_url": "https://www.163.com/dy/article/LE3S287205118DFD.html"
+      },
+      {
+        "label": "媒体报道",
+        "value": "Dealroom News 2026-12-14 03:04 UTC（北京时间 11:04）报道同一轮融资；观点网 12 月 14 日 15:54 亦有报道。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/181441-tsinghua-team-s-emotion-sensing-ai-startup-raises-15m-led-by-ant-group/"
+      }
+    ],
+    "why_it_works": "摄像头已经装在手机、汽车、机器人和电脑上，如果能从普通视频里读出心率、呼吸、注意力和情绪，就不必额外佩戴设备。微面把生理信号和表情、眼动等行为信号放进同一个模型，并让大模型能就这些状态做问答，目标是让 AI 在交互前端「看懂人」。与蚂蚁、小米、首形科技的合作说明这类感知能力正在被平台和硬件厂商接入，但合作的商业规模尚未披露。",
+    "takeaway": "可以引用的是 36氪 12 月 14 日首发：超亿元天使轮，蚂蚁集团和英诺天使基金领投。与小米合作的设备覆盖量是「预计」，二类医疗器械注册仍在申请中；收入未披露。",
+    "innovation_score": 7,
+    "business_score": 4,
+    "tags": [
+      "融资",
+      "天使轮",
+      "rPPG",
+      "情绪识别",
+      "多模态",
+      "蚂蚁集团"
+    ],
+    "website": "https://www.facephys.com/",
+    "sources": [
+      "https://www.163.com/dy/article/LE3S287205118DFD.html",
+      "https://eu.36kr.com/en/newsflashes/4111445181499139",
+      "https://dealroom.co/news/181441-tsinghua-team-s-emotion-sensing-ai-startup-raises-15m-led-by-ant-group/",
+      "https://www.guandian.hk/article/20261214/10098044.html"
+    ],
+    "uncertain_points": "融资金额只写「超亿元」，估值未披露。证券之星 12 月 14 日的整理稿称天眼查于 12 月 13 日公布该融资信息，工商层面的披露可能早于窗口，但媒体首发在 12 月 14 日上午。精度数据来自公司引用的检测报告，测试场景有限；「大幅优于 12T 参数闭源大模型」是公司基于自建 PsyPhys 榜单的专项评测。与小米合作的覆盖量为预期数字。另有观点网一篇 14:21 的稿件写「超亿元港元」，与其他报道的人民币口径不一致，本条按人民币口径记录。"
+  },
+  {
+    "id": "baiyao-vitaura-nearly-200m-cny-virtual-cell",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "both",
+    "name": "百曜科技（Vitaura）",
+    "one_liner": "AI 虚拟细胞平台公司百曜科技于 12 月 14 日被投资界首发报道连续完成两轮融资，半年内累计完成四轮，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等；新浪科技同日称这两轮融资金额近 2 亿元。公司同时启动 AIVC「登月计划」。",
+    "category": "医疗健康",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "百曜科技 2024 年 11 月正式成立，创始人李鑫为 MIT 博士后、中科院动物研究所研究员，联合创始人杨帆有律所和 CVC 投资背景。公司做 AI 虚拟细胞（AIVC），用模型模拟细胞的基因表达、状态变化和扰动响应。2026 年 6 月发布基于 LLM-JEPA 架构的单细胞世界模型 CellOS，报道称基于 3.905 亿个人类单细胞转录组训练、参数规模 12B。公司建设单细胞扰动数据产线和临床肿瘤微环境数据产线，面向制药企业、Biotech 和消费健康客户，提供数据生产、模型定制研发与授权、实验一体化服务和联合开发等合作模式。",
+    "metrics": [
+      {
+        "label": "融资（媒体首发）",
+        "value": "投资界 2026-12-14 08:15 首发：百曜科技刚刚连续完成两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等，这是公司今年半年内完成的第四轮融资。投资界首发稿未写这两轮的金额。此前 2025 年 9 月获峰瑞资本领投的数千万元天使轮，2026 年 5 月获国新基金领投的数千万元天使+轮。",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/573176.shtml"
+      },
+      {
+        "label": "融资金额（媒体报道）",
+        "value": "新浪科技 2026-12-14 16:56：宣布完成连续两轮融资，半年内累计完成四轮，「融资金额近2亿元」。",
+        "source_type": "媒体报道",
+        "source_url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeaxam4658504.shtml"
+      },
+      {
+        "label": "商业化（公司向媒体披露）",
+        "value": "投资界：短期一到两年以模型平台为主，靠技术服务和联合研发获得项目收入；与麦吉丽的合作是抗衰方向第一个 POC；「同时也有部分海外客户付费意愿较强，一年可达千万级别」；已与国内外一线制药企业开展项目验证合作，并与一线 MNC 客户跑过两轮模型跑分。",
+        "source_type": "媒体报道（转述公司）",
+        "source_url": "https://news.pedaily.cn/202612/573176.shtml"
+      }
+    ],
+    "why_it_works": "虚拟细胞的难点之一是高质量生物数据必须靠湿实验生产。百曜一边做单细胞世界模型，一边自建扰动数据和临床肿瘤微环境数据产线，试图用独家数据支撑模型迭代。商业化上它先用技术服务和联合研发获得项目收入，消费健康场景的成分筛选作为早期验证，再向药企扩展。连续融资说明资本认可这条路线，但收入规模尚未有明确数字。",
+    "takeaway": "可以引用的是投资界 12 月 14 日首发的连续两轮融资、半年四轮，以及新浪科技同日报道的「近 2 亿元」。后者没有说明是两轮合计还是半年累计，引用时需注明口径不明。收入只有模糊表述，不要写成确定的营收。",
+    "innovation_score": 6,
+    "business_score": 4,
+    "tags": [
+      "融资",
+      "AI4S",
+      "虚拟细胞",
+      "单细胞",
+      "世界模型"
+    ],
+    "website": "",
+    "sources": [
+      "https://news.pedaily.cn/202612/573176.shtml",
+      "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeaxam4658504.shtml",
+      "https://www.qbitai.com/2026/12/517193.html",
+      "https://dealroom.co/news/181436-ai-virtual-cell-startup-baiyao-lands-fourth-round-in-six-months/"
+    ],
+    "uncertain_points": "「近 2 亿元」只见于新浪科技，未说明是这次两轮的合计还是半年四轮的累计；投资界首发稿和 Dealroom 均未披露这两轮金额。Dealroom 写「Terms were not disclosed」。收入方面只有「海外客户付费意愿较强，一年可达千万级别」这类模糊表述，不能当作已实现营收。官网候选 bio-compass.ai、vitaura.cn 未能访问确认，网站字段留空。"
+  },
+  {
+    "id": "daimon-robotics-strategic-round-1b-cny-six-months-tactile",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "both",
+    "name": "戴盟机器人（Daimon Robotics）",
+    "one_liner": "深圳触觉感知与灵巧操作公司戴盟机器人于 12 月 14 日被投资界、21 世纪经济报道等报道完成数亿元战略轮融资，投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团、国信资本、天启资本等，国中资本超额追投；包括本轮在内，公司 6 个月内累计融资 10 亿元。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "戴盟 2023 年正式运营，总部在深圳，香港设研发分支。业务覆盖三层：视触觉传感器硬件（报道称每平方厘米集成超 4 万个感知单元、180Hz 输出、厚 3 毫米）；物理交互数据，联合数十家机构发布 Daimon-Infinity 数据集；以及触觉锚定世界模型 Daimon-TWM。公司称本轮资金主要用于触觉基础模型研发、Physical AI Data Infra 体系建设和全球市场生态拓展。",
+    "metrics": [
+      {
+        "label": "战略轮与累计融资（媒体报道）",
+        "value": "投资界 2026-12-14 10:09：近日完成数亿元战略轮融资；包括本轮在内，6 个月内连续完成多轮融资，累计金额达 10 亿元。21 世纪经济报道 12 月 14 日 11:19 报道相同。Dealroom 将本轮写作 3 亿元人民币（约 4490 万美元，按其汇率折算）。",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/573179.shtml"
+      },
+      {
+        "label": "出货与客户（公司披露）",
+        "value": "21 世纪经济报道转述：据公司披露，视触觉传感器已实现 10 万片级出货，出货规模与营收居视触觉赛道全球第一；累计服务全球 300 余家客户，其中包括 OpenAI、Figure、Meta、BMW 等 50 余家海外客户。",
+        "source_type": "官方公布",
+        "source_url": "https://m.21jingji.com/article/20261214/herald/987cecff04c856fc71485acacb226697.html"
+      },
+      {
+        "label": "数据集（公司披露）",
+        "value": "21 世纪经济报道：Daimon-Infinity 覆盖 16 个行业、80 个场景、2000 多项人类技能，其中 1 万小时面向全行业开源，公司披露下载量已超过 1000 万次。",
+        "source_type": "官方公布",
+        "source_url": "https://m.21jingji.com/article/20261214/herald/987cecff04c856fc71485acacb226697.html"
+      }
+    ],
+    "why_it_works": "机器人能看懂环境，但抓易碎物、做精密装配时仍缺少触觉反馈。戴盟从传感器硬件切入，再把真实接触数据做成数据集，并训练让触觉参与操作决策的模型，形成「器件—数据—模型」的组合。产业资本进入股东名单、客户覆盖多家机器人和科技公司，说明触觉正被当作具身智能落地的基础环节；但收入的绝对数字没有披露。",
+    "takeaway": "可以引用的是投资界、21 世纪经济报道 12 月 14 日的报道：数亿元战略轮，6 个月累计融资 10 亿元；以及公司披露的 10 万片级出货、300 余家客户。本轮精确金额各家写法不同，出货和客户数据为公司自述。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "融资",
+      "触觉传感",
+      "具身智能",
+      "物理AI",
+      "数据集"
+    ],
+    "website": "https://www.dmrobot.com/",
+    "sources": [
+      "https://news.pedaily.cn/202612/573179.shtml",
+      "https://m.21jingji.com/article/20261214/herald/987cecff04c856fc71485acacb226697.html",
+      "https://dealroom.co/news/181438-daimon-robotics-raises-44-9m-as-six-month-haul-hits-us-137-5m/"
+    ],
+    "uncertain_points": "本轮金额中文报道只写「数亿元」，Dealroom 写 3 亿元人民币，两者是否一致无法确认。10 万片级出货、「全球第一」、300 余家客户均为公司披露，未见独立核实；收入绝对数字未披露。报道均写「近日」，具体签约或宣布日期不详，但集中报道在 12 月 14 日。"
+  },
+  {
+    "id": "mataria-nearly-100m-cny-seed-plus-materials-ai",
+    "date_collected": "2026-12-15",
+    "status": "new",
+    "type": "innovative",
+    "name": "元材新界（MATARIA）",
+    "one_liner": "材料物理智能引擎公司元材新界（MATARIA）于 12 月 14 日被 AI 科技评论独家报道完成近亿元人民币种子+轮，鼎晖 VGC 与耀途资本联合领投，恒旭资本、珂玺资本跟投；这是继 10 月数千万元种子轮之后不到两个月的第二轮融资，累计融资超亿元。",
+    "category": "企业服务",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "元材新界把跨尺度材料基础模型、科学计算与仿真、实验验证和产业数据结合起来，打通从材料设计、工艺开发到工业制造的研发链路。公司联合多家高校发布材料大模型评测基准 FrontierMat，并以多功能复合材料为起点，计划未来 18 个月推出可部署的跨尺度多材料基础模型 V1.0，在 3 至 5 个行业开展试点。联合创始人兼 CEO 为汤碧珺博士，联合创始人兼首席科学家为南洋理工大学刘政教授。",
+    "metrics": [
+      {
+        "label": "种子+轮（媒体独家）",
+        "value": "AI 科技评论 2026-12-14 14:15 独家：近日完成近亿元人民币种子+轮（Seed+）融资，由鼎晖 VGC 与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问；继 10 月君联资本和小苗朗程投资数千万元种子轮后，不到两个月内完成第二轮融资。格隆汇同日亦有报道。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.aitntnews.com/newDetail.html?newId=32175"
+      },
+      {
+        "label": "合作企业（公司向媒体披露）",
+        "value": "AI 科技评论：已与近 10 家企业开展合作，覆盖航空航天、先进制造、复合材料及化工等领域，其中航空航天领域已推进至中试阶段；CTO 称与某行业头部客户合作中，原本需要三四个月的设计优化工作缩短至半个月以内。",
+        "source_type": "官方公布",
+        "source_url": "https://www.aitntnews.com/newDetail.html?newId=32175"
+      },
+      {
+        "label": "评测（公司发布的基准）",
+        "value": "AI 科技评论：在公司联合高校发布的 FrontierMat 基准中，自研跨尺度多材料基础模型以 55.4 分位列第一，GPT-6 Astra 为 53.7 分。",
+        "source_type": "官方公布",
+        "source_url": "https://www.aitntnews.com/newDetail.html?newId=32175"
+      }
+    ],
+    "why_it_works": "材料研发要把配方、结构和工艺放在一起试错，成本高、周期长。元材新界没有做通用科研助手，而是从复合材料这一具体体系切入，把模型、仿真和实验验证连成闭环，并称已与近 10 家企业合作。成立两个月内完成两轮融资，说明早期资本愿意为这种「垂直材料体系 + 产业试点」的路线下注。",
+    "takeaway": "可以引用的是 AI 科技评论 12 月 14 日独家：近亿元种子+轮，累计融资超亿元，与近 10 家企业合作。合作不等于付费订单，订单金额和收入都没有披露；FrontierMat 是公司参与发布的基准。",
+    "innovation_score": 6,
+    "business_score": 4,
+    "tags": [
+      "融资",
+      "AI4S",
+      "材料",
+      "复合材料",
+      "种子轮"
+    ],
+    "website": "https://www.mataria.ai/",
+    "sources": [
+      "https://www.aitntnews.com/newDetail.html?newId=32175",
+      "https://dealroom.co/news/181478-china-s-mataria-raises-15m-seed-for-materials-ai-second-round-in-two-mon/",
+      "https://www.guandian.hk/article/20261214/10097888.html"
+    ],
+    "uncertain_points": "「近亿元」为区间表述，估值未披露。Dealroom 把 10 月种子轮的投资方写作 Legend Capital（君联资本）和 Oriza Seed，AI 科技评论写的是君联资本和小苗朗程，二者不一致，但不影响本轮信息。合作企业数量和「中试阶段」为公司向媒体披露；耀途资本称公司「在成立初期就获得了商业化的订单」，但没有金额。FrontierMat 排名来自公司参与制定的基准，非独立第三方评测。"
+  }
+]
