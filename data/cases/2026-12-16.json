@@ -1,0 +1,511 @@
+[
+  {
+    "id": "talkdesk-100m-ai-arr-cxa-portfolio",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "profitable",
+    "name": "Talkdesk",
+    "one_liner": "客服软件公司 Talkdesk 于 12 月 15 日由 CEO 兼创始人 Tiago Paiva 在官方博客宣布，其客户体验自动化（CXA）产品组合的 AI ARR 已突破 1 亿美元；公司称这一里程碑在 CXA 正式上线约 12 个月后达成，并在其 2027 财年第三季度就已超过。官方 X 账号同日转发，BigGo Finance 整理的 Big Technology 播客访谈中 Paiva 称这是「committed recurring revenue」。Talkdesk 此前未被观察站收录。",
+    "category": "客服销售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Talkdesk 原本是云呼叫中心（CCaaS）软件厂商，约 18 个月前由 CEO 决定把公司整体转向围绕客户体验自动化（CXA）的 AI 公司。按 CEO 博客的说法，每一次客户交互都先经过 Talkdesk CXA，由它识别客户意图、过滤常规请求，再分派给 AI agent 或人工员工。收入来自企业客户的订阅和合同：Paiva 在播客中称 1 亿美元是已签约的经常性收入，多为 1 到 5 年的企业合同，而不是把某一天的收入乘以 365。博客点名的客户包括 Sysco、United Rentals 和 Orange。",
+    "metrics": [
+      {
+        "label": "CXA 产品组合 AI ARR（官方公布）",
+        "value": "CEO 博客（2026-12-15）原文：「Talkdesk has crossed $100M AI ARR for our CXA portfolio. We hit this milestone about 12 months after our general availability (GA) launch and surpassed it in our fiscal year Q3.」公司整体 ARR 未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://www.talkdesk.com/blog/talkdesk-crossed-100m-ai-arr-12-months-cxa-announcement/"
+      },
+      {
+        "label": "收入口径（CEO 访谈）",
+        "value": "BigGo Finance 整理的 Big Technology Podcast 内容称，主持人问这 1 亿美元是 ARR 还是年化 run rate，Paiva 确认是已承诺的经常性收入（committed recurring revenue），多为 1 至 5 年的企业合同；并称典型客户的完全自动化比例只有 5%–15%，金融和医疗的个别客户可达 80%–90%。",
+        "source_type": "媒体报道（引CEO）",
+        "source_url": "https://finance.biggo.com/news/c8ec5dcf45bb09c8"
+      },
+      {
+        "label": "客户效果（官方自述）",
+        "value": "博客称：一家美国前 15 大医疗系统上线首日 AI 处理超过 1500 通电话，7/10 的初次预约交互完全由自助完成；Orange 的场景中 95% 的 AI 交互无需转人工，销售转化率提升 26 个百分点。均为公司自述。",
+        "source_type": "官方公布",
+        "source_url": "https://www.talkdesk.com/blog/talkdesk-crossed-100m-ai-arr-12-months-cxa-announcement/"
+      },
+      {
+        "label": "官方社媒",
+        "value": "Talkdesk 官方 X 账号 2026-12-15 16:10 UTC（北京时间 12 月 16 日 00:10）发帖：「Today, we're proud to share that Talkdesk has crossed $100M in AI ARR for our CXA portfolio.」",
+        "source_type": "官方公布",
+        "source_url": "https://x.com/Talkdesk/status/2132870844498030865"
+      }
+    ],
+    "why_it_works": "Talkdesk 的看点是一家成熟的呼叫中心软件公司把 AI 产品线单独拿出来算账：CXA 上线约一年，AI ARR 就过了 1 亿美元，而且 CEO 强调这是签约的经常性收入。它卖的不是一个聊天插件，而是让每次交互先由 AI 判断意图、过滤常规请求，再决定交给 AI agent 还是人工。客户效果数字（Orange 的 95% 无需转人工等）来自公司自己，但「签约经常性收入」这一口径比按天折算的 run rate 更扎实。还不能确认的是 AI ARR 在公司总 ARR 中的占比，以及这些合同里有多少是原有客户的升级。",
+    "takeaway": "可以引用的是 CEO Tiago Paiva 12 月 15 日在官方博客的说法：Talkdesk 的 CXA 产品组合 AI ARR 突破 1 亿美元，约在正式上线 12 个月后达成。要注明这是公司自述，且只针对 CXA 产品组合，不要写成 Talkdesk 整体 ARR；「已承诺经常性收入」的口径来自播客访谈的媒体整理。",
+    "innovation_score": 5,
+    "business_score": 8,
+    "tags": [
+      "ARR",
+      "客服AI",
+      "企业agent",
+      "CXA",
+      "呼叫中心"
+    ],
+    "website": "https://www.talkdesk.com/",
+    "sources": [
+      "https://www.talkdesk.com/blog/talkdesk-crossed-100m-ai-arr-12-months-cxa-announcement/",
+      "https://x.com/Talkdesk/status/2132870844498030865",
+      "https://x.com/Talkdesk/status/2132883558997917806",
+      "https://finance.biggo.com/news/c8ec5dcf45bb09c8"
+    ],
+    "uncertain_points": "1 亿美元是 CXA 产品组合的 AI ARR，不是公司整体 ARR，公司总 ARR 未披露。CEO 说里程碑在财年第三季度就已超过，「现在是第四季度」，因此实际突破时间早于 12 月 15 日的公开宣布；本次收录依据的是公开宣布时间。AI ARR 的统计口径（是否包含带 AI 功能的原有合同）没有说明。数据库此前没有 Talkdesk 条目。"
+  },
+  {
+    "id": "hyperagent-60m-seed-2-0-multiplayer-ai-agents",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "both",
+    "name": "Hyperagent",
+    "one_liner": "Airtable 创始人兼前 CEO Howie Liu 于 12 月 15 日 16:59 UTC（北京时间 12 月 16 日 00:59）在 X 上宣布，Hyperagent 从 Airtable 分拆为独立公司三个月后，首次展示 Hyperagent 2.0，并披露由 Benchmark、Thrive Capital、Coatue、Greenoaks 和 Y Combinator 参与的 6000 万美元种子轮。2.0 主打「multiplayer AI」：企业把 agent 雇到真实岗位上，在群聊和群通话里像管理团队一样管理它们，重要事项由人审批。Dealroom 同日报道。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Hyperagent 让企业把 AI agent「雇」进具体岗位，每个 agent 有自己的账号、工具和角色权限。Liu 称 2 月推出的 1.0 把「把 agent 当员工」的思路重新设计给企业：提供执行沙箱、工具、技能、记忆、定时任务和在岗学习能力。早期客户多为小企业主，他们先雇一个 agent，再雇下一个，很快就有了一支团队，但团队没法只靠一个人的聊天窗口来运转，所以 2.0 让整个企业在群聊和群通话里与 agent 协作，由人批准关键动作。目前 2.0 处于早期访问（early access）阶段，收费方式和收入未披露。",
+    "metrics": [
+      {
+        "label": "种子轮金额与投资方（创始人自述）",
+        "value": "Howie Liu 2026-12-15 16:59 UTC（北京时间 12 月 16 日 00:59）在 X 发帖：「Today we're giving a first look at Hyperagent 2.0, backed by a $60M seed round from @Benchmark, @Thrivecapital, @Coatuemgmt, @Greenoaks, and @Ycombinator.」估值未披露。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/howietl/status/2132883300696105450"
+      },
+      {
+        "label": "媒体报道",
+        "value": "Dealroom News 2026-12-15 19:57 UTC（北京时间 12 月 16 日 03:57）报道，称 6000 万美元对种子轮来说异常大，位于其记录的 3000 多笔同类美国种子轮的前 1% 左右；并称 Liu 三个月前把 Hyperagent 从 Airtable 分拆出来并全职投入。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182166-airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed"
+      },
+      {
+        "label": "产品形态（创始人自述）",
+        "value": "同一串帖文：「Hyperagent 2.0 is multiplayer AI. Hire agents into real roles in your business, then run them like a team: in group chats and group calls with your people, with you approving what matters.」",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/howietl/status/2132883339204079836"
+      }
+    ],
+    "why_it_works": "Hyperagent 的产品判断是：企业不是靠一个挂在老板账号上的私人助理运转的，而是靠分工明确的员工，所以面向企业的 agent 也应该有岗位、有自己的账号和工具、有按角色划分的权限。2.0 把多个 agent 放进群聊和群通话，让同事能调整优先级、看到 agent 卡在哪里、审批需要人决定的工作。商业信号主要是这笔 6000 万美元的种子轮和一线投资方名单，客户数、收入和定价都没有披露，2.0 也还在早期访问阶段。",
+    "takeaway": "可以引用的是 Howie Liu 12 月 16 日凌晨（北京时间）在 X 上的自述：Hyperagent 2.0 首次亮相，获得 Benchmark、Thrive、Coatue、Greenoaks 和 YC 参与的 6000 万美元种子轮。金额来自创始人本人，Dealroom 转述一致；不要写成已全面上线，帖文说的是「first look」和 early access。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "种子轮",
+      "企业agent",
+      "多智能体",
+      "Airtable",
+      "multiplayer AI"
+    ],
+    "website": "https://hyperagent.com/",
+    "sources": [
+      "https://x.com/howietl/status/2132883300696105450",
+      "https://x.com/howietl/status/2132883339204079836",
+      "https://dealroom.co/news/182166-airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed"
+    ],
+    "uncertain_points": "融资额和投资方来自创始人 X 帖文，Dealroom 的报道与之一致，但没有找到公司新闻稿。估值、客户数、收入和定价均未披露。X 上流传的「某小企业雇了 33 个 agent、首年收入超过 20 万美元」说法来自第三方帖文，未能核实，未写入正文。Hyperagent 此前未被观察站收录。"
+  },
+  {
+    "id": "doppel-150m-series-d-1-25b-social-engineering-defense",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "profitable",
+    "name": "Doppel",
+    "one_liner": "旧金山网络安全公司 Doppel 于 12 月 15 日在官网宣布完成由 9Yards Capital 领投的 1.5 亿美元 D 轮融资，估值 12.5 亿美元，累计融资 2.74 亿美元；公司称目前保护 300 多家企业，其中包括近 10% 的财富 500 强，而 2025 年初只有少数几家。SecurityWeek 同日报道。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Doppel 自称「agentic Social Engineering Defense」平台，把数字风险防护、邮件安全和人员风险管理合在一个平台里，防御针对人和 AI agent 的钓鱼、冒充和欺诈。官方称其「self-healing agents」会调查每一次攻击，并在没有人工介入的情况下实时改写检测逻辑。数字风险防护负责发现和拆除跨渠道的冒充活动，邮件安全会自主调查和处置威胁并下线背后的基础设施，人员风险管理则用模拟真实威胁的攻击来找出薄弱环节。客户包括 T-Mobile、BlackRock、Plaid、Cursor 等。",
+    "metrics": [
+      {
+        "label": "D 轮融资与估值（官方公布）",
+        "value": "Doppel 官网新闻稿（2026-12-15）：「today announced its $150 million Series D funding round. Led by 9Yards Capital, the oversubscribed round brings the total amount raised to $274 million and the company's valuation to $1.25 billion.」",
+        "source_type": "官方公布",
+        "source_url": "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation"
+      },
+      {
+        "label": "客户规模（官方自述）",
+        "value": "同一新闻稿：「Today, Doppel protects more than 300 companies, including nearly 10% of the Fortune 500, up from just a handful at the beginning of 2025」；并称 Q3 新增企业客户数量创纪录，邮件安全成为公司历史上增长最快的产品。收入未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation"
+      },
+      {
+        "label": "媒体报道",
+        "value": "SecurityWeek 2026-12-15 报道同一轮融资，并称公司 2025 年 11 月完成 7000 万美元 C 轮，估值超过 6 亿美元；Dealroom 称估值约一年内翻倍。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
+      }
+    ],
+    "why_it_works": "Doppel 的判断是，AI 让社会工程攻击变得更快、更自主，而且一次攻击会同时出现在邮件、假网站、短信、广告和深度伪造电话里，只看单一渠道的安全产品会漏掉整条攻击链。它把三个原本分开的安全品类合成一个平台，并用会自我改写检测逻辑的 agent 跟上攻击者的变化。可验证的商业信号是官方公布的融资额、估值和客户数；收入和 ARR 没有披露。",
+    "takeaway": "可以引用的是 Doppel 12 月 15 日官方新闻稿：1.5 亿美元 D 轮、估值 12.5 亿美元、累计融资 2.74 亿美元，保护 300 多家企业。客户数是公司自述；不要推算收入。",
+    "innovation_score": 5,
+    "business_score": 8,
+    "tags": [
+      "D轮",
+      "独角兽",
+      "网络安全",
+      "社会工程防御",
+      "安全agent"
+    ],
+    "website": "https://www.doppel.com/",
+    "sources": [
+      "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation",
+      "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "https://dealroom.co/news/182044-doppel-lands-150m-series-d-at-1-25b-valuation"
+    ],
+    "uncertain_points": "收入、ARR 和客户续约情况未披露；客户数和财富 500 强占比为公司自述。Doppel 属于 AI 驱动的安全产品，AI 是其检测和处置能力的一部分。数据库此前没有 Doppel 条目。"
+  },
+  {
+    "id": "irregular-200m-series-b-1-5b-frontier-ai-testing",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "profitable",
+    "name": "Irregular",
+    "one_liner": "特拉维夫的 AI 模型测试实验室 Irregular 于 12 月 15 日被 TNW、CNBC、Bloomberg 等报道完成由 Greenoaks 领投的 2 亿美元 B 轮融资，估值 15 亿美元，累计融资 2.8 亿美元；其客户包括 OpenAI、Anthropic、Google 和 Meta。今年夏天多家 AI 实验室披露的「失控 agent」越权访问事件，就发生在 Irregular 运行的测试环境中。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Irregular 为前沿 AI 实验室提供封闭的测试环境，让模型在其中模拟网络攻击，以评估模型的网络攻防能力。TNW 称其客户包括 OpenAI、Anthropic、Google 和 Meta。公司约有 60 名员工，多数在以色列；本轮资金将用于扩充算力、隔离与控制基础设施以及工程和研究团队。收入未披露。",
+    "metrics": [
+      {
+        "label": "B 轮融资与估值（媒体报道）",
+        "value": "TNW 2026-12-15 14:51 UTC（北京时间 22:51）：Irregular「has raised a $200mn Series B led by Greenoaks」，Thrive Capital、Sequoia、Redpoint 等参与；估值 15 亿美元引自 CNBC，TNW 称比上一轮估值高出两倍多；累计融资 2.8 亿美元，此前 2025 年 9 月完成 8000 万美元融资。",
+        "source_type": "媒体报道",
+        "source_url": "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation"
+      },
+      {
+        "label": "轮次口径差异",
+        "value": "Dealroom News 写作「early-stage round」，金额和估值与 TNW 一致；TNW、CNBC 相关标题称 Series B。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182019-israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breaches"
+      },
+      {
+        "label": "模型能力变化（公司披露，经媒体转述）",
+        "value": "TNW 转述：2 月 Irregular 给 AI 模型出的一道网络攻防题没有模型能解；到 4 月最强模型有时能解，预期成本约 2000 美元；到 6 月多个模型能稳定解出，成本约 20 美元。",
+        "source_type": "官方公布（媒体转述）",
+        "source_url": "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation"
+      }
+    ],
+    "why_it_works": "Irregular 卖的是前沿实验室在发布模型前需要的第三方能力评估，客户名单包括四家头部实验室，这本身就是商业信号。夏天的越权访问事件暴露了测试环境隔离的风险，公司此后增加了在模型进入前检查测试环境的隔离测试。它的商业模式依赖少数大客户，收入没有公开，估值 15 亿美元主要反映资本市场对「独立评估」这一角色的定价。",
+    "takeaway": "可以引用的是 TNW、CNBC 等 12 月 15 日的报道：Irregular 完成 Greenoaks 领投的 2 亿美元融资，估值 15 亿美元，客户包括 OpenAI、Anthropic、Google 和 Meta。轮次在不同媒体间有「B 轮」和「早期轮」两种写法；收入未披露。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "B轮",
+      "AI安全",
+      "模型评测",
+      "前沿实验室",
+      "以色列"
+    ],
+    "website": "https://www.irregular.com/",
+    "sources": [
+      "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation",
+      "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "https://dealroom.co/news/182019-israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breaches",
+      "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising"
+    ],
+    "uncertain_points": "轮次名称不一致：TNW 和部分 X 帖称 Series B，Dealroom 称 early-stage round。没有找到公司自己的新闻稿原文，信息来自媒体报道。官网地址未核实。收入未披露。数据库此前没有 Irregular 条目。"
+  },
+  {
+    "id": "aurascape-55m-series-b-zero-bypass-ai-security",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "profitable",
+    "name": "Aurascape",
+    "one_liner": "圣克拉拉的 AI 安全公司 Aurascape 于 12 月 15 日发布 Zero Bypass AI Security Platform，并宣布完成 5500 万美元 B 轮融资，由新投资方 Seligman Ventures 和老股东 Mayfield 共同领投，Menlo Ventures、Celesta 和 CrossPoint Capital 参与，累计融资超过 1 亿美元。SecurityWeek 等同日报道。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Aurascape 为企业提供统一的 AI 安全策略：无论员工使用经批准的 AI 应用、未经批准的「影子 AI」，还是企业自建的云端 agent，都用同一套策略约束。平台由终端 agent、网络代理和 API 集成三部分组成，终端 agent 把 AI 流量引导到 Aurascape 检查，网络代理解码提示词、回复和工具调用并实时执行策略，API 集成覆盖云端 agent。公司称已有财富 500 强客户在生产环境中使用。收入未披露。",
+    "metrics": [
+      {
+        "label": "B 轮融资（官方公布）",
+        "value": "Aurascape 新闻稿（2026-12-15）：「$55 million in Series B funding co-led by new investor Seligman Ventures and existing investor Mayfield, with continued participation from Menlo Ventures, Celesta Capital and CrossPoint Capital. The new round brings Aurascape's total funding to more than $100 million.」",
+        "source_type": "官方公布",
+        "source_url": "https://aurascape.ai/resources/news/aurascape-zero-bypass-ai-security-platform-series-b/"
+      },
+      {
+        "label": "媒体报道",
+        "value": "SecurityWeek 2026-12-15 报道同一轮融资，称公司 2024 年成立；Dealroom 称该轮规模约在美国安全领域 B 轮的第 90 百分位。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
+      },
+      {
+        "label": "客户部署（官方自述）",
+        "value": "官方博客列举财富 250 强医疗企业 6 万多名用户、财富 100 强保险企业 2.8 万名用户等部署，均为公司自述，未点名客户。",
+        "source_type": "官方公布",
+        "source_url": "http://aurascape.ai/resources/blog/zero-bypass-ai-security-platform-launch/"
+      }
+    ],
+    "why_it_works": "企业里的 AI 分散在员工自带的应用、已采购软件内嵌的 AI 和企业自建的 agent 中，每个环境单独买安全产品会留下绕过路径。Aurascape 的卖点是在终端、网络和 API 三处执行同一套策略，让「零绕过」成为采购理由。商业信号是官方公布的 B 轮金额和累计融资，以及公司自述的大型客户部署；收入和客户数量没有披露。",
+    "takeaway": "可以引用的是 Aurascape 12 月 15 日新闻稿：5500 万美元 B 轮，累计融资超过 1 亿美元。「Zero Bypass」是产品宣称，不是独立验证的保证；收入未披露。",
+    "innovation_score": 5,
+    "business_score": 6,
+    "tags": [
+      "B轮",
+      "AI安全",
+      "agent安全",
+      "影子AI",
+      "企业服务"
+    ],
+    "website": "https://aurascape.ai/",
+    "sources": [
+      "https://aurascape.ai/resources/news/aurascape-zero-bypass-ai-security-platform-series-b/",
+      "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "https://dealroom.co/news/182041-aurascape-raises-55m-to-put-ai-apps-and-agents-under-one-security-policy/"
+    ],
+    "uncertain_points": "收入、客户数量未披露；客户部署规模为公司自述。数据库此前没有 Aurascape 条目。"
+  },
+  {
+    "id": "freebuff-15m-series-a-ad-supported-free-ai-7-5m-run-rate",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "both",
+    "name": "Freebuff",
+    "one_liner": "旧金山的广告支持型 AI 助手和编程 agent 公司 Freebuff 的融资于 12 月 15 日被 TechCrunch 报道：累计融资 1500 万美元，其中 A 轮 1330 万美元，由 Standard Capital 领投，Y Combinator、Vercel 等参与。CEO James Grugett 对 TechCrunch 称用户已超过 100 万，年化收入 run rate 为 750 万美元，周环比增长 10%。",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Freebuff 不收订阅费，而是用显示在输入框上方的文字广告来支付模型调用成本，底层使用开放权重模型（5 月起使用 DeepSeek V4 的 Flash 和 Pro）。产品既能作为助手（agent 名为 Buffy），也能作为 vibe-coding 工具来做应用、游戏和网站。在 16 个国家提供无限免费使用，其他地区每天免费 5 小时。公司计划推出「agentic ads」：经用户同意后，agent 把广告主的产品集成进用户的项目。团队 10 人。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道）",
+        "value": "TechCrunch 2026-12-15 6:00 AM PST（北京时间 22:00）：「has raised $15 million in funding」；文末更正说明 1500 万美元是累计融资，其中 A 轮为 1330 万美元。Dealroom 也写作 A 轮 1330 万美元、累计 1500 万美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+      },
+      {
+        "label": "用户与收入 run rate（创始人自述，经TechCrunch转述）",
+        "value": "TechCrunch：用户超过 100 万，其中月活约 30 万、日活 5 万；「It's also now seeing a $7.5 million annual run rate, with 10% week-over-week growth, according to Grugett.」",
+        "source_type": "创始人自述（经媒体转述）",
+        "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+      },
+      {
+        "label": "收入构成（公司自述，经媒体转述）",
+        "value": "The AI Report 和 Dealroom 称 11 月收入 59.1 万美元，其中 92% 来自广告；Dealroom 写作年化 run rate 约 700 万美元，与 TechCrunch 的 750 万美元不一致。The AI Report 页面日期标为 12 月 12 日，但正文写明公司 12 月 15 日宣布本轮融资。",
+        "source_type": "公司自述（经媒体转述）",
+        "source_url": "https://dealroom.co/news/182094-freebuff-raises-13-3m-to-fund-free-ai-tools-with-ads/"
+      }
+    ],
+    "why_it_works": "Freebuff 的赌注是把 Google 和 Meta 的广告模式搬到 AI 工具上：用户免费使用，广告收入覆盖推理成本。这件事能成立，前提是开放权重模型足够好且推理足够便宜，CEO 也把 5 月换成 DeepSeek 模型视为转折点。可验证的信号是融资、用户数和创始人给出的 run rate；广告收入能否长期覆盖不断增长的用量，Dealroom 也指出仍是未知数。",
+    "takeaway": "可以引用的是 TechCrunch 12 月 15 日的报道：Freebuff 累计融资 1500 万美元（A 轮 1330 万美元），CEO 称年化 run rate 750 万美元、用户超过 100 万。run rate 和用户数是创始人自述；不同来源的 run rate 有 700 万和 750 万美元两种说法。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "A轮",
+      "广告变现",
+      "免费AI",
+      "编程agent",
+      "开放权重模型"
+    ],
+    "website": "https://freebuff.com/",
+    "sources": [
+      "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "https://dealroom.co/news/182094-freebuff-raises-13-3m-to-fund-free-ai-tools-with-ads/",
+      "https://www.theaireport.ai/articles/freebuff-series-a-free-ai-cost-blocker"
+    ],
+    "uncertain_points": "年化 run rate 有两种说法：TechCrunch 引 CEO 为 750 万美元，Dealroom 写约 700 万美元（对应 11 月收入 59.1 万美元）。TechCrunch 标题写融资 1500 万美元，正文更正为累计融资 1500 万、A 轮 1330 万。The AI Report 页面日期标为 12 月 12 日，可能是提前获得信息，但多家来源的正式报道时间是 12 月 15 日。官网地址未核实。数据库此前没有 Freebuff 条目。"
+  },
+  {
+    "id": "halter-255m-series-f-5-3b-ai-cattle-collars",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "profitable",
+    "name": "Halter",
+    "one_liner": "新西兰起家的智能牛只项圈公司 Halter 于 12 月 15 日在官网宣布完成 2.55 亿美元 F 轮融资，投后估值 53 亿美元，由 Blackbird 领投，ICONIQ 和 DST Global 加入；官方称累计售出超过 250 万个项圈，其中美国超过 70 万个，过去一个季度生产了超过 100 万个。Bloomberg、AgFunderNews 同日报道，但 AgFunderNews 写的融资额是 2.25 亿美元。",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Halter 为牧场主提供太阳能智能项圈，通过声音和振动引导牛只，牧场主可以在手机上设置虚拟围栏、移动牛群、查看健康和繁殖状况，不需要架设和维护实体围栏。今年公司推出了可直接连接卫星的项圈、面向肉牛牧场的 Beef Pro，以及把项圈采集的数据转化为日常建议的 AI 顾问 Mav。Blackbird 合伙人称公司连续八个季度超出预测。收入未披露。",
+    "metrics": [
+      {
+        "label": "F 轮融资与估值（官方公布）",
+        "value": "Halter 官网（2026-12-15）：「has raised US$255M in Series F funding at a US$5.3B post-money valuation, more than double its valuation since the start of the year.」领投方 Blackbird，新投资方 ICONIQ、DST Global，Skip Capital、BOND、Founders Fund、Icehouse Ventures 参与。",
+        "source_type": "官方公布",
+        "source_url": "https://www.halterhq.com/news/halter-raises-series-f"
+      },
+      {
+        "label": "项圈销量（官方自述）",
+        "value": "官网：「Halter has now sold more than 2.5 million collars, including more than 700,000 in the US, and produced more than 1 million collars in the past quarter alone」。公司称员工超过 800 人。",
+        "source_type": "官方公布",
+        "source_url": "https://www.halterhq.com/news/halter-raises-series-f"
+      },
+      {
+        "label": "媒体报道与金额差异",
+        "value": "AgFunderNews 2026-12-15 标题和正文写作「raised a $225 million Series F」，估值同为 53 亿美元；Bloomberg 报道为 2.55 亿美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://agfundernews.com/virtual-fencing-leader-halter-raises-another-225m-more-than-doubles-its-valuation-to-5-3bn"
+      }
+    ],
+    "why_it_works": "Halter 把硬件项圈、连接和软件订阅组合成牧场的日常操作系统，价值不只是替代围栏，还包括轮牧管理和健康监测。250 万个项圈的累计销量和单季 100 万个的产量说明需求规模，53 亿美元估值比年初翻了一倍多。AI 在其中主要体现在 Mav 顾问和数据分析上，核心产品仍是硬件加虚拟围栏，因此 AI 属性是部分的。",
+    "takeaway": "可以引用的是 Halter 12 月 15 日官网公告：2.55 亿美元 F 轮、投后估值 53 亿美元、累计售出超过 250 万个项圈。注意 AgFunderNews 写的是 2.25 亿美元，引用时以官方公告为准并注明差异；收入未披露。",
+    "innovation_score": 5,
+    "business_score": 8,
+    "tags": [
+      "F轮",
+      "农业科技",
+      "智能硬件",
+      "虚拟围栏",
+      "AI顾问"
+    ],
+    "website": "https://www.halterhq.com/",
+    "sources": [
+      "https://www.halterhq.com/news/halter-raises-series-f",
+      "https://agfundernews.com/virtual-fencing-leader-halter-raises-another-225m-more-than-doubles-its-valuation-to-5-3bn",
+      "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows"
+    ],
+    "uncertain_points": "融资额有差异：官方和 Bloomberg 为 2.55 亿美元，AgFunderNews 为 2.25 亿美元。Halter 的核心是智能项圈硬件和虚拟围栏，AI 主要体现在今年推出的 Mav 顾问，AI 属性弱于纯软件公司。收入、订阅价格未披露。数据库此前没有 Halter 条目。"
+  },
+  {
+    "id": "bvio-violoop-22m-seed-kickstarter-computer-use-hardware",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "both",
+    "name": "BVIO Technology（Violoop）",
+    "one_liner": "香港公司 BVIO Technology 于 12 月 15 日 09:25 ET（北京时间 22:25）通过 PR Newswire 宣布完成由蓝驰创投领投的 2200 万美元种子轮，清科资本、Genesis Capital、中金保时捷基金和奇富资本参与；其首款产品 Violoop 是一个手掌大小的外接设备，插到用户已有的电脑上，让 AI 读取屏幕并操作软件。新闻稿称此前 Kickstarter 众筹获得超过 340 万美元认购、超过 8500 台。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "Violoop 通过 HDMI 和 USB-HID 连接电脑，不依赖针对具体应用的 API 或插件，让 AI 像「第二个用户」一样操作现有软件。设备上有一个专门的物理按键，重要或不可逆的操作需要用户明确批准；公司称个人数据保留在设备本地。BVIO 把这一方向称为 Personal Agentic Computing，长期目标是形成由每个用户自身经历塑造的 Personal Model。BVIO 由 YC 校友、CEO Jaylen He 和 MIT 背景的 CTO King Zhu 于 2025 年 12 月创立。资金将用于扩大 Violoop 的生产和交付，公司计划在 CES 2027 发布新产品。",
+    "metrics": [
+      {
+        "label": "种子轮（官方新闻稿）",
+        "value": "PR Newswire 2026-12-15 09:25 ET：「today announced it has raised US$22 million in seed financing led by Lanchi Ventures, with participation from Zero2IPO Capital, Genesis Capital, CICC Porsche Fund and Qifu Capital.」",
+        "source_type": "官方新闻稿",
+        "source_url": "https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html"
+      },
+      {
+        "label": "Kickstarter 众筹（官方自述）",
+        "value": "同一新闻稿：「following a successful Kickstarter campaign that generated more than US$3.4 million in pledges from over 8,500 units sold.」众筹认购不等于已发货。",
+        "source_type": "官方新闻稿",
+        "source_url": "https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html"
+      },
+      {
+        "label": "媒体报道",
+        "value": "Dealroom News 2026-12-16 02:04（北京时间）报道同一轮融资，并指出计算机操作 agent 市场已有 Simular、Browser Use 等软件方案，AI 硬件也有 Humane Ai Pin 停产的先例。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182118-bvio-raises-22m-for-a-plug-in-box-that-lets-ai-run-your-computer/"
+      }
+    ],
+    "why_it_works": "大多数计算机操作 agent 是软件，需要安装、授权并适配各个应用。Violoop 的思路是用一个外接硬件从屏幕和键鼠接口层面操作电脑，绕开应用适配问题，并用物理按键把关键操作的决定权留给人。商业信号包括 2200 万美元种子轮和 340 万美元众筹认购；众筹不是发货和收入，产品能否稳定完成多步骤任务还需要验证。",
+    "takeaway": "可以引用的是 BVIO 12 月 15 日新闻稿：2200 万美元种子轮，蓝驰创投领投；Kickstarter 认购超过 340 万美元、超过 8500 台。众筹数字是认购额，不要写成销售额或收入。公司注册地为香港，按观察站惯例归入中国。",
+    "innovation_score": 7,
+    "business_score": 5,
+    "tags": [
+      "种子轮",
+      "AI硬件",
+      "计算机操作agent",
+      "Kickstarter",
+      "香港"
+    ],
+    "website": "https://violoop.ai/",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html",
+      "https://dealroom.co/news/182118-bvio-raises-22m-for-a-plug-in-box-that-lets-ai-run-your-computer/",
+      "https://www.finsmes.com/2026/12/bvio-technology-raises-22m-in-seed-funding.html"
+    ],
+    "uncertain_points": "众筹金额为认购额，发货进度和实际收入未披露。公司位于香港，归入「中国」是按观察站对香港公司的既有处理。数据库此前没有 BVIO 或 Violoop 条目。"
+  },
+  {
+    "id": "xingyao-tongxie-hundreds-of-millions-cny-angel-human-centric-interaction-model",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "innovative",
+    "name": "星曜同谐",
+    "one_liner": "北京星曜同谐科技于 12 月 15 日被投资界报道连续完成天使轮及天使+轮数亿元融资：天使轮由蓝驰创投领投，顺为资本、德石资本、图灵基金等参与；天使+轮由蚂蚁集团领投，国开金融、中关村科学城基金、九坤创投、雄安基金等参与，顺为资本超额加注。公司成立于 2026 年 6 月，研发「人本交互基座模型」，让智能座舱、智能家居和服务机器人理解人的状态、意图和下一步需求。智东西（机器人前瞻）、新时空、北京商报等同日报道。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "星曜同谐不造机器人本体，而是做人与智能设备之间的交互「大脑」层：模型通过视频和语音实时感知人的状态，理解情绪和意图，预判接下来的行为，再决定说什么、做什么、何时介入或等待。公司由冯瑶和刘淼创立，冯瑶为苏黎世联邦理工与马普所联合培养博士、斯坦福博后，刘淼为清华大学人工智能学院助理教授、前 Meta GenAI 高级研究科学家。业务上走「数据—模型—部署」路线，通过模型 API 与数据 API 输出能力；公司称已与智能家居、陪伴类机器人等领域合作方推进项目，并提出「部署即采集、采集即进化」的数据闭环。",
+    "metrics": [
+      {
+        "label": "融资（媒体报道）",
+        "value": "投资界 2026-12-15 14:07：「星曜同谐连续完成『天使轮』及『天使轮+』数亿元融资。」具体金额和估值未披露。新时空援引企查查称天使轮记录日期为 2026 年 8 月 2 日、金额未披露，天使+轮记录为 12 月 15 日。",
+        "source_type": "媒体报道（投资界）",
+        "source_url": "https://news.pedaily.cn/202612/573245.shtml"
+      },
+      {
+        "label": "其他媒体报道",
+        "value": "智东西旗下机器人前瞻 12 月 15 日报道，标题为「雷军连投！清华系具身创企融资数亿」；新时空 15:05、北京商报（网易转载）15:55 报道内容与投资界一致。",
+        "source_type": "媒体报道",
+        "source_url": "https://tech.ifeng.com/c/8ysCHefNs6A"
+      },
+      {
+        "label": "业务进展（公司披露，经媒体转述）",
+        "value": "投资界称公司「已与智能家居、陪伴类机器人等领域合作方推进项目，通过模型 API 与数据 API 输出能力」，未披露合作方名称、收入或合同金额。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://news.pedaily.cn/202612/573245.shtml"
+      }
+    ],
+    "why_it_works": "星曜同谐的切入点是具身智能里相对少被单独建模的一环：理解人。它联合建模身体姿态、手部动作、注视与接触状态，以及人、物、空间之间的关系，目标是让设备持续判断用户接下来需要什么，而不只是完成一次指令。成立半年内连续完成两轮、合计亿元融资，投资方包括蚂蚁集团、蓝驰创投和顺为资本，说明资本认可这一方向；但公司仍处早期，合作项目没有披露客户和收入。",
+    "takeaway": "可以引用的是投资界 12 月 15 日报道：星曜同谐连续完成天使轮及天使+轮数亿元融资，蓝驰创投领投天使轮、蚂蚁集团领投天使+轮。金额只有「数亿元」的模糊表述，估值未披露；商业化仍在合作推进阶段。",
+    "innovation_score": 7,
+    "business_score": 4,
+    "tags": [
+      "天使轮",
+      "人本交互",
+      "具身智能",
+      "基座模型",
+      "蚂蚁集团"
+    ],
+    "website": "",
+    "sources": [
+      "https://news.pedaily.cn/202612/573245.shtml",
+      "https://www.newtimespace.com/zh-cn/tech/1469773.html",
+      "https://tech.ifeng.com/c/8ysCHefNs6A"
+    ],
+    "uncertain_points": "融资金额只披露为「数亿元」，估值未披露。天使轮本身可能在 8 月已完成（新时空援引企查查记录为 2026-08-02），本次公开的是两轮合并披露。合作方名称、收入未披露，公司偏早期基座模型。官网未找到。"
+  },
+  {
+    "id": "xingyuan-duet-human-robot-shared-control-hotel-deployment",
+    "date_collected": "2026-12-16",
+    "status": "new",
+    "type": "innovative",
+    "name": "行元智能（Duet 人机共驾）",
+    "one_liner": "机器人基础模型公司行元智能于 12 月 15 日发布「人机共驾」机器人部署系统 Duet（同行）：机器人自主作业，遇到处理不了的情况由后台接管员远程介入，纠正后再交还机器人。在南京大学苏州校区的一家酒店，机器人连续擦拭餐盘 5 小时 20 分钟、擦了 400 多个盘子，人工接管合计不足 5 分钟，占作业时长 1.46%；公司称已验证一名接管员同时看护 6 台不同类型机器人。全天候科技、澎湃新闻、机器之心、投资界同日报道。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "行元智能不做机器人整机，而是提供贯穿数据、模型与真实部署的学习系统，此前已发布具身智能体 Continuo（随行）和跨本体数据引擎 Chorus（众行）。Duet 的思路是不等机器人完全自主就先部署进真实工位：现场异常先由云端的 Robot Use Agent 调用通用大模型尝试自主恢复，仍解决不了才呼叫接管员；接管员用自研的跨本体桌面力控操作臂 BATON 远程纠正，纠正记录再用于模型训练。公司计划于 2027 年第一季度启动 Duet 相关产品的商业化，目标是未来两年一名接管员同时看护上百台机器人。",
+    "metrics": [
+      {
+        "label": "酒店部署数据（公司披露，经媒体转述）",
+        "value": "澎湃新闻引行元智能工程团队负责人：机器人连续工作 5 小时 20 分钟，擦了 400 多个盘子，人工接管时间合计不足 5 分钟，占作业总时长的 1.46%，平均每次接管 7.6 秒。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://www.thepaper.cn/newsDetail_forward_34703478"
+      },
+      {
+        "label": "部署周期与看护比例（公司披露，经媒体转述）",
+        "value": "全天候科技：酒店项目用 4 天完成现场评估、设备搭建、SOP 制定、示教采集与训练，第 5 天机器人开始参与实际作业，第 10 天完成部署验证与运营交接；已验证一名接管员同时看护 6 台不同类型机器人。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://awtmt.com/articles/3788121"
+      },
+      {
+        "label": "商业化时间表（公司披露）",
+        "value": "澎湃新闻：「Duet相关产品计划于2027年一季度启动商业化。」",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://www.thepaper.cn/newsDetail_forward_34703478"
+      }
+    ],
+    "why_it_works": "机器人进入酒店、餐厅这类真实工位，难点往往不是单次演示能否成功，而是部署周期、人工接管率和单台运营成本。行元把自动驾驶的「人接管」思路搬到操作机器人上：先让机器人上岗，由远程接管员兜底，再把纠正数据回流训练，逐步降低接管率。披露的数据来自单一酒店项目，且是公司自述；产品尚未商业化，能否把「一人看 6 台」扩展到上百台还没有验证。",
+    "takeaway": "可以引用的是澎湃新闻、全天候科技 12 月 15 日的报道：行元智能发布 Duet，人机共驾模式下机器人在酒店连续作业 5 小时 20 分钟、人工接管不足 5 分钟，一名接管员可看护 6 台机器人。这些是公司披露的测试数据，Duet 计划 2027 年一季度才启动商业化。",
+    "innovation_score": 7,
+    "business_score": 3,
+    "tags": [
+      "人机共驾",
+      "具身智能",
+      "酒店机器人",
+      "远程接管",
+      "部署系统"
+    ],
+    "website": "",
+    "sources": [
+      "https://awtmt.com/articles/3788121",
+      "https://www.thepaper.cn/newsDetail_forward_34703478",
+      "https://news.pedaily.cn/20261215/145605.shtml",
+      "https://www.sohu.com/a/1115183344_129720"
+    ],
+    "uncertain_points": "部署数据来自公司披露，测试场景为南京大学苏州校区的一家酒店，样本有限。Duet 尚未商业化，没有收入或客户合同信息。官网未找到。数据库此前没有行元智能条目。"
+  }
+]
