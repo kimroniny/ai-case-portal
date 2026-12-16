@@ -1,0 +1,311 @@
+[
+  {
+    "id": "clio-600m-arr-profitable-clio-work-50m",
+    "date_collected": "2026-12-17",
+    "status": "new",
+    "type": "profitable",
+    "name": "Clio",
+    "one_liner": "法律科技公司 Clio 于 12 月 16 日（美东时间）宣布 ARR 突破 6 亿美元，并称公司仍在盈利增长；其 AI 平台 Clio Work 从零做到 5000 万美元 ARR，被公司称为史上采用最快的产品。官方 X 账号于 16:30 UTC（北京时间 12 月 17 日 00:30）发布；LawSites 于美东 12 月 16 日 14:25（北京时间 12 月 17 日 03:25）报道，称较 5 月宣布的 5 亿美元 ARR 在七个月内增长 20%。",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Clio 起家于面向律所的云端执业管理软件（案件、客户、账单），2025 年以 10 亿美元收购法律信息公司 vLex 后，把 Vincent 法律 AI 和超过 20 亿份法律文件、法院记录接入平台，推出 AI 平台 Clio Work，帮助律师基于案件事实和适用法律完成复杂法律工作。公司随后收购 Page、Jurisage 和 Learned Hand，并基于 Learned Hand 推出面向法官和法院工作人员的 Clio Bench。收入来自软件订阅，客户从中小律所扩展到大型律所和财富 500 强企业法务部门，近期签下保险、银行、科技和生命科学行业多家大型企业法务部门的多年合同。",
+    "metrics": [
+      {
+        "label": "ARR 里程碑（官方公布）",
+        "value": "Clio 新闻稿（标注 Dec 16, 2026）：「Clio ... today announced that it has surpassed US$600 million in annual recurring revenue (ARR) while continuing to grow profitably.」CEO 兼创始人 Jack Newton：「We've crossed US$600 million in ARR profitably」。官方 X 账号 @goclio 于 2026-12-16 16:30 UTC（北京时间 12 月 17 日 00:30）发帖：「Clio just crossed US$600M in ARR, and we're growing profitably.」",
+        "source_type": "官方公布",
+        "source_url": "https://www.clio.com/about/press/clio-reaches-600-million-arr/"
+      },
+      {
+        "label": "Clio Work 的 ARR 与采用（官方公布）",
+        "value": "新闻稿：Clio Work「scaling from zero to US$50 million in ARR, faster than any AI-native legal technology company」；超过 10,000 家律所使用 Clio Work，工作日平均每 12 分钟就有一家律所注册。公司整体服务超过 130 个国家的 40 万名以上法律专业人士。",
+        "source_type": "官方公布",
+        "source_url": "https://www.clio.com/about/press/clio-reaches-600-million-arr/"
+      },
+      {
+        "label": "增速与同行对比（媒体报道）",
+        "value": "LawSites（Bob Ambrogi）2026-12-16 14:25 美东时间（北京时间 12 月 17 日 03:25）：Clio 5 月宣布 ARR 超过 5 亿美元，本次是七个月内增长 20%；文中列出的同行 ARR 包括 Harvey 4 亿美元（2026 年 9 月）、Legora 2 亿美元（2026 年 10 月）。「比任何 AI 原生法律科技公司都快」是公司说法，作者借助 ChatGPT 做了非严格的核查。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.lawnext.com/2026/12/clio-reaches-600m-in-arr-up-20-in-seven-months-exceeding-harvey-legora-and-other-legal-tech-leaders.html"
+      }
+    ],
+    "why_it_works": "Clio 的路径是先占住律所的业务记录系统，再通过收购 vLex 把权威法律资料和 AI 接到同一平台上，让 AI 直接在案件数据上干活。这样 AI 产品不必从零获取客户，而是卖给已经在用 Clio 的律所，所以 Clio Work 能在较短时间内做到 5000 万美元 ARR。公司同时强调盈利增长，说明这次扩张不是单纯靠补贴换规模。",
+    "takeaway": "这是本窗口商业信号最完整的一条：ARR 和盈利增长都由公司新闻稿和官方 X 账号给出，LawSites 独立报道并补充了增速。6 亿美元是公司整体 ARR，不是纯 AI 收入；AI 平台 Clio Work 单独的 ARR 是 5000 万美元。引用时要把两个数字分开，也不要把「盈利增长」写成已披露利润额。",
+    "innovation_score": 5,
+    "business_score": 9,
+    "tags": [
+      "法律AI",
+      "ARR",
+      "盈利增长",
+      "Clio Work",
+      "收购"
+    ],
+    "website": "https://www.clio.com",
+    "sources": [
+      "https://www.clio.com/about/press/clio-reaches-600-million-arr/",
+      "https://x.com/goclio/status/2133238268158239135",
+      "https://www.lawnext.com/2026/12/clio-reaches-600m-in-arr-up-20-in-seven-months-exceeding-harvey-legora-and-other-legal-tech-leaders.html"
+    ],
+    "uncertain_points": "LawSites 文章标题为「Clio Reaches $600M in ARR, Up 20% in Seven Months...」，发布时间 2026-12-16 14:25 -05:00。搜索结果中有一篇 Axios Pro 文章标题「Clio hits $600M in ARR, plans more acquisitions」，URL 日期为 2026-12-15，可能意味着消息提前流出或付费墙报道更早，未能打开核实；官方新闻稿标注日期为 Dec 16, 2026，官方 X 帖在窗口内。ARR 的具体统计时点和「盈利」的利润口径未披露。6 亿美元包含 Clio 原有执业管理软件收入。"
+  },
+  {
+    "id": "replit-acquires-cline-open-source-coding-agent",
+    "date_collected": "2026-12-17",
+    "status": "new",
+    "type": "profitable",
+    "name": "Replit 收购 Cline",
+    "one_liner": "Replit 于 12 月 16 日宣布收购开源 AI 编程 agent Cline，称这是公司迄今最大的一笔收购，也是近几个月的第四笔收购（此前为 Chroma、Resonate、Atta）。Cline 下载量超过 1500 万、日活超过 10 万，三星、SAP、Oracle 的工程团队在使用；交易金额未披露，Dealroom 转述 The Information 称接近 Cline 约 1.1 亿美元的估值。",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Replit 是云端 agent 软件开发平台，称全球用户超过 6000 万，财富 500 强中 86% 的公司有团队在使用，按订阅和用量收费。Cline 是 2024 年起步的开源编程 agent，可在命令行、VS Code、JetBrains 和桌面端运行，支持自选模型和本地部署，此前通过 Cline 提供商额度和 ClinePass 订阅收费。Replit 看中的是 Cline 的本地和私有化部署能力，用来补足自身云平台，让企业自己决定 agent 跑在哪里、用什么模型。Cline 将继续以 Apache 2.0 许可证开源。",
+    "metrics": [
+      {
+        "label": "收购与使用规模（官方公布）",
+        "value": "Replit 新闻稿（SAN FRANCISCO, December 16, 2026）：「today announced it has acquired Cline」；「Cline has over 15 million downloads」；「more than 100,000 daily active users」；「used by engineering teams at Samsung, SAP and Oracle」；整个 Cline 团队加入 Replit；「Cline will remain open source under the Apache 2.0 license」。交易金额未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://replit.com/news/replit-acquires-cline"
+      },
+      {
+        "label": "Cline 账户与订阅安排（官方公布）",
+        "value": "Cline 公告「Cline is joining Replit」：自 2026 年 12 月 16 日起关闭新账户注册；Cline 额度和 ClinePass 订阅下月不再自动续费，已购额度和订阅可继续使用至 2027 年 1 月 15 日；ClinePass 用户将获得一个月免费 Replit Pro 券。",
+        "source_type": "官方公布",
+        "source_url": "https://cline.bot/announcement"
+      },
+      {
+        "label": "交易价格（媒体报道，转述知情报道）",
+        "value": "Dealroom News 2026-12-16 16:28 UTC（北京时间 12 月 17 日 00:28）：交易未披露价格，但 The Information 报道接近 Cline 约 1.1 亿美元的估值；为 Replit 迄今最大收购。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182535-replit-buys-cline-in-its-largest-deal-near-a-110m-valuation/"
+      }
+    ],
+    "why_it_works": "编程 agent 的竞争正在从个人开发者转向大型企业，而大企业关心代码和模型能不能留在自己的环境里。Cline 有开源社区、本地模型支持和私有化部署经验，Replit 有云端平台和企业客户，两者合并后可以同时覆盖云端和本地部署。对 Cline 的付费用户来说，这次收购也意味着原有订阅服务将在一个月内结束。",
+    "takeaway": "可以引用的是两家公司 12 月 16 日的官方公告：Replit 收购 Cline，Cline 下载量超过 1500 万、日活超过 10 万，继续开源。交易价格只能写成媒体报道：Dealroom 转述 The Information 称接近约 1.1 亿美元估值，双方均未公布。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "收购",
+      "编程agent",
+      "开源",
+      "企业部署",
+      "Replit"
+    ],
+    "website": "https://replit.com",
+    "sources": [
+      "https://replit.com/news/replit-acquires-cline",
+      "https://cline.bot/announcement",
+      "https://dealroom.co/news/182535-replit-buys-cline-in-its-largest-deal-near-a-110m-valuation/"
+    ],
+    "uncertain_points": "交易金额双方均未披露，约 1.1 亿美元估值附近的说法来自 The Information，经 Dealroom 转述，原文未直接读取；另有二手摘要称交易为全股票，未能核实。Cline 自身收入未披露。Replit 新闻稿页面从本机 curl 访问返回 403，正文通过网页抓取工具读取。Replit 与 Cline 此前均未被观察站收录。"
+  },
+  {
+    "id": "superdial-38-5m-series-b-healthcare-payer-ai-agents",
+    "date_collected": "2026-12-17",
+    "status": "new",
+    "type": "profitable",
+    "name": "SuperDial",
+    "one_liner": "医疗收入周期 AI agent 公司 SuperDial 于 12 月 16 日宣布完成 3850 万美元 B 轮融资，由 N47 领投，SignalFire 参投，Customers Bank 提供风险债务，累计融资超过 5000 万美元。公司称其 agent 已完成超过 1100 万次与保险方的电话沟通，过去 30 天成功完成的理赔状态查询电话中约 20% 由 agent 与 agent 直接完成。",
+    "category": "医疗健康",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "SuperDial 为美国医疗机构、收入周期外包公司（RCM）、健康科技公司和保险方部署 AI agent，处理保险资格与福利核查、事前授权跟进、理赔状态查询、拒付跟进、资质认证与登记、医疗服务提供者数据管理等工作。agent 先查 EDI、API、门户等数字渠道，只有需要对话时才打电话，最后把结果以结构化形式写回客户系统。公司同时服务医疗服务方和保险方两侧。收入未披露。",
+    "metrics": [
+      {
+        "label": "B 轮融资（官方公布）",
+        "value": "SuperDial 官网公告（December 16, 2026）：「SuperDial raises $38.5M Series B」，「Led by N47 · With participation from SignalFire · Venture debt: Customers Bank · Total funding: $50M+」。官方 X 账号 @SuperDialAI 于 15:28 UTC（北京时间 23:28）发布同一消息。",
+        "source_type": "官方公布",
+        "source_url": "https://www.superdial.com/series-b"
+      },
+      {
+        "label": "使用规模（官方公布）",
+        "value": "官网公告：agent 完成的保险方电话超过 1100 万次；覆盖 3,500 个美国保险方相关实体；跟进的总账单金额接近 100 亿美元；配合保险方自动化后通话时长缩短约 76%。「过去 30 天，SuperDial 成功完成的理赔状态查询电话中约 20% 由 Agent-to-Agent 处理」。页面展示的客户包括一家全球 RCM 龙头（35,000 多名员工）、伊利诺伊州 Riverside 医疗体系和福利公司 Guardian。",
+        "source_type": "官方公布",
+        "source_url": "https://www.superdial.com/series-b"
+      },
+      {
+        "label": "媒体报道",
+        "value": "SiliconANGLE 2026-12-16 13:00 UTC 发布（页面标注 08:00 EST 更新，北京时间 21:00）：确认 3850 万美元 B 轮、N47 领投、SignalFire 等参投、Customers Bank 新债务额度、累计融资超过 5000 万美元；并介绍公司上个月推出的 Agent-to-Agent RCM 架构，优先走数字渠道、必要时才打电话。",
+        "source_type": "媒体报道",
+        "source_url": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/"
+      }
+    ],
+    "why_it_works": "美国医疗行政成本中有大量工作是打电话向保险方核实资格、授权和理赔状态，流程重复、等待时间长。SuperDial 从电话自动化切入，积累了按保险方区分的渠道知识，再把流程改成数字优先、电话兜底，并开始让医疗服务方的 agent 与保险方系统直接对接。融资公告给出了通话量、覆盖实体和账单金额等使用数据，但没有收入数字。",
+    "takeaway": "可以引用的是 SuperDial 12 月 16 日官方公告和 SiliconANGLE 报道：3850 万美元 B 轮，累计融资超过 5000 万美元。1100 万次电话、约 20% 的 agent 对 agent 处理比例都是公司自述；公司收入和客户数量未披露，不能据此推断收入规模。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "医疗AI",
+      "语音agent",
+      "收入周期管理",
+      "B轮",
+      "Agent-to-Agent"
+    ],
+    "website": "https://www.superdial.com",
+    "sources": [
+      "https://www.superdial.com/series-b",
+      "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+      "https://x.com/SuperDialAI/status/2133222790228549802"
+    ],
+    "uncertain_points": "SiliconANGLE 文章标题「SuperDial bags $38.5M to automate communications between healthcare providers and insurers」。收入、客户数和估值未披露。官网客户展示中的「全球 RCM 龙头」未写出名称，SiliconANGLE 写其最初服务 OMH HealthEdge Holdings。通话时长缩短约 76% 为公司口径。"
+  },
+  {
+    "id": "peec-ai-25m-arr-geo-ai-search",
+    "date_collected": "2026-12-17",
+    "status": "new",
+    "type": "profitable",
+    "name": "Peec AI",
+    "one_liner": "柏林 AI 搜索分析（GEO/AEO）公司 Peec AI 联合创始人兼 CEO Marius Meiners 在 LinkedIn 发帖称「We crossed $25m ARR. Next year, we'll get to >$100m.」，并称年初 ARR 为 500 万美元。按帖子 ID 推算，发帖时间约为北京时间 12 月 16 日 17:17；ARR Club 于 13:10 UTC（北京时间 21:10）记录了这一里程碑。",
+    "category": "营销内容",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Peec AI 为营销团队和代理机构提供 AI 搜索分析，帮助品牌了解自己在 ChatGPT 等 AI 生成答案中的出现情况、品牌认知和竞品表现，属于生成式引擎优化（GEO）/答案引擎优化（AEO）工具，按订阅收费。ARR Club 记录其 2025 年 11 月完成 2100 万美元 A 轮。",
+    "metrics": [
+      {
+        "label": "ARR 里程碑（创始人自述）",
+        "value": "Marius Meiners 在 LinkedIn 发帖：「We crossed $25m ARR. Next year, we'll get to >$100m. When we started the year at $5m, $25m seemed like a very ambitious target.」帖子显示发布于约 10 小时前（读取时），按帖子 ID 7538895094045696000 推算约为北京时间 2026-12-16 17:17。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.linkedin.com/posts/mariusmeiners_we-crossed-25m-arr-next-year-well-get-share-7538895094045696000-Qa7d/"
+      },
+      {
+        "label": "年度增长轨迹（媒体/聚合报道）",
+        "value": "ARR Club 2026-12-16 13:10 UTC（北京时间 21:10）：ARR 从 1 月的 500 万美元、5 月的 1000 万美元、9 月的 1500 万美元，到 11 月的 2000 万美元，再到本次 2500 万美元。公司 11 月 2 日官方新闻稿曾宣布 ARR 达到 2000 万美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.arr.club/signal/peec-ai-crossed-25m-arr-up-5x-this-year-targeting-100m-in-2027"
+      },
+      {
+        "label": "上一里程碑（官方公布）",
+        "value": "GlobeNewswire 2026-11-02 新闻稿：Peec AI 六个月内收入翻倍，ARR 达到 2000 万美元。",
+        "source_type": "官方公布",
+        "source_url": "https://www.globenewswire.com/news-release/2026/11/02/3393511/0/en/peec-ai-doubles-revenue-in-six-months-to-hit-20m-arr.html"
+      }
+    ],
+    "why_it_works": "越来越多用户直接向 AI 助手提问，而不是在搜索引擎里点链接，品牌需要知道自己在 AI 答案里有没有被提到、怎么被描述。Peec AI 把这种需求做成面向营销团队的分析产品。从创始人给出的轨迹看，ARR 在一年内从 500 万美元增长到 2500 万美元，说明这类预算正在形成。",
+    "takeaway": "可以引用的是创始人 LinkedIn 原帖：Peec AI ARR 突破 2500 万美元，明年目标超过 1 亿美元。数字为创始人自述，ARR Club 转述一致；明年超过 1 亿美元是目标，不是已实现收入。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "GEO",
+      "AI搜索分析",
+      "ARR",
+      "创始人自述",
+      "柏林"
+    ],
+    "website": "https://peec.ai",
+    "sources": [
+      "https://www.linkedin.com/posts/mariusmeiners_we-crossed-25m-arr-next-year-well-get-share-7538895094045696000-Qa7d/",
+      "https://www.arr.club/signal/peec-ai-crossed-25m-arr-up-5x-this-year-targeting-100m-in-2027",
+      "https://www.globenewswire.com/news-release/2026/11/02/3393511/0/en/peec-ai-doubles-revenue-in-six-months-to-hit-20m-arr.html"
+    ],
+    "uncertain_points": "LinkedIn 页面从本机 curl 访问返回 451，正文通过网页抓取工具读取，页面只显示「10h」相对时间，发帖时间按帖子 ID 推算。本次 2500 万美元 ARR 没有公司新闻稿，第二来源 ARR Club 是聚合站，转述的是创始人帖子，并非完全独立的核实。ARR 统计口径未说明。Peec AI 此前未被观察站收录。"
+  },
+  {
+    "id": "ramp-60b-ai-finance-ops",
+    "date_collected": "2026-12-17",
+    "status": "update",
+    "type": "profitable",
+    "name": "Ramp",
+    "one_liner": "企业支出管理平台 Ramp 于 12 月 16 日宣布以 780 亿美元估值完成 30 亿美元一级市场融资，由 Coatue 领投，Thrive Capital、Founders Fund 和 TPG 联合领投；公司预计 2026 年底年化收入超过 25 亿美元，并称现金流为正。这是对 10 月 16 日既有条目（估值 600 亿美元、年化收入超过 20 亿美元）的更新。",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Ramp 提供企业卡、账单支付、资金管理和结账等财务软件，收入包括交换费、订阅、利息等。公司同时把内部使用的 AI 工具开放给客户：AI 会计产品 Stack、按任务和成本匹配模型的 Router、协作式 AI 工作区 Glass，以及编程 agent Inspect。官方称本轮资金将加大对金融平台和 AI 产品的投入。",
+    "metrics": [
+      {
+        "label": "融资与估值（官方公布）",
+        "value": "Ramp 新闻稿（PR Newswire，Dec 16, 2026, 09:00 ET，即北京时间 22:00）：「Ramp today announced a $3 billion primary financing round at a $78 billion valuation, led by Coatue Management.」联合领投为 Thrive Capital、Founders Fund 和 TPG；累计股权融资约 80 亿美元。",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+      },
+      {
+        "label": "年化收入与客户（官方公布）",
+        "value": "新闻稿：「It expects to end 2026 with over $2.5 billion in annualized revenue, more than doubling year over year.」年化支付额超过 3500 亿美元，同比增长 170%；客户 10 万家。年化收入包含交换费、订阅、利息和其他收入，不含给客户的激励。",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+      },
+      {
+        "label": "AI 工具使用（官方公布）",
+        "value": "新闻稿：使用 AI 会计产品 Stack 的财务团队月末结账时间最多缩短 60%；Router 今年以来在相同产出下将 Ramp 自身推理成本降低 76%；Inspect 在过去一个月写出了 Ramp 内部 74% 被合并的 pull request。",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+      },
+      {
+        "label": "媒体报道",
+        "value": "TechCrunch 2026-12-16 15:54 UTC（北京时间 23:54）：Ramp 以 780 亿美元估值融资 30 亿美元，估值在六个月内接近翻倍。",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+      }
+    ],
+    "why_it_works": "Ramp 掌握企业支出数据，AI 功能直接嵌在采购、付款、记账和结账流程里。公司这次的说法是把内部用 AI 改造自身运营的工具变成面向客户的产品，包括模型路由和编程 agent。估值从 10 月的 600 亿美元升到 780 亿美元，年化收入预期从超过 20 亿美元升到超过 25 亿美元，说明增长仍在继续，但收入主体仍是金融业务。",
+    "takeaway": "这是对 10 月 16 日 Ramp 条目的更新：官方新闻稿、TechCrunch 和 Bloomberg、Reuters 均有报道。可以引用 780 亿美元估值、30 亿美元融资和「预计 2026 年底年化收入超过 25 亿美元」；后者是公司预期，不是已实现数字。AI 产品单独收入未披露。",
+    "innovation_score": 4,
+    "business_score": 8,
+    "tags": [
+      "费控",
+      "AI会计",
+      "模型路由",
+      "融资",
+      "重大更新"
+    ],
+    "website": "https://ramp.com",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+      "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "https://ramp.com/blog/ramp-at-78-billion"
+    ],
+    "uncertain_points": "Ramp 的收入主体是企业卡交换费、订阅和利息，AI 产品的单独收入未披露，AI 贡献难以拆分。超过 25 亿美元年化收入是公司对 2026 年底的预期。既有条目记录 10 月年化收入超过 20 亿美元、客户 8.5 万家、估值 600 亿美元。"
+  },
+  {
+    "id": "doubao-work-8m-dau-20b-cny-arr",
+    "date_collected": "2026-12-17",
+    "status": "update",
+    "type": "both",
+    "name": "豆包工作",
+    "one_liner": "12 月 16 日，字节跳动 CEO 梁汝波在火山引擎 FORCE 原动力大会上披露：豆包工作上线 4 个月，日活跃用户突破 1200 万；飞书与豆包工作的企业客户 ARR 合计超过 65 亿元。这是对 11 月 19 日既有条目（日活 800 万、豆包工作企业客户 ARR 20 亿元）的更新。",
+    "category": "生产力办公",
+    "region": "中国",
+    "team_type": "大公司",
+    "business_model": "豆包工作是字节跳动面向生产力场景的 AI 办公 agent，与飞书原生融合，共用企业账号和权限体系，可调用飞书中的群聊、文档、会议记录以及多维表格里的经营数据。近期陆续发布操作电脑、多智能体并行、本地文件编辑、目标模式等功能，并支持切换多款第三方模型。投资界称豆包工作、飞书与 TRAE 已实现账号互通、统一订阅。",
+    "metrics": [
+      {
+        "label": "日活与企业 ARR（官方披露，媒体转述）",
+        "value": "新浪科技 2026-12-16：字节跳动 CEO 梁汝波披露，豆包工作上线不到 4 个月，日活用户已突破 1200 万，「飞书和豆包工作的企业客户年度经常性收入（ARR）已突破 65 亿元」。光明网 2026-12-16 16:12、投资界 2026-12-16 18:29、华尔街见闻 17:26 均写作「飞书与豆包工作的企业客户 ARR 合计超过 65 亿元」。",
+        "source_type": "官方披露（媒体转述）",
+        "source_url": "https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehysr1842418.shtml"
+      },
+      {
+        "label": "客户案例（媒体转述公司介绍）",
+        "value": "投资界：以八马茶业为例，7 个本地生活平台的 237 张经营报表每天汇入飞书多维表格，用豆包工作逐店制定广告优化方案后，「广告投资回报率（ROI）因此提升了 61%，实测年化收益超 1700 万」；豆包工作已在上汽、海信、博世、名创优品、瑞幸、海底捞、韵达等企业使用。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://news.pedaily.cn/202612/573306.shtml"
+      },
+      {
+        "label": "背景数据（官方披露，媒体转述）",
+        "value": "华尔街见闻：火山引擎总裁谭待介绍，豆包大模型最新日均 Tokens 调用量达 400 万亿，同比增长 6 倍；截至 11 月底，字节跳动大模型业务 ARR 突破 500 亿元。该数字为大模型业务整体，不是豆包工作收入。",
+        "source_type": "官方披露（媒体转述）",
+        "source_url": "https://awtmt.com/articles/3788280"
+      }
+    ],
+    "why_it_works": "豆包工作的差异点是和飞书的结合：大量企业的文档、群聊和业务表格本来就在飞书里，agent 可以直接读取这些业务上下文去完成具体任务。日活从 11 月的 800 万增长到 1200 万，说明个人使用仍在扩张；企业 ARR 这次改为与飞书合并披露，能看出字节企业 AI 业务的整体规模，但看不到豆包工作单独的收入。",
+    "takeaway": "这是对 11 月 19 日豆包工作条目的更新。可以引用梁汝波 12 月 16 日在 FORCE 大会上披露的两组数字：日活突破 1200 万，飞书与豆包工作企业客户 ARR 合计超过 65 亿元。65 亿元是两款产品合并口径，不能与 11 月豆包工作单独的 20 亿元直接比较，也不能写成豆包工作自身 ARR。",
+    "innovation_score": 4,
+    "business_score": 8,
+    "tags": [
+      "办公智能体",
+      "日活",
+      "企业ARR",
+      "字节跳动",
+      "飞书",
+      "重大更新"
+    ],
+    "website": "https://www.doubao.com/work",
+    "sources": [
+      "https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehysr1842418.shtml",
+      "https://news.pedaily.cn/202612/573306.shtml",
+      "https://awtmt.com/articles/3788280",
+      "https://economy.gmw.cn/2026-12/16/content_39156904.htm",
+      "https://www.tmtpost.com/8243543.html"
+    ],
+    "uncertain_points": "数字来自梁汝波在大会上的发言，由多家媒体转述，未见字节跳动官方博客原文。65 亿元为企业客户 ARR 的飞书与豆包工作合计口径，豆包工作单独的 ARR 未披露；新浪科技写作「已突破 65 亿元」，其他媒体写作「合计超过 65 亿元」。ARR 的计算方法未说明。八马茶业 ROI 提升 61%、年化收益超 1700 万为公司介绍的单个客户案例。"
+  }
+]
