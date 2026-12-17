@@ -1,0 +1,360 @@
+[
+  {
+    "id": "pocket-200m-run-rate-600k-devices-ai-recorder",
+    "date_collected": "2026-12-18",
+    "status": "new",
+    "type": "profitable",
+    "name": "Pocket",
+    "one_liner": "AI 录音硬件公司 Pocket 于 12 月 17 日（美东时间）宣布年化收入运行率突破 2 亿美元，四个月前为 1 亿美元；设备累计售出超过 60 万台，约为 6 月披露数量的五倍，客户覆盖 25 个国家。CEO Akshay Narisetti 在 X 上称从 100 万美元到 1 亿美元用了 7 个月，从 1 亿美元到 2 亿美元用了 4 个月。公司计划明年 1 月 CES 发布能根据笔记自动建议操作的 agent 产品。",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Pocket 销售一款卡片大小的 AI 录音设备，可磁吸在手机背面，用于记录线下会议、通话和讨论，并生成摘要、区分说话人的笔记、后续邮件草稿和待办事项，在 25 个以上国家销售。收入来自硬件销售和软件订阅，CEO 称软件目前占总收入的 30% 至 40%；几个月前推出团队版，现有 1000 多个团队在使用，明年计划推出面向企业的产品。公司投资方包括 Accel、Y Combinator 等。",
+    "metrics": [
+      {
+        "label": "年化收入运行率（官方公布）",
+        "value": "Pocket 新闻稿（GlobeNewswire，SAN FRANCISCO, Dec. 17, 2026）：「today announced that it has surpassed $200 million in annualized revenue run rate, up from $100 million just four months ago. The company has sold more than 600,000 devices and now serves customers across 25 countries.」新闻稿称团队扩大到 50 人。",
+        "source_type": "官方公布",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3423921/0/en/pocket-surpasses-200m-in-annualized-revenue-run-rate-doubling-in-just-four-months.html"
+      },
+      {
+        "label": "增长路径（创始人自述）",
+        "value": "CEO 兼联合创始人 Akshay Narisetti 在 X 发帖（2026-12-17 16:58 UTC，北京时间 12 月 18 日 00:58）：「Pocket just crossed $200M in Annualized Run Rate. It took us 7 months to go from $1M → $100M. It only took us 4 months to get to $200M. There are now 600,000+ Pocket devices out in the world.」官方账号 @Heypocket 同一时间发布相同内容。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/AkshayNarisetti/status/2133607658112667649"
+      },
+      {
+        "label": "销量、软件收入占比与团队版（媒体报道，转述公司）",
+        "value": "TechCrunch 12 月 17 日 9:00 AM PST（北京时间 12 月 18 日 01:00）：售出超过 60 万台设备，「almost five times the number it shared in June」；年化运行率收入 2 亿美元；Narisetti 称软件目前占公司收入的 30% 至 40%，1000 多个团队在使用其软件，公司收入仍主要来自个人用户。公司计划在明年 1 月 CES 发布 agent 产品，可根据笔记建议起草邮件、处理 Slack 消息、安排日程等。",
+        "source_type": "媒体报道",
+        "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+      }
+    ],
+    "why_it_works": "会议、通话和线下讨论里的大量信息不会自动进入软件系统，Pocket 用一个随身硬件把这些对话录下来，再交给 AI 生成笔记和后续动作。硬件负责获客和采集，软件订阅贡献三到四成收入，并开始向团队版扩展。从创始人给出的路径看，年化运行率从 1 亿美元到 2 亿美元只用了 4 个月，说明这类记录设备的需求仍在快速增长。",
+    "takeaway": "这是本窗口商业信号最完整的一条：2 亿美元年化运行率和 60 万台销量同时出现在公司新闻稿、CEO 的 X 帖和 TechCrunch 报道中。引用时要写明年化运行率包含硬件销售，软件只占 30% 至 40%；年化运行率不等于已实现的年度收入。CES 的 agent 产品尚未发布。",
+    "innovation_score": 6,
+    "business_score": 8,
+    "tags": [
+      "AI录音硬件",
+      "年化运行率",
+      "消费硬件",
+      "团队版",
+      "agent"
+    ],
+    "website": "https://heypocket.com",
+    "sources": [
+      "https://www.globenewswire.com/news-release/2026/12/17/3423921/0/en/pocket-surpasses-200m-in-annualized-revenue-run-rate-doubling-in-just-four-months.html",
+      "https://x.com/AkshayNarisetti/status/2133607658112667649",
+      "https://x.com/Heypocket/status/2133607771593650625",
+      "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    ],
+    "uncertain_points": "年化收入运行率的计算方法未披露，且包含硬件销售收入。60 万台为累计销量，公司未披露对应的收入拆分。GlobeNewswire 原文通过 Yahoo Finance 转载页面读取。Pocket 此前未被观察站收录。"
+  },
+  {
+    "id": "otterly-ai-team-blue-majority-acquisition-bootstrapped-geo",
+    "date_collected": "2026-12-18",
+    "status": "new",
+    "type": "profitable",
+    "name": "Otterly.AI（被 team.blue 收购多数股权）",
+    "one_liner": "比利时软件集团 team.blue 于 12 月 17 日宣布收购奥地利 AI 搜索分析（GEO）公司 Otterly.AI 的多数股权，交易金额未披露。Otterly.AI 从未拿过风险投资，CEO Thomas Peham 在采访中称公司「very profitable」，2026 年收入增长六倍，团队接近 30 人；官方称不到两年吸引了超过 4 万名营销从业者使用。",
+    "category": "营销内容",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Otterly.AI 2025 年初由 Thomas Peham、Josef Trauner 和 Klaus-M. Schremser 在奥地利创立，全远程办公，帮助营销团队、品牌和代理机构追踪品牌在 ChatGPT、Claude、Google AI Overviews、Gemini 等 AI 搜索和助手回答中的提及与引用情况，并改进被 AI 引用的内容，按订阅收费。team.blue 旗下有 60 多个品牌，服务 24 个国家的 360 多万家企业，称其支撑 560 万个活跃网站，计划把 Otterly.AI 的工具接入这一渠道。三位创始人保留部分股权并继续管理公司。",
+    "metrics": [
+      {
+        "label": "收购与用户规模（官方公布）",
+        "value": "team.blue 新闻稿（December 17 2026, 09:00 CET，即北京时间 16:00）：「has announced the acquisition of a majority stake in OtterlyAI」；「In less than two years, OtterlyAI has attracted more than 40,000 marketing professionals and has grown 6x in the last 12 months.」收购后 Otterly.AI 与 Metricool、Kolsquare、Windsor.ai、Leadinfo 同属 team.blue 营销产品组合。新闻稿称「No further details about this transaction will be made available.」",
+        "source_type": "官方公布",
+        "source_url": "https://press.team.blue/278038-otterlyai-joins-team-blue-to-help-businesses-be-discovered-in-the-age-of-ai/"
+      },
+      {
+        "label": "盈利与自筹资金（创始人自述，媒体采访）",
+        "value": "Trending Topics 2026 年 12 月 17 日 09:00 采访：Otterly.AI「Not a cent of venture capital」；CEO：「We're very profitable, we grew revenue sixfold this year and expanded the team to nearly 30 people.」关于后续资金：「The plan is to grow from cash flow. We're highly profitable and will stay that way.」资料表列出团队接近 30 人，2027 年计划扩至 60 人，用户超过 4 万名、覆盖 160 多个国家。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.trendingtopics.eu/otterly-ai-exit-team-blue-interview-en/"
+      },
+      {
+        "label": "交易概况（媒体报道）",
+        "value": "Dealroom News 2026-12-17 08:23 UTC（北京时间 16:23）：team.blue 收购 Otterly.AI 多数股权，条款未披露，三位创始人保留股份并留任管理；公司称 2026 年收入增长六倍且高度盈利，未拿风险投资。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182746-team-blue-buys-majority-stake-in-bootstrapped-ai-search-startup-otterly-/"
+      }
+    ],
+    "why_it_works": "用户越来越多地通过 AI 助手找产品和服务，品牌需要知道自己有没有出现在 AI 的回答里。Otterly.AI 是较早做这类分析的工具之一，靠订阅收入自己养活团队，没有依赖融资。对 team.blue 来说，收购的价值在于把 AI 搜索可见度工具卖给它已有的中小企业和代理机构客户。昨天收录的 Peec AI 也在同一赛道，说明 GEO 工具已经出现并购退出。",
+    "takeaway": "可以引用的是 team.blue 12 月 17 日的官方新闻稿和 CEO 采访：多数股权被收购，交易金额未披露；公司未拿风投，收入 2026 年增长六倍，自称高度盈利。收入绝对值和利润额均未披露，「6 倍」是增速，不能换算成收入规模。4 万是「营销从业者」用户数，不等于付费客户数。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "GEO",
+      "AI搜索分析",
+      "收购",
+      "自筹资金",
+      "盈利",
+      "奥地利"
+    ],
+    "website": "https://otterly.ai",
+    "sources": [
+      "https://press.team.blue/278038-otterlyai-joins-team-blue-to-help-businesses-be-discovered-in-the-age-of-ai/",
+      "https://www.trendingtopics.eu/otterly-ai-exit-team-blue-interview-en/",
+      "https://dealroom.co/news/182746-team-blue-buys-majority-stake-in-bootstrapped-ai-search-startup-otterly-/"
+    ],
+    "uncertain_points": "交易金额、持股比例和 Otterly.AI 收入绝对值均未披露。「高度盈利」为 CEO 自述。新闻稿写「grown 6x in the last 12 months」，采访和 Dealroom 写「revenue up sixfold in 2026」，口径略有差异。Otterly.AI 此前未被观察站收录。"
+  },
+  {
+    "id": "kira-35m-series-b-arr-5x-education-ai",
+    "date_collected": "2026-12-18",
+    "status": "new",
+    "type": "profitable",
+    "name": "Kira",
+    "one_liner": "教育 AI 平台 Kira 于 12 月 17 日宣布完成 3500 万美元 B 轮融资，由 NEA 和 Solari Capital 领投，Pearson Ventures、ECMC、AI Fund 等参投，累计融资 5750 万美元。公司称 ARR 在八个月内增长五倍；CEO Andrea Pasinetti 对 Fortune 表示 ARR 已达八位数，净收入留存率接近 300%。",
+    "category": "教育",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Kira 自称教育行业的 AI 操作系统，提供 agent 化的学习管理系统和学生信息系统、课程编写工具、agent 化题库与测评引擎以及 AI 导师，机构可以单独采用，也可以整体替换或叠加在现有系统之上。客户包括全球教育公司、大学、辅导机构、美国学区、州教育部门和各国教育部。公司强调通过调节作业难度让学生保持「有效的困难」，而不是直接给答案。",
+    "metrics": [
+      {
+        "label": "B 轮融资与 ARR 增速（官方公布）",
+        "value": "Kira 新闻稿（Business Wire，Dec 17, 2026）：「today announced $35 million in new funding, with a Series B led by NEA and Solari Capital」；「Kira's annual recurring revenue has grown fivefold in eight months」。萨尔瓦多教育部 11 个月内从 2 万名学习者的试点扩展到约 20 万名学习者的全国推广，到 2027 年年中将覆盖近 4000 所学校、88 万名学习者。",
+        "source_type": "官方公布",
+        "source_url": "https://www.morningstar.com/news/business-wire/20261217343069/kira-raises-35m-in-new-funding-with-series-b-led-by-nea-and-solari-capital-as-ai-adoption-in-education-accelerates"
+      },
+      {
+        "label": "ARR 量级与留存（CEO 自述，媒体报道）",
+        "value": "Fortune（经 Yahoo Finance 转载，Thu, December 17, 2026）：累计融资 5750 万美元；「Pasinetti said ARR is now in eight figures and net revenue retention is close to 300%」；在 Kira 上注册的学生中约 80% 在典型工作日处于活跃状态；公司未披露估值。",
+        "source_type": "创始人自述（媒体报道）",
+        "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-made-schoolwork-too-easy-140000839.html"
+      },
+      {
+        "label": "融资概况（媒体报道）",
+        "value": "Dealroom News 2026-12-17 14:54 UTC（北京时间 22:54）：3500 万美元 B 轮，累计融资 5750 万美元；ARR 八个月增长五倍，目前为八位数，净收入留存率接近 300%。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182917-kira-raises-35m-to-tune-schoolwork-difficulty-with-ai/"
+      }
+    ],
+    "why_it_works": "学校和政府部门采购教育软件时，需要的是能覆盖教学、测评和管理的整套系统，而不只是一个聊天机器人。Kira 把这些功能拆成可组合的模块，既能替换旧系统，也能叠加使用，因此能从试点较快扩展到全国范围的部署。净收入留存率接近 300% 说明老客户在明显增加支出。",
+    "takeaway": "可以引用的是 Kira 新闻稿中的 3500 万美元 B 轮和「ARR 八个月增长五倍」，以及 CEO 对 Fortune 所说的「ARR 已达八位数」。八位数意味着 1000 万到 9999 万美元之间，具体数字未披露，不能写成某个确定金额。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "教育AI",
+      "B轮",
+      "ARR",
+      "净收入留存",
+      "政府部门客户"
+    ],
+    "website": "https://www.kira-learning.com",
+    "sources": [
+      "https://www.morningstar.com/news/business-wire/20261217343069/kira-raises-35m-in-new-funding-with-series-b-led-by-nea-and-solari-capital-as-ai-adoption-in-education-accelerates",
+      "https://finance.yahoo.com/technology/ai/articles/ai-made-schoolwork-too-easy-140000839.html",
+      "https://dealroom.co/news/182917-kira-raises-35m-to-tune-schoolwork-difficulty-with-ai/"
+    ],
+    "uncertain_points": "ARR 只有「八位数」的区间描述，没有具体数值。Business Wire 新闻稿通过 Morningstar 转载页面读取，页面标注时间 3:00 PM，未注明时区。公司官网地址未单独核实。Kira 此前未被观察站收录。"
+  },
+  {
+    "id": "ellipsis-health-70m-series-b-ai-care-manager-sage",
+    "date_collected": "2026-12-18",
+    "status": "new",
+    "type": "profitable",
+    "name": "Ellipsis Health",
+    "one_liner": "医疗 AI 公司 Ellipsis Health 于 12 月 17 日宣布完成 7000 万美元 B 轮融资，由 CVS Health Ventures 和 Salesforce 联合领投，Khosla Ventures 等参投。公司的 AI 语音护理经理 Sage 通过电话和短信联系患者，公司称过去 12 个月增长 8 倍，客户包括 CVS Aetna 和 Duke Health。",
+    "category": "医疗健康",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Ellipsis Health 为健康保险公司和医疗系统提供 AI 语音 agent Sage，用于患者随访、健康评估、项目登记和护理管理，通过电话和短信联系患者、弥补护理缺口，并在需要时把问题转给临床人员。公司 11 月收购了 AI 护理导航公司 Kouper Health，以加强与电子健康档案（EHR）的集成。本轮资金将用于把 Sage 扩展到出院后随访、患者接入和慢病支持。",
+    "metrics": [
+      {
+        "label": "B 轮融资（官方公布）",
+        "value": "Ellipsis Health 新闻稿（Business Wire，Dec 17, 2026）：「today announced a $70 million Series B financing. The round was co-led by CVS Health Ventures and Salesforce, with participation from Khosla Ventures, Greensands Equity, AME Cloud Ventures, E12, Mitsui, and Nemours Children's Hospital.」",
+        "source_type": "官方公布",
+        "source_url": "https://www.morningstar.com/news/business-wire/20261217064709/ellipsis-health-raises-70-million-series-b-to-build-the-ai-clinical-operating-system-for-continuous-care"
+      },
+      {
+        "label": "增长与使用效果（官方公布）",
+        "value": "新闻稿：「Ellipsis works with major healthcare organizations including CVS Aetna and Duke Health, and has grown 8x over the past 12 months」；在客户部署中，Sage 能触达外呼名单中约 60% 以上的患者，患者满意度超过 90%；为护理团队节省数十万小时，处理了数十万个护理缺口。",
+        "source_type": "官方公布",
+        "source_url": "https://www.morningstar.com/news/business-wire/20261217064709/ellipsis-health-raises-70-million-series-b-to-build-the-ai-clinical-operating-system-for-continuous-care"
+      },
+      {
+        "label": "融资概况（媒体报道）",
+        "value": "Dealroom News 2026-12-17 14:14 UTC（北京时间 22:14）：7000 万美元 B 轮，CEO Mainul Mondal 向 Axios Pro 确认由 CVS Health Ventures 和 Salesforce 联合领投；公司一年多前发布 Sage 时获得同一批投资方支持的 4500 万美元融资；11 月收购 Kouper Health。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182891-ellipsis-health-raises-70m-series-b-to-scale-its-ai-care-manager/"
+      }
+    ],
+    "why_it_works": "患者出院或两次就诊之间，保险公司和医院很难持续跟进，人工电话随访成本高、覆盖有限。Sage 用语音 agent 批量联系患者，把需要人工处理的问题交给临床人员。CVS 旗下投资部门和 Salesforce 联合领投，加上 CVS Aetna、Duke Health 等具名客户，说明这类语音护理工具已经进入大型医疗机构。",
+    "takeaway": "可以引用的是公司新闻稿：7000 万美元 B 轮，过去 12 个月增长 8 倍。增长 8 倍没有说明是收入、合同额还是其他指标，收入绝对值未披露，不能据此推断收入规模。",
+    "innovation_score": 5,
+    "business_score": 6,
+    "tags": [
+      "医疗AI",
+      "语音agent",
+      "护理管理",
+      "B轮",
+      "收购"
+    ],
+    "website": "https://www.ellipsishealth.com",
+    "sources": [
+      "https://www.morningstar.com/news/business-wire/20261217064709/ellipsis-health-raises-70-million-series-b-to-build-the-ai-clinical-operating-system-for-continuous-care",
+      "https://dealroom.co/news/182891-ellipsis-health-raises-70m-series-b-to-scale-its-ai-care-manager/"
+    ],
+    "uncertain_points": "「增长 8 倍」的指标口径未说明；收入、客户数量和估值未披露。触达率和满意度为公司口径。Business Wire 新闻稿通过 Morningstar 转载页面读取。Ellipsis Health 此前未被观察站收录。"
+  },
+  {
+    "id": "lionsbot-84-4m-series-b2-freudenberg-cleaning-robots",
+    "date_collected": "2026-12-18",
+    "status": "new",
+    "type": "profitable",
+    "name": "LionsBot",
+    "one_liner": "新加坡清洁机器人公司 LionsBot 于 12 月 17 日宣布获得德国工业集团 Freudenberg 8440 万美元的 B2 轮股权投资，用于扩充清洁机器人产品线，并通过子公司 Griffin Labs 开发人形机器人和机械臂。公司称已在 40 多个国家售出超过 8000 台机器人，部署在樟宜机场、法兰克福机场以及宜家、家乐福门店等场所。",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "LionsBot 2018 年成立，研发并制造面向机场、医院、商场和仓库等商业场景的自主清洁机器人，通过 40 多个国家的经销商销售。公司今年推出了拖地机器人和扫地机器人，计划未来两年发布多款覆盖新清洁场景的机器人。具身智能子公司 Griffin Labs 在开发马桶清洁机械臂和半人形机器人，并称已开发自有的视觉-语言-动作（VLA）模型。公司仍以 2027 年底前后在美国上市为目标。",
+    "metrics": [
+      {
+        "label": "B2 轮融资（公司公告，媒体报道）",
+        "value": "The Business Times 2026 年 12 月 17 日 05:22 PM（新加坡时间，北京时间同为 17:22）：「LionsBot has raised US$84.4 million in a Series B2 funding round from German industrial conglomerate Freudenberg Group.」公司当天发布公告；此前 2023 年 1 月完成 1700 万美元 A 轮，2025 年 4 月完成 2140 万美元 B1 轮；本轮超过 CEO Dylan Ng 今年早些时候提出的约 5000 万美元目标。",
+        "source_type": "公司公告（媒体报道）",
+        "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+      },
+      {
+        "label": "销量与部署（公司披露，媒体报道）",
+        "value": "The Business Times：已在 40 多个国家售出超过 8000 台机器人，部署地点包括樟宜机场、法兰克福机场以及宜家、家乐福门店；带机械臂的自主马桶清洁设备正在新加坡圣淘沙名胜世界的 Symbiosis AI 生活实验室测试。",
+        "source_type": "公司披露（媒体报道）",
+        "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+      },
+      {
+        "label": "融资概况（媒体报道）",
+        "value": "Dealroom News 2026-12-17 09:41 UTC（北京时间 17:41）：LionsBot 获得 Freudenberg 8440 万美元 B 轮投资，资金还将用于通过 Griffin Labs 研发行人形机器人和机械臂。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/"
+      }
+    ],
+    "why_it_works": "商业清洁是人力成本高、重复性强的工作，清洁机器人已经在机场、医院和商场形成可销售的产品。LionsBot 先靠地板清洁机器人积累部署量和运营数据，再向机械臂和人形机器人扩展。产业集团 Freudenberg 的投资和超过 8000 台的销量，说明这是一家已有规模化交付的机器人公司。",
+    "takeaway": "可以引用的是公司 12 月 17 日公告、The Business Times 和 Dealroom 的报道：Freudenberg 投资 8440 万美元，累计售出超过 8000 台。收入和利润未披露；人形机器人和机械臂仍处于开发和测试阶段，不能写成已规模化销售。",
+    "innovation_score": 4,
+    "business_score": 7,
+    "tags": [
+      "清洁机器人",
+      "具身智能",
+      "B轮",
+      "产业资本",
+      "新加坡"
+    ],
+    "website": "https://www.lionsbot.com",
+    "sources": [
+      "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+      "https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/"
+    ],
+    "uncertain_points": "Dealroom 写作 Series B，The Business Times 写作 Series B2，本条采用公司口径 B2。Dealroom 称 Freudenberg「led」，The Business Times 只写投资来自 Freudenberg，未说明是否有其他投资方。收入未披露。LionsBot 此前未被观察站收录。"
+  },
+  {
+    "id": "vertical-15m-seed-autonomous-hardware-engineer",
+    "date_collected": "2026-12-18",
+    "status": "new",
+    "type": "innovative",
+    "name": "Vertical",
+    "one_liner": "英国 AI 实验室 Vertical 于 12 月 17 日走出隐身，宣布完成 1500 万美元种子轮融资，由 Founders Fund 和 Creandum 领投。公司开发云端「自主工程师」，能在工程师现有软件中连续运行，从设计、仿真设置到分析结果、改进设计，并用物理规律校验结果；发布时已有分布在欧美的 5 家客户，并与约 200 个工程设计伙伴合作过。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Vertical 面向航空航天、国防、先进能源和机器人等硬件工程团队，让 AI agent 承担完整的工程目标，包括无人机气动优化、发射期间卫星稳定性评估、核反应堆安全分析等。系统在云端运行，嵌入工程师已有的软件，小团队可以同时监督多个 agent。约 40% 的早期团队成员有 F1 或 F1 车队工作经历。客户是否付费、合同金额未披露。",
+    "metrics": [
+      {
+        "label": "种子轮与客户（媒体报道，转述公司）",
+        "value": "SiliconANGLE 12 月 17 日 11:35 EST（北京时间 12 月 18 日 00:35）：「announced its launch today with $15 million in seed funding led by Founders Fund and Creandum」；「The company launches with five customers across Europe and the United States, including aerospace, space, fusion and fission.」",
+        "source_type": "媒体报道",
+        "source_url": "https://siliconangle.com/2026/12/17/vertical-launches-with-15m-to-build-tireless-autonomous-hardware-engineer/"
+      },
+      {
+        "label": "设计伙伴与团队（媒体报道）",
+        "value": "Dealroom News 2026-12-17 12:17 UTC（北京时间 20:17）：发布时有 5 家客户，曾与约 200 个工程设计伙伴合作；CEO Peter Dolan 与前 Aston Martin F1 计算流体力学负责人 Gaëtan Didier、前 Google DeepMind 研究员 David Khosid 共同创立；该轮在同类英国种子轮中位于 99 百分位以上。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/182845-vertical-raises-15m-seed-to-build-an-autonomous-engineer/"
+      },
+      {
+        "label": "团队背景（媒体报道）",
+        "value": "Tech.eu 2026 年 12 月 17 日 12:00：标题称由 F1 和 DeepMind 背景的团队创立，融资 1500 万美元，用于打造自主工程师。",
+        "source_type": "媒体报道",
+        "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
+      }
+    ],
+    "why_it_works": "硬件工程中的仿真设置、结果分析和设计迭代耗时长，而且需要物理校验。Vertical 的思路是让 agent 自己跑完整个工程循环，并用物理规律检查结果，工程师负责设定目标和审核。走出隐身时就有 5 家客户和约 200 个设计伙伴，说明这类需求已经有早期使用者，但能否稳定处理安全关键的工程任务仍待验证。",
+    "takeaway": "这是一条创新案例：产品形态是能独立完成工程循环的「自主工程师」，并有多家媒体报道。商业信号有限：只有种子轮金额和客户数量，客户是否付费、收入均未披露。",
+    "innovation_score": 7,
+    "business_score": 4,
+    "tags": [
+      "工程agent",
+      "硬件设计",
+      "仿真",
+      "种子轮",
+      "英国"
+    ],
+    "website": "",
+    "sources": [
+      "https://siliconangle.com/2026/12/17/vertical-launches-with-15m-to-build-tireless-autonomous-hardware-engineer/",
+      "https://dealroom.co/news/182845-vertical-raises-15m-seed-to-build-an-autonomous-engineer/",
+      "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
+    ],
+    "uncertain_points": "Dealroom 称公司为 Vertical Intelligence，SiliconANGLE 写作 Vertical Labs Ltd.，名称写法不一。5 家客户是否付费未说明。官网地址未核实，website 留空。Vertical 此前未被观察站收录。"
+  },
+  {
+    "id": "alibaba-ai-cloud-qwenwork-17918m-q2-fy2027",
+    "date_collected": "2026-12-18",
+    "status": "update",
+    "type": "both",
+    "name": "阿里巴巴（AI 云与千问办公）",
+    "one_liner": "12 月 17 日，阿里方面透露，在新一代视频生成模型 HappyWan 的推动下，阿里巴巴 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成本财年（至 2027 年 3 月底）目标；HappyWan 12 月 8 日上线后，阿里视频模型单日收入在一周内增长 250%。这是对 11 月 20 日既有条目（季度 AI 相关产品收入 179.18 亿元）的更新。",
+    "category": "企业服务",
+    "region": "中国",
+    "team_type": "大公司",
+    "business_model": "阿里 MaaS 收入主要来自模型 API 调用和 AI 原生软件订阅，其中绝大部分来自企业付费调用模型 API，且以自研模型为主。HappyWan 由阿里 ATH 多模态生成实验室打造，单次可生成最长 45 秒、含对白和配乐的视频，最多支持 70 个参考素材，API 价格每秒 0.3 元起，发布当天国内外已有 40 多家 AI 创作平台接入，包括 Higgsfield、剪映、即梦、Runway、CapCut 等。上海证券报称 12 月 9 日 ATH 下设企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队。",
+    "metrics": [
+      {
+        "label": "MaaS ARR（公司披露，媒体转述）",
+        "value": "证券时报网 2026-12-17 19:42：「12月17日，阿里方面最新透露……阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。」IT之家 2026-12-17 19:17 引央广网报道，写作「阿里巴巴宣布」。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://www.stcn.com/article/detail/4385850.html"
+      },
+      {
+        "label": "增长轨迹（媒体报道）",
+        "value": "上海证券报（经新浪财经转载）：今年 5 月阿里在财报会上首次披露 MaaS ARR 为 80 亿元，并提出财年底 300 亿元目标；8 月达到 160 亿元；12 月中旬增至 300 亿元，「7个月，收入规模增长近3倍」。",
+        "source_type": "媒体报道",
+        "source_url": "https://cj.sina.com.cn/articles/view/7517400647/1c0126e4705909gqbx"
+      },
+      {
+        "label": "视频模型收入变化（公司披露，媒体转述）",
+        "value": "证券时报网：HappyWan 上线后，阿里视频模型单日收入在一周时间内增长 250%；发布当天国内外已有 40 多家 AI 创作平台接入。AI 视频创作平台跳跃视界 CEO 梁彪称，接入后创作者对 HappyWan 的调用消耗量一天涨了近十倍。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://www.stcn.com/article/detail/4385850.html"
+      },
+      {
+        "label": "收入结构（公司披露，媒体转述）",
+        "value": "IT之家：阿里方面透露，MaaS 收入主要来自模型 API 调用和 AI 原生软件订阅，其中绝大部分来自企业付费调用模型 API，且以自研模型为主。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://www.ithome.com/1/043/708.htm"
+      }
+    ],
+    "why_it_works": "阿里把模型能力以 API 形式卖给企业和开发者，收入随调用量增长。HappyWan 用较长的单次生成时长、多参考素材和较低的按秒价格吸引视频创作平台接入，带动视频模型调用，进而推动整体 MaaS ARR 提前达到财年目标。MaaS ARR 从 5 月的 80 亿元到 12 月的 300 亿元，说明企业为模型调用付费的规模在快速扩大。",
+    "takeaway": "这是对 11 月 20 日阿里巴巴条目的更新。可以引用多家媒体转述的「阿里方面透露」：MaaS ARR 突破 300 亿元。300 亿元是模型与应用服务的年化经常性收入，与 11 月业绩中单季 AI 相关产品收入 179.18 亿元口径不同，不能直接比较；视频模型单日收入增长 250% 是单日口径。",
+    "innovation_score": 4,
+    "business_score": 8,
+    "tags": [
+      "MaaS",
+      "ARR",
+      "视频生成",
+      "HappyWan",
+      "阿里巴巴",
+      "重大更新"
+    ],
+    "website": "https://www.alibabagroup.com/",
+    "sources": [
+      "https://www.stcn.com/article/detail/4385850.html",
+      "https://www.ithome.com/1/043/708.htm",
+      "https://cj.sina.com.cn/articles/view/7517400647/1c0126e4705909gqbx",
+      "https://m.21jingji.com/article/20261217/herald/0bd2e9f1d03c85ba3e1c157c0bab2ec8.html"
+    ],
+    "uncertain_points": "数字来自「阿里方面透露」或「阿里巴巴宣布」，由证券时报、央广网、IT之家、上海证券报等媒体报道，未见阿里巴巴官方公告原文。MaaS ARR 的计算方法和统计时点未说明。300 亿元包含模型 API 和 AI 原生软件订阅，应用层收入占比未拆分。上海证券报称部分企业削减其他视频模型采购、转向 HappyWan，属于媒体引述的行业分析。"
+  }
+]
