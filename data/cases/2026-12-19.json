@@ -1,0 +1,281 @@
+[
+  {
+    "id": "glean-arr-near-400m-databricks-informal-talks",
+    "date_collected": "2026-12-19",
+    "status": "new",
+    "type": "profitable",
+    "name": "Glean",
+    "one_liner": "企业 AI 搜索公司 Glean 的年化经常性收入（ARR）在过去六个月增长约 30%，达到约 4 亿美元。The Information 于 12 月 17 日（美东时间）援引两名直接知情人士报道，并称 Databricks 今年早些时候曾与 Glean 进行非正式收购洽谈，但没有推进。Glean 未公开确认该 ARR 数字。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Glean 索引客户在 250 多个企业应用中的数据，构建「enterprise graph」，帮助员工查找信息并运行 AI agent，面向企业按订阅收费。Dealroom 称公司成立近八年，CEO Arvind Jain 曾是 Google 搜索工程师，公司员工超过 1,500 人；18 个月前估值 70 亿美元。",
+    "metrics": [
+      {
+        "label": "ARR（媒体报道，引知情人士）",
+        "value": "Dealroom News 2026-12-18 07:11 UTC（北京时间 15:11），转述 The Information：「Glean's annual recurring revenue rose about 30% in the past six months to roughly $400 million, implying around $30 million in monthly revenue, two people with direct knowledge said. The figure follows $200 million in ARR in December 2025 and $300 million in May 2026.」",
+        "source_type": "媒体报道（转述The Information）",
+        "source_url": "https://dealroom.co/news/183144-databricks-held-informal-talks-to-buy-glean-as-arr-nears-400m/"
+      },
+      {
+        "label": "Databricks 非正式洽谈（媒体报道）",
+        "value": "同一报道：「Databricks held informal discussions earlier this year about acquiring Glean, the enterprise AI search startup, but the talks didn't advance, according to a person familiar with the matter. The potential price was undisclosed.」",
+        "source_type": "媒体报道（转述The Information）",
+        "source_url": "https://dealroom.co/news/183144-databricks-held-informal-talks-to-buy-glean-as-arr-nears-400m/"
+      },
+      {
+        "label": "原始报道线索（X 帖转述）",
+        "value": "The Information 记者 @validapau 于 2026-12-18 00:44 UTC（北京时间 08:44）发帖：「Who will buy Glean? Databricks had informal M&A talks with Glean earlier this year. Or other big software firms that's interested too? Its business is still growing and its ARR is up 30% to close to $400M now.」链接指向 The Information 文章「software-giants-squeezing-glean」。",
+        "source_type": "媒体报道",
+        "source_url": "https://x.com/validapau/status/2133725121768485257"
+      }
+    ],
+    "why_it_works": "企业员工每天要在大量内部系统之间找资料，Glean 把这些数据接成一个统一的搜索和 agent 入口，卖给大型企业。ARR 从 2025 年 12 月的 2 亿美元到 2026 年 5 月的 3 亿美元、再到约 4 亿美元，显示这条路径仍在增长。但报道同时指出，Anthropic、OpenAI 和多数大型软件公司都推出了类似产品，企业应用方也在收紧外部 AI agent 访问客户数据的条件，上下文层正在成为大公司争夺的位置。",
+    "takeaway": "可以引用的是媒体援引知情人士的 ARR 口径：约 4 亿美元，六个月增长约 30%，此前为 2025 年 12 月 2 亿美元、2026 年 5 月 3 亿美元。公司没有公开确认。Databricks 的洽谈是「informal」且没有推进，不能写成收购要约或成交。",
+    "innovation_score": 5,
+    "business_score": 8,
+    "tags": [
+      "企业搜索",
+      "ARR",
+      "Databricks",
+      "收购传闻",
+      "企业agent"
+    ],
+    "website": "https://www.glean.com",
+    "sources": [
+      "https://dealroom.co/news/183144-databricks-held-informal-talks-to-buy-glean-as-arr-nears-400m/",
+      "https://www.theinformation.com/articles/software-giants-squeezing-glean",
+      "https://x.com/validapau/status/2133725121768485257"
+    ],
+    "uncertain_points": "ARR 约 4 亿美元来自 The Information 援引的两名匿名知情人士，不是公司披露；The Information 原文页面抓取返回 403，内容依据 Dealroom 转述和记者 X 帖核对。Glean 发言人是否置评未能从原文确认。洽谈发生在「今年早些时候」，窗口内的新信息是报道本身。Glean 此前未被观察站收录。"
+  },
+  {
+    "id": "savitar-45m-rmb-capitalworks-ai-utilities-operating-system",
+    "date_collected": "2026-12-19",
+    "status": "new",
+    "type": "profitable",
+    "name": "Savitar Enterprises",
+    "one_liner": "面向能源和公用事业的「AI-native operating system」公司 Savitar Enterprises 于 12 月 18 日（美东时间）宣布获得 RMB Capitalworks 4500 万美元投资。公司称集团连续三年每年增长 45%，90% 收入来自复购或现有客户，已服务美国前十大公用事业运营商中的五家，员工约 500 人。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Savitar 由三块业务组成：Paxon Energy & Infrastructure 提供现场工程、巡检和管道完整性服务；Epik Solutions 通过 View360 平台做流程编排和运营可视；Sequantix 提供面向能源和公用事业流程的领域 AI 与分析。公司把现场作业、工作流和 AI 分析合成一套系统，帮助运营商决定先检查和维修哪些资产。收入很大一部分来自现场工程服务，而非纯软件订阅。",
+    "metrics": [
+      {
+        "label": "融资与经营指标（官方新闻稿）",
+        "value": "GlobeNewswire，PLEASANT HILL, Calif., Dec. 18, 2026：「today announced a US$45 million investment from RMB Capitalworks」。经营指标：「Consistent annual group growth of 45% over the past three years.」「90% of revenue generated from repeat or existing customers.」「Already serving five of the top 10 U.S. utility operators.」「Approximately 500 employees」。",
+        "source_type": "官方新闻稿",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities.html"
+      },
+      {
+        "label": "客户收入预期与历史开票（公司自述）",
+        "value": "同一新闻稿：「Savitar management expects to generate US$200 million over the next three years from a relationship with a major U.S. energy utility dating back to 2017, subject to program execution and customer authorizations. Since 2022, Savitar has also billed more than US$100 million through its relationship with a major multi-state U.S. gas and electric utility」。",
+        "source_type": "公司自述",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities.html"
+      },
+      {
+        "label": "媒体报道",
+        "value": "SiliconANGLE 12 月 18 日 09:00 EST（北京时间 22:00）：「it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities.」并复述 45% 年增长、90% 复购收入、2 亿美元预期和超过 1 亿美元开票。Livemint、Business Standard、Dealroom 同日报道。",
+        "source_type": "媒体报道",
+        "source_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
+      }
+    ],
+    "why_it_works": "电网、燃气管道等基础设施老化，整体更换成本太高，运营商需要更有效地巡检和维护现有资产。Savitar 把现场巡检队伍、工作流软件和 AI 风险分析绑在一起，现场采集的数据进入系统，再决定维修优先级。连续三年 45% 的增长和 90% 的复购收入说明大型公用事业客户在持续加单，但这些数字是集团口径，包含现场服务收入。",
+    "takeaway": "可引用的是公司新闻稿中的 4500 万美元投资、连续三年 45% 增长、90% 收入来自复购客户，以及自 2022 年以来对一家多州公用事业客户开票超过 1 亿美元。未来三年 2 亿美元是管理层预期，附带执行和客户授权条件，不能当作已实现收入。公司未披露收入总额，AI 软件在收入中的占比也未披露。",
+    "innovation_score": 4,
+    "business_score": 7,
+    "tags": [
+      "能源公用事业",
+      "AI运营系统",
+      "融资",
+      "现场服务",
+      "基础设施"
+    ],
+    "website": "https://www.savitarenterprises.com/",
+    "sources": [
+      "https://www.globenewswire.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities.html",
+      "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+      "https://dealroom.co/news/183360-savitar-raises-45m-to-scale-ai-operating-system-for-utilities/"
+    ],
+    "uncertain_points": "收入总额、利润和 AI 软件收入占比均未披露；增长和复购比例为公司自述。业务含大量现场工程服务，AI 属性主要体现在 Sequantix 分析和「AI-native operating system」定位。2 亿美元为前瞻性预期。Savitar 此前未被观察站收录。"
+  },
+  {
+    "id": "growth-verse-tokyo-ipo-ai-agent-revenue-3-7b-yen",
+    "date_collected": "2026-12-19",
+    "status": "new",
+    "type": "profitable",
+    "name": "GROWTH VERSE",
+    "one_liner": "日本 AI agent 公司 GROWTH VERSE 于 12 月 18 日在东京证券交易所 Growth 市场上市，证券代码 710A，公募募资约 10.96 亿日元。公司 2026 年 9 月财年收入 37.48 亿日元，约为上年的两倍，并实现营业利润 9.88 亿日元；首日开盘价 1800 日元，比发行价 1890 日元低 4.8%。",
+    "category": "客服销售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "GROWTH VERSE 2021 年 6 月成立，提供两类 AI agent：帮助客户企业提升销售的「レベニューグロースAI Agent」（收入占比约 56%），以及改善客户体验、减少劳动密集型工作的「CX AI Agent」（约 44%）。产品包括营销工具 AIMSTAR、门店数据分析的ミセシル和 Zero，以及语音自动应答的电话放送局。公司通过并购获得行业客户和业务，再叠加 AI agent，收入以月费和运维合同为主。员工 118 人。",
+    "metrics": [
+      {
+        "label": "上市（公司公告）",
+        "value": "公司新闻稿（PR TIMES，2026-12-18）：「本日2026年12月18日をもちまして、東京証券取引所グロース市場へ新規上場いたしました」。",
+        "source_type": "官方公布",
+        "source_url": "https://straightpress.jp/company_news/detail?pr=000000242.000091540"
+      },
+      {
+        "label": "收入与利润（招股文件，媒体摘要）",
+        "value": "IPO 信息站 ipo-navi 依据有价证券届出书摘要：「売上収益は、2024年9月期の864百万円から、2025年9月期に1,873百万円、2026年9月期には3,748百万円へと急速な増収基調を維持しています。」「2026年9月期には営業利益988百万円を計上し、大幅な黒字転換を達成しています。」该站注明摘要由生成 AI 生成。",
+        "source_type": "媒体报道（转述招股文件）",
+        "source_url": "https://ipo-navi.jp/company/growth-verse"
+      },
+      {
+        "label": "首日表现（媒体报道）",
+        "value": "日本経済新聞 2026 年 12 月 18 日 20:16：「初値は1800円と公開価格の1890円を4.8%下回った。終値は1736円だった。」Dealroom 称募资约 10.962 亿日元（约 681 万美元）。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.nikkei.com/article/DGXZQOUC17CJF0X11C26A2000000/"
+      }
+    ],
+    "why_it_works": "GROWTH VERSE 的做法是先用并购拿到营销、门店和电话客服等已有业务的客户与行业数据，再把 AI agent 放进这些场景，向企业按月收费。收入从 2024 年 9 月财年的 8.64 亿日元增至 2026 年 9 月财年的 37.48 亿日元，并在最近一个财年扭亏。增长中有并购并表的贡献，不能全部算作内生增长。",
+    "takeaway": "可以引用的是上市日、2026 年 9 月财年收入 37.48 亿日元和营业利润 9.88 亿日元，以及首日破发。收入翻倍部分来自并购并表。财务数字来自第三方网站对招股文件的 AI 摘要，引用前最好对照原始有价证券届出书。",
+    "innovation_score": 4,
+    "business_score": 7,
+    "tags": [
+      "AI agent",
+      "IPO",
+      "日本",
+      "并购增长",
+      "营销与客服"
+    ],
+    "website": "https://growth-verse.ai",
+    "sources": [
+      "https://straightpress.jp/company_news/detail?pr=000000242.000091540",
+      "https://ipo-navi.jp/company/growth-verse",
+      "https://www.nikkei.com/article/DGXZQOUC17CJF0X11C26A2000000/",
+      "https://dealroom.co/news/183177-ai-agent-maker-growth-verse-raises-6-81m-in-cool-tokyo-ipo/"
+    ],
+    "uncertain_points": "收入和营业利润数字来自 ipo-navi 对招股文件的生成式 AI 摘要，未直接核对原始届出书；Dealroom 给出的 37.5 亿日元收入与之基本一致。收入增长含并购并表。上市批准在 11 月 18 日，窗口内的事件是 12 月 18 日上市。GROWTH VERSE 此前未被观察站收录。"
+  },
+  {
+    "id": "postiz-mrr-571k-chatgpt-for-marketing",
+    "date_collected": "2026-12-19",
+    "status": "new",
+    "type": "profitable",
+    "name": "Postiz",
+    "one_liner": "开源社交媒体排期工具 Postiz 的创始人 Nevo David 在仪表盘截图中显示，月经常性收入（MRR）从 12 月 10 日的 546,026.87 美元升至 12 月 17 日的 571,471.55 美元，一周增加 25,445 美元，年化接近 686 万美元。Indie Hackers 于北京时间 12 月 18 日清晨刊发报道。创始人 12 月 18 日（北京时间 12 月 19 日 02:53）称 Postiz 入选 ChatGPT for Marketing。",
+    "category": "营销内容",
+    "region": "海外",
+    "team_type": "独立开发者",
+    "business_model": "Postiz 是开源的社交媒体排期和发布工具，面向创作者、代理机构和团队，按订阅收费，月付 Standard 套餐 29 美元。产品也定位为可由 Claude、ChatGPT 等通过 MCP 或命令行调用的 agent 化排期工具。创始人公开目标是在 12 月底前达到 700 万美元 ARR。",
+    "metrics": [
+      {
+        "label": "MRR（创始人仪表盘，媒体转述）",
+        "value": "Indie Hackers，December 17, 2026：「In the past week, Postiz added $25,445 in monthly recurring revenue.」Seven days in, he's already up to $571,471.55 a month. Multiply that by 12 and you get just under $6.86 million a year.」数据来源标注为「Nevo David's dashboards on X, Dec 10 and 17, 2026」。同时免费试用数从 11 月峰值 2,400 降至 1,323。",
+        "source_type": "创始人自述（经媒体转述）",
+        "source_url": "https://www.indiehackers.com/post/numbers/a-founder-says-revenue-is-climbing-slowly-his-app-added-25k-in-mrr-in-a-week-HFWwrzHTF3edCXfesW4Y"
+      },
+      {
+        "label": "ChatGPT for Marketing 入选（创始人自述）",
+        "value": "Nevo David（@wickedguro）2026-12-18 18:53 UTC（北京时间 12 月 19 日 02:53）：「Postiz has been selected for @ChatGPT for Marketing!!!! Super excited to be the first social media scheduler there. Huge step for Postiz as we go from an indie hacker tool to a (soon) $7m ARR company.」",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/wickedguro/status/2133999134847967495"
+      }
+    ],
+    "why_it_works": "多平台发帖的排期需求稳定，Postiz 用开源降低试用门槛，再把产品接到 AI 助手的调用入口上。创始人持续公开仪表盘，使收入变化可被社区追踪。试用数在下降，但 MRR 仍在上升，说明付费转化或留存抵消了新增试用减少的影响，这一点尚无分群数据证实。",
+    "takeaway": "可以引用的是创始人仪表盘显示的 MRR 571,471.55 美元，以及一周增加 25,445 美元。700 万美元 ARR 是目标，尚未达到。MRR 为创始人自述，未经第三方审计。",
+    "innovation_score": 4,
+    "business_score": 7,
+    "tags": [
+      "社交媒体排期",
+      "MRR",
+      "独立开发者",
+      "开源",
+      "ChatGPT"
+    ],
+    "website": "https://postiz.com",
+    "sources": [
+      "https://www.indiehackers.com/post/numbers/a-founder-says-revenue-is-climbing-slowly-his-app-added-25k-in-mrr-in-a-week-HFWwrzHTF3edCXfesW4Y",
+      "https://x.com/wickedguro/status/2133999134847967495"
+    ],
+    "uncertain_points": "创始人发布仪表盘的 X 帖时间为 2026-12-17 17:11 UTC（北京时间 12 月 18 日 01:11），早于窗口起点约 3 小时；Indie Hackers 文章页面日期为 12 月 17 日，此前记录的发布时间 21:36 UTC 对应北京时间 12 月 18 日 05:36，在窗口内。若按原始披露时间计，这条处于窗口边缘。MRR 为创始人自述。Postiz 此前未被观察站收录。"
+  },
+  {
+    "id": "zeno-wolters-kluwer-acquisition-up-to-30m-euro-legal-ai",
+    "date_collected": "2026-12-19",
+    "status": "new",
+    "type": "profitable",
+    "name": "Zeno（被 Wolters Kluwer 收购）",
+    "one_liner": "Wolters Kluwer 于 12 月 18 日宣布签署并完成对荷兰法律 AI 初创公司 Zeno 的收购，交易最高 3000 万欧元，其中 2000 万欧元为预付款，其余与业绩目标挂钩。Zeno 服务荷兰 200 多家律所，预计到 2026 年底 ARR 超过 300 万欧元，34 名员工将全部加入。",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Zeno 位于鹿特丹，为律所提供法律检索、审查和起草的 agent 化 AI，把原始法律、案件文件和律所资料放在一个系统中。Wolters Kluwer 计划把 Zeno 的技术与自身法律内容以及 Libra 法律 AI 工作区结合，Zeno 团队将组成新的 Labs 小组。",
+    "metrics": [
+      {
+        "label": "收购条款与 ARR（收购方官方公布）",
+        "value": "Wolters Kluwer 新闻，December 18, 2026：「signed and completed an agreement to acquire Zeno, a Dutch legal AI startup, for up to €30 million, of which €20 million is an upfront payment and the balance is a deferred consideration contingent upon reaching certain performance targets.」「Zeno serves over 200 law firms in the Netherlands.」「It is expected to reach annual recurring revenues (ARR) of over €3 million by year-end 2026. All 34 employees will join」。",
+        "source_type": "官方公布",
+        "source_url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno"
+      },
+      {
+        "label": "媒体报道",
+        "value": "Dealroom News「Wolters Kluwer buys Dutch legal AI startup Zeno for up to €30M」；dpa international 同日报道。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/183361-wolters-kluwer-buys-dutch-legal-ai-startup-zeno-for-up-to-30m/"
+      }
+    ],
+    "why_it_works": "法律检索依赖权威内容，通用 AI 工具难以保证引用准确。Zeno 在荷兰律所中积累了 200 多家客户，Wolters Kluwer 则拥有法律内容和 Libra 工作区，收购把 AI 检索能力和权威内容放到一起。交易规模不大，但条款公开，并给出了 ARR 预期。",
+    "takeaway": "可引用的是最高 3000 万欧元、其中 2000 万欧元预付，以及超过 200 家律所客户。「ARR 超过 300 万欧元」是到 2026 年底的预期，不是已实现数字。",
+    "innovation_score": 4,
+    "business_score": 6,
+    "tags": [
+      "法律AI",
+      "收购",
+      "荷兰",
+      "Wolters Kluwer"
+    ],
+    "website": "https://zeno.law/",
+    "sources": [
+      "https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno",
+      "https://dealroom.co/news/183361-wolters-kluwer-buys-dutch-legal-ai-startup-zeno-for-up-to-30m/"
+    ],
+    "uncertain_points": "ARR 为收购方给出的预期；当前 ARR 未披露。Zeno 此前未被观察站收录。"
+  },
+  {
+    "id": "pickle-korea-mini-app-600k-creations-personal-agent",
+    "date_collected": "2026-12-19",
+    "status": "new",
+    "type": "innovative",
+    "name": "Pickle（韩国个人 AI agent）",
+    "one_liner": "韩国个人 AI agent Pickle 的 CEO 朴采根（Park Chae-geun）于 12 月 18 日在首尔「Agentic AI Connect 2026」上表示，用户可通过对话生成自己应用的「迷你应用」功能上线两周（15 天）内，用户已创建 60 万个迷你应用；Pickle 上线 50 天内获得 100 万用户，经由 Pickle 访问的网站超过 18 万个。团队 6 人。",
+    "category": "生产力办公",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Pickle 是可以替用户打电话订餐厅、下单、处理文档的个人 AI agent。迷你应用让用户用对话生成管理幼儿园通知、查看旅行路线等定制小软件。此前报道称公司计划 2027 年上半年推出付费订阅，目前收入规模很小。",
+    "metrics": [
+      {
+        "label": "迷你应用与用户（CEO 自述，媒体报道）",
+        "value": "Yonhap Infomax 2026.12.18 14:41：「Just two weeks after the launch of the 'mini app' feature ... Pickle ... has seen 600,000 apps created by users.」副标题：「1 Million Users Secured 50 Days After Pickle's Launch」「600,000 Mini Apps Created in 15 Days」。经由 Pickle 访问的网站超过 180,000 个。",
+        "source_type": "创始人自述（经媒体转述）",
+        "source_url": "https://en.infomaxai.com/news/articleView.html?idxno=153787"
+      },
+      {
+        "label": "日活估算与团队（第三方估算，媒体报道）",
+        "value": "Newsworks 12 月 18 日：三款韩国 AI agent 应用合计 DAU 从 11 月 2 日的 6 万增至 12 月 15 日的 223 万；「According to WiseApp and Retail's sample survey estimates, about 1.5 million users are Pickle users.」「Pickle is run by six people」。",
+        "source_type": "第三方估算",
+        "source_url": "https://www.newsworks.co.kr/en/articleView.html?idxno=907349"
+      }
+    ],
+    "why_it_works": "Pickle 不只回答问题，而是替用户完成打电话、退订退款、整理资料等任务。迷你应用把这种能力变成用户自己生成的小软件，很多用法并非公司预设。CEO 称前 20 大韩国平台合计使用占比不超过 30%，说明 agent 承接的是分散的长尾需求。6 人团队在 50 天内达到百万用户，是产品形态和增长速度上的看点。",
+    "takeaway": "可以引用的是 CEO 在 12 月 18 日活动上给出的 60 万个迷你应用、50 天 100 万用户和超过 18 万个网站。这些是使用量，不是收入；付费订阅尚未推出。此前观察站因核心数据早于窗口、收入很小而未收录，本次收录依据是窗口内公布的迷你应用数据。",
+    "innovation_score": 7,
+    "business_score": 3,
+    "tags": [
+      "个人AI agent",
+      "迷你应用",
+      "韩国",
+      "用户增长",
+      "6人团队"
+    ],
+    "website": "https://pickle.com",
+    "sources": [
+      "https://en.infomaxai.com/news/articleView.html?idxno=153787",
+      "https://www.newsworks.co.kr/en/articleView.html?idxno=907349"
+    ],
+    "uncertain_points": "60 万个迷你应用、100 万用户均为公司口径；「用户」是累计用户还是活跃用户，报道表述不完全一致（此前报道用月活）。150 万为 WiseApp 抽样估算。收入未披露，此前第三方数据显示日流水约 3300 美元。Pickle 此前只出现在待跟进线索中，未进入正刊。"
+  }
+]
