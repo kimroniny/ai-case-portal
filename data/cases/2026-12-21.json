@@ -1,0 +1,54 @@
+[
+  {
+    "id": "sterling-30m-seed-125m-post-personal-hedge-fund-ai-agents",
+    "date_collected": "2026-12-21",
+    "status": "new",
+    "type": "both",
+    "name": "Sterling（Sterling Labs）",
+    "one_liner": "【补录，属 12 月 20 日漏掉的窗口】面向个人投资者的 AI 投资平台 Sterling 于 2026-12-18 20:25 UTC（北京时间 12 月 19 日 04:25）在 X 上发布产品并宣布完成 3000 万美元融资，自称「世界上第一个可以用短信指挥的个人对冲基金」。Dealroom 于 12 月 20 日报道该轮为 Lightspeed 与 Ribbit Capital 共同领投的种子轮，投后估值 1.25 亿美元，DRW、Motive Partners 参投。公司未披露用户数或收入。",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Sterling 让个人投资者用自然语言描述投资思路和规则，由一组 AI agent 研究公司、协助构建投资组合并监控风险，用户可以选择完全交给 agent 或自己决定每一步，并通过 iMessage 或 Telegram 接收关键决策通知、发送指令。Dealroom 称其向散户销售每月 30 美元的 AI 股票研究订阅；Ribbit Capital 称团队已覆盖 1 万多家公司、使用 150 多个数据源。官网称运营主体 TM37 Inc.（以 Sterling Labs 名义经营）是在美国 SEC 注册的投资顾问，并表示接入的券商账户可由 Apex Clearing 托管。",
+    "metrics": [
+      {
+        "label": "融资额（公司自述）",
+        "value": "Sterling 官方账号 @sterlinglabs 于 2026-12-18 20:25 UTC（北京时间 12 月 19 日 04:25）发帖：「Introducing Sterling, the world's first personal hedge fund you can text. We just raised $30M to make it happen」。截至查阅时该帖约 7288 个赞、356 万次展示。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/sterlinglabs/status/2134022267466285522"
+      },
+      {
+        "label": "轮次、领投方与估值（媒体报道）",
+        "value": "Dealroom News 2026-12-20 07:30 UTC（北京时间 15:30）：「a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors, has raised a $30 million seed round. The round, co-led by Lightspeed and Ribbit Capital with participation from DRW and Motive Partners, valued the company at $125 million post-money.」并称创始人兼 CEO Alek Safarov 向 Axios 确认了 1.25 亿美元投后估值。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/"
+      },
+      {
+        "label": "投资方确认（领投方）",
+        "value": "Lightspeed（2026-12-18 20:35 UTC，北京时间 12 月 19 日 04:35）：「We're thrilled to co-lead @sterlinglabs' $30M seed round!」；Ribbit Capital（2026-12-18 22:06 UTC，北京时间 12 月 19 日 06:06）称 Sterling 覆盖 1 万多家公司、使用 150 多个数据源。",
+        "source_type": "投资方公告",
+        "source_url": "https://x.com/lightspeedvp/status/2134024757313994835"
+      }
+    ],
+    "why_it_works": "个人投资者能买到股票，但很难像机构一样持续做研究、构建组合和控制风险。Sterling 把这套流程交给 AI agent：用户用自然语言写下策略和规则，自己决定让 agent 自主到什么程度，再通过短信接收通知和发出指令。每月 30 美元的订阅价格面向散户，而 3000 万美元种子轮和 1.25 亿美元投后估值说明投资方愿意为这种「面向个人的 agent 投研团队」给出较高的早期定价。发布帖获得约 356 万次展示，也显示这一产品形态在社区中受到较多关注。",
+    "takeaway": "可以引用的是公司自述和 Dealroom 报道的 3000 万美元种子轮，以及 Dealroom 转述 CEO 向 Axios 确认的 1.25 亿美元投后估值。产品形态上值得注意的是「自然语言设定策略 + 可调自主程度 + 短信交互」。目前没有用户数、付费订阅数或收入数据，不能据此判断商业化规模；「世界上第一个」是公司自己的说法。",
+    "innovation_score": 7,
+    "business_score": 6,
+    "tags": [
+      "AI投资",
+      "个人投资者",
+      "金融agent",
+      "种子轮",
+      "补录"
+    ],
+    "website": "https://sterlinglabs.co",
+    "sources": [
+      "https://x.com/sterlinglabs/status/2134022267466285522",
+      "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/",
+      "https://x.com/lightspeedvp/status/2134024757313994835",
+      "https://x.com/RibbitCapital/status/2134047573585568128",
+      "https://sterlinglabs.co"
+    ],
+    "uncertain_points": "本条为补录：发布时间为北京时间 12 月 19 日 04:25，落在 12 月 20 日漏掉的窗口（12 月 19 日 04:00 至 12 月 20 日 04:00）内，仅比窗口起点晚 25 分钟。Dealroom 在 12 月 20 日 04:07 的抓取中该页面显示「Story not found」，12 月 21 日重新访问时已可读，页面标注发布时间为 12 月 20 日 07:30 UTC。Axios 原文返回 403，估值「CEO 向 Axios 确认」依据 Dealroom 转述。融资额来自公司与领投方，估值来自媒体报道。DST Global 出现在第三方 X 账号的说法中，Dealroom 未列出，未采用。用户数、收入未披露。公司称自己是 SEC 注册投资顾问，注册不代表 SEC 认可其服务。"
+  }
+]
