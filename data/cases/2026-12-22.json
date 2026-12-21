@@ -1,0 +1,512 @@
+[
+  {
+    "id": "plaud-73m-series-a-over-1b-valuation-ai-note-taking-hardware",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "both",
+    "name": "Plaud",
+    "one_liner": "AI 录音笔记硬件公司 Plaud 完成 7300 万美元 A 轮融资，Inc. 独家报道称投资方包括 Vertex Ventures 和 Carbide Ventures，估值超过 10 亿美元；CEO Nathan Xu 称公司已有超过 300 万用户、8000 多家企业客户，预计 2026 年总销售额达到 5.6 亿美元，约为去年的两倍。",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Plaud 销售 AI 录音笔记设备（卡片式录音设备，以及 8 月发布的首款带录音和 agent 功能的耳机 Plaud One），设备负责录制线下会议和电话通话，配套 App 将内容转写并整理成要点和信息图。硬件销售之外，公司提供订阅服务，5 月推出面向企业的 Plaud Team 方案。公司 2021 年由 Nathan Xu 联合创立，总部在旧金山，最初依靠众筹起步。",
+    "metrics": [
+      {
+        "label": "A 轮融资额",
+        "value": "Inc. 独家报道（Dec 21, 2026）：「Plaud, which initially relied on crowdfunding, has since raised $73 million in a Series A funding round from investors including Vertex Ventures and Carbide Ventures, Xu exclusively tells Inc., pushing its valuation to over $1 billion.」",
+        "source_type": "创始人自述",
+        "source_url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+      },
+      {
+        "label": "估值",
+        "value": "超过 10 亿美元（Inc. 报道，依据 CEO 向 Inc. 的独家披露）；Dealroom 同日转述该轮融资",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/183768-plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware/"
+      },
+      {
+        "label": "用户与企业客户",
+        "value": "超过 300 万用户，其中包括 8000 多家企业客户，多数为小企业（CEO 向 Inc. 披露）",
+        "source_type": "创始人自述",
+        "source_url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+      },
+      {
+        "label": "2026 年销售额预期",
+        "value": "预计 2026 年底总销售额 5.6 亿美元，约为去年的两倍；全球员工约 640 人（公司预期，非已实现收入）",
+        "source_type": "创始人自述",
+        "source_url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+      }
+    ],
+    "why_it_works": "会议纪要软件大多依赖电脑或手机上的线上会议，线下交谈、走廊讨论和电话通话很难被完整记录。Plaud 用专门的录音硬件补上这一段，再由 AI 转写成笔记，从面向个人消费者的设备逐步变成办公室工具。超过 300 万用户、8000 多家企业客户和预计翻倍的销售额说明硬件加订阅的组合已经形成规模，7300 万美元 A 轮和超过 10 亿美元的估值则是资本市场对这一路线的定价。",
+    "takeaway": "可以引用的是 CEO 向 Inc. 独家披露的 7300 万美元 A 轮、超过 10 亿美元估值、300 万用户和 8000 多家企业客户；5.6 亿美元是公司对 2026 年的销售额预期，不是已实现收入。产品上值得注意的是「专用硬件采集线下对话 + App 转写整理 + 订阅」的组合，以及从个人用户向企业方案延伸。Inc. 也指出，Granola 等不需要专用硬件的软件产品构成竞争，录音他人还涉及社交禁忌和各地不同的同意规则。",
+    "innovation_score": 6,
+    "business_score": 9,
+    "tags": [
+      "AI录音",
+      "笔记硬件",
+      "A轮",
+      "独角兽",
+      "订阅"
+    ],
+    "website": "https://www.plaud.ai",
+    "sources": [
+      "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+      "https://dealroom.co/news/183768-plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware/",
+      "https://www.plaud.ai"
+    ],
+    "uncertain_points": "融资额、估值、用户数和销售额预期均来自 CEO 向 Inc. 的独家披露，公司未发布官方新闻稿；Dealroom 为转述。Inc. 页面只标注日期 Dec 21, 2026，未给出具体时刻，Dealroom 发布时间 2026-12-21 12:22 UTC（北京时间 20:22）在窗口内。5.6 亿美元为 2026 年全年销售额预期，包含硬件和订阅，口径未细分。Plaud 在 12 月 18 日 ARR Club 对 Pocket 的研究文章中被作为对比提及，此前未作为独立条目收录。"
+  },
+  {
+    "id": "micro1-expert-data-1b-run-rate",
+    "date_collected": "2026-12-22",
+    "status": "update",
+    "type": "profitable",
+    "name": "micro1（收购 OpenHands）",
+    "one_liner": "训练数据公司 micro1 于 2026 年 12 月 21 日宣布签署协议收购开源编程 agent 平台 OpenHands，交易价值超过 1 亿美元（含留任安排），主要以股票支付。Business Insider 报道，交易中发行的股票对应 micro1 80 亿美元估值。micro1 计划让开发者在允许其将编程交互数据提供给模型开发商的前提下，免费或补贴使用 OpenHands。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "micro1 原本通过 AI 招募和管理专家，向头部 AI 开发商销售训练数据。收购 OpenHands 后，micro1 希望把真实工作中 agent 与人协作产生的交互数据作为新的数据来源：开发者和企业若同意让 micro1 将其编程交互数据用于模型训练，可获得免费或补贴的 OpenHands 产品和 token。micro1 还计划把 OpenHands 与其 agent 评估产品 Cortex 结合，让企业在自己的环境中部署、评估并改进 agent。",
+    "metrics": [
+      {
+        "label": "收购金额（官方公布）",
+        "value": "micro1 官方博客 2026 年 12 月 21 日：「we’ve entered into an agreement to acquire OpenHands... The deal is valued at more than $100 million, including retention packages.」",
+        "source_type": "官方公布",
+        "source_url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+      },
+      {
+        "label": "交易结构与估值（媒体报道）",
+        "value": "Business Insider 2026-12-21 16:31 UTC（北京时间 12 月 22 日 00:31）：CEO Ali Ansari 独家确认交易；「The stock issued in the transaction will value Micro1 at $8 billion」；交易价值超过 1 亿美元，主要以股票支付，包括收购价、奖金和留任安排。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+      },
+      {
+        "label": "OpenHands 规模（官方公布）",
+        "value": "micro1 称 OpenHands 拥有超过 9.5 万 GitHub star、超过 6000 万次下载；团队约 25 人以上加入 micro1（Business Insider 称 OpenHands 现有 28 名全职员工）",
+        "source_type": "官方公布",
+        "source_url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+      }
+    ],
+    "why_it_works": "模型训练越来越依赖真实工作场景中的数据，而编程 agent 的使用过程本身就产生提示、执行和测试的完整轨迹。micro1 通过收购一个拥有大量开发者的开源 agent 平台，把产品使用变成数据来源，并用免费 token 换取用户同意共享数据。对 OpenHands 来说，被收购带来资金去补贴更多免费 token；对 micro1 来说，这是从专家标注数据扩展到真实 agent 交互数据的一步。",
+    "takeaway": "这是对 10 月 14 日 micro1 条目（年化营收 run rate 突破 10 亿美元）的更新。可以引用的是官方公布的「交易价值超过 1 亿美元（含留任安排）」和 Business Insider 报道的 80 亿美元估值；两者口径不同，前者是交易价值，后者是 micro1 的估值。值得观察的是「免费产品换训练数据」的模式，以及用户数据使用的透明度问题。",
+    "innovation_score": 5,
+    "business_score": 8,
+    "tags": [
+      "训练数据",
+      "收购",
+      "编程agent",
+      "开源",
+      "重大更新"
+    ],
+    "website": "https://www.micro1.ai",
+    "sources": [
+      "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
+      "https://dealroom.co/news/183905-micro1-buys-coding-startup-openhands-for-100m-in-data-push/"
+    ],
+    "uncertain_points": "micro1 官方博客只标注日期 December 21, 2026，未给出时刻；Business Insider 发布于 16:31 UTC，在窗口内。交易为「签署协议」，是否已完成交割未说明。「超过 1 亿美元」包含奖金和留任安排，不等于收购对价本身。80 亿美元估值来自 Business Insider 转述公司说法。用户数据用于训练需要用户选择加入，具体条款尚未公布。"
+  },
+  {
+    "id": "dalpha-35m-series-a-social-world-model-behavior-prediction",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "profitable",
+    "name": "Dalpha（달파）",
+    "one_liner": "首尔企业 AI 公司 Dalpha 于 2026 年 12 月 21 日宣布完成 3500 万美元 A 轮融资，用于开发预测和模拟人们对现实决策反应的「Social World Model」。投资方包括 K2 Investment Partners、君联资本、KRAFTON、未来资产风险投资等。公司称已服务超过 300 家企业客户。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Dalpha 为企业提供 AI 解决方案，Dealroom 称其用约 100 个自有模块在约两周内为企业组装定制方案。公司正在研发 Social World Model，目标是从真实行为数据中学习，预测消费者对涨价、新品上市或营销活动的反应，应用场景包括零售、消费品、航空、金融和娱乐。收入主要来自企业客户的定制 AI 项目。",
+    "metrics": [
+      {
+        "label": "A 轮融资额（官方公布）",
+        "value": "PR Newswire 2026 年 12 月 21 日：「DALPHA... today announced that it has raised $35 million in Series A funding.」参与投资方包括 K2 Investment Partners、Legend Capital（君联资本）、KRAFTON、NAU IB Capital、Pinot Partners、Mirae Asset Venture Investment、DSC Investment 和 Sazze Partners。",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html"
+      },
+      {
+        "label": "企业客户数",
+        "value": "「Since its founding, DALPHA has served more than 300 enterprise customers, primarily large and midsize companies」（官方新闻稿）",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html"
+      },
+      {
+        "label": "累计融资",
+        "value": "Dealroom 称此前 2024 年初完成 120 亿韩元 Pre-A 轮，累计融资达到 603 亿韩元",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/183560-dalpha-raises-35m-series-a-to-build-ai-that-predicts-human-behaviour/"
+      }
+    ],
+    "why_it_works": "企业在调价、推新品或投放营销前，往往只能靠经验和小规模测试估计消费者反应。Dalpha 提出用学习行为数据的模型提前模拟这些反应，把「先做再看结果」变成「先模拟再决策」。公司已有超过 300 家企业客户，说明它在转向这一研究方向之前已经有企业交付基础；3500 万美元 A 轮在韩国企业软件 A 轮中处于较高水平（Dealroom 称位于第 97 百分位）。",
+    "takeaway": "可以引用的是官方新闻稿中的 3500 万美元 A 轮和「超过 300 家企业客户」。Social World Model 仍是研发方向，新闻稿没有给出预测准确率或相关收入，不能把融资等同于该模型已经商业化。同类方向上，新闻稿提到美国的 Simile 在 2026 年 7 月以 20 亿美元估值完成 2 亿美元 B 轮。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "行为预测",
+      "企业AI",
+      "A轮",
+      "韩国",
+      "世界模型"
+    ],
+    "website": "https://dalpha.so",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html",
+      "https://dealroom.co/news/183560-dalpha-raises-35m-series-a-to-build-ai-that-predicts-human-behaviour/",
+      "https://www.edaily.co.kr/News/Read?newsId=01446486645680816"
+    ],
+    "uncertain_points": "PR Newswire 只标注日期 Dec. 21, 2026（首尔），未给出时刻；韩国媒体 Edaily 页面标注 2026-12-21 08:28（+08:00），Dealroom 发布于 2026-12-20 23:56 UTC（北京时间 12 月 21 日 07:56），均在窗口内。Digest AI 融资追踪把该轮记为 12 月 20 日、3400 万美元，与官方的 3500 万美元不一致，以官方新闻稿为准。「超过 300 家企业客户」是累计服务数，不是当前付费客户数，也没有收入数据。"
+  },
+  {
+    "id": "earendil-25m-seed-pi-roam-agentic-os",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "both",
+    "name": "Earendil（Pi / Pi Roam）",
+    "one_liner": "开源 agent harness Pi 的开发公司 Earendil 于 2026 年 12 月 21 日宣布完成 2500 万美元种子轮，由 USV、Accel 和 Balderton 领投，同时公开发布 alpha 版 Pi Roam，一个让多人共同构建、共享和运行 AI agent 的开源「agentic operating system」。",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Pi 是免费的开源 agent harness，为使用大模型提供上下文和工具。Earendil 计划围绕开源软件建立商业业务；Pi Roam 可以选配 Earendil 的 Radius 服务，提供远程访问、推理，未来还包括存储和计算，Radius Roaming 在公开 alpha 期间对所有用户免费。公司尚未公布付费方案或收入。",
+    "metrics": [
+      {
+        "label": "种子轮融资额（官方公布）",
+        "value": "Earendil 官方公告（Mon, Dec 21, 2026）：「Earendil has completed a Series Seed financing round of $25M. The round was led by USV (Fred Wilson), Accel (Daniel Levine) and Balderton (Daniel Waterhouse).」天使投资人包括 Tobi Lütke、Peter Steinberger 等。",
+        "source_type": "官方公布",
+        "source_url": "https://earendil.com/posts/announcing-roam-and-seed/"
+      },
+      {
+        "label": "Pi Durable 下载量",
+        "value": "TechCrunch 报道，CEO Colin Daymond Hanna 称 10 月发布的 Pi Durable 每周下载 240 万次",
+        "source_type": "创始人自述",
+        "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+      },
+      {
+        "label": "生态采用",
+        "value": "官方称 Adobe、Coinbase、Cloudflare、DeepSeek、GitHub、Hugging Face、NVIDIA、OpenRouter、Salesforce、Shopify 等公开集成或使用 Pi",
+        "source_type": "官方公布",
+        "source_url": "https://earendil.com/posts/announcing-roam-and-seed/"
+      }
+    ],
+    "why_it_works": "agent harness 决定了模型能拿到哪些上下文和工具，是开发者日常使用 AI 的入口。Pi 以极简、可定制、不绑定模型为特点获得开发者采用，OpenClaw 也围绕 Pi 构建。Earendil 在此基础上推出支持多人协作、可远程访问的 Pi Roam，试图从单人使用的开源工具走向团队使用的平台，并以此建立商业模式。2500 万美元种子轮说明投资方愿意为开源 agent 基础设施的商业化提前下注。",
+    "takeaway": "可以引用的是官方公布的 2500 万美元种子轮及领投方。Pi Roam 仍处于公开 alpha，Radius 在 alpha 期间免费，目前没有付费用户或收入数据，商业化路径尚未验证。「first-of-its-kind」是公司自己的说法。Dealroom 提到的一项研究称，相同编码任务下 Claude Code 的成本是 Pi 的两倍，成功率没有显著差异，该研究的具体来源未在本次核对。",
+    "innovation_score": 7,
+    "business_score": 5,
+    "tags": [
+      "开源",
+      "agent harness",
+      "种子轮",
+      "多人协作",
+      "开发者工具"
+    ],
+    "website": "https://earendil.com",
+    "sources": [
+      "https://earendil.com/posts/announcing-roam-and-seed/",
+      "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "https://dealroom.co/news/183914-earendil-raises-25m-seed-to-commercialise-open-source-ai-harness/"
+    ],
+    "uncertain_points": "官方公告只标注 Mon, Dec 21, 2026；TechCrunch 标注 9:00 AM PST（北京时间 12 月 22 日 01:00），在窗口内。Earendil 位于维也纳（TechCrunch），按海外收录。Pi Roam 被称为 agentic operating system，与具体收入模式的关系尚不清楚。"
+  },
+  {
+    "id": "desert-ant-labs-21m-eur-seed-on-device-ai-models",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "both",
+    "name": "Desert Ant Labs",
+    "one_liner": "阿姆斯特丹的 Desert Ant Labs 于 2026 年 12 月 21 日宣布完成 2100 万欧元种子轮，由 Plural 和 Relentless 共同领投，用于开发在手机和笔记本电脑本地运行的小型专用 AI 模型。公司称已发布 18 个模型，11 月在 Hugging Face 下载超过 9 万次。",
+    "category": "硬件与端侧",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Desert Ant Labs 提供针对单项任务（如语音转文字、音频清理、个人信息脱敏、视频片段提取）的小型端侧模型，以及自研推理引擎 Ant Kernels 和 SDK。TNW 报道，模型在每月活跃设备数不超过 10 万台时免费，超过后按设备收取固定费用，而不是按调用量收费。公司由视频剪辑应用 Detail 团队分拆而来，Detail 获苹果 2025 年 iPad 年度应用。",
+    "metrics": [
+      {
+        "label": "种子轮融资额（官方公布）",
+        "value": "官方博客（Paul Veugen，December 21, 2026）：「we’ve raised a €21 million seed round, co-led by Plural and Relentless」",
+        "source_type": "官方公布",
+        "source_url": "https://desertant.com/blog/21m-seed-round/"
+      },
+      {
+        "label": "模型数量与下载量",
+        "value": "已发布 18 个覆盖音频、文本和视觉的小型模型，11 月 Hugging Face 下载超过 9 万次（公司自述，TNW 转述）",
+        "source_type": "创始人自述",
+        "source_url": "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai"
+      },
+      {
+        "label": "定价方式",
+        "value": "每月活跃设备不超过 10 万台免费，超过后按设备收取固定费用（TNW 报道）",
+        "source_type": "媒体报道",
+        "source_url": "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai"
+      }
+    ],
+    "why_it_works": "很多应用把转写、脱敏这类常规任务交给云端大模型，带来按量计费的成本、延迟和数据外传。Desert Ant Labs 的出发点来自自身产品：团队称 Detail 用云端模型提取视频片段每条视频花费 20 美分、耗时约 50 秒，自研端侧模型后缩短到 5 至 10 秒且没有调用成本。按设备收费而不是按调用收费，让应用开发者的 AI 成本不随使用量上升。",
+    "takeaway": "可以引用的是官方公布的 2100 万欧元种子轮。下载量和性能数据来自公司自述；「在 iPhone 上 1 秒内转写 10 分钟音频」「比常用引擎快至多 3 倍」等属于厂商测试结果。公司没有披露收入或付费客户数，按设备收费模式的商业化规模尚未可知。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "端侧AI",
+      "小模型",
+      "种子轮",
+      "荷兰",
+      "按设备收费"
+    ],
+    "website": "https://desertant.com",
+    "sources": [
+      "https://desertant.com/blog/21m-seed-round/",
+      "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai/",
+      "https://dealroom.co/news/183641-desert-ant-labs-raises-21m-seed-to-run-ai-on-your-phone/"
+    ],
+    "uncertain_points": "官方博客和 TNW 均标注 December 21, 2026，TNW 标注 8:54 am UTC（北京时间 16:54），在窗口内。Digest AI 将 2100 万欧元折合约 2100 万美元，Dealroom 写作约 2300 万美元，汇率折算口径不同，以欧元原值 2100 万为准。偏端侧模型与 SDK，属于开发者基础设施而非终端应用。"
+  },
+  {
+    "id": "galaxies-4m-seed-profitable-synthetic-personas-marketing",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "profitable",
+    "name": "Galaxies",
+    "one_liner": "圣保罗初创公司 Galaxies 完成 2300 万雷亚尔（约 405 万美元）种子轮，由 Google AI Futures Fund 与 Monashees 旗下 Gama Fund、DGF 共同领投。公司用基于真实数据构建的「合成消费者画像」在营销活动投放前测试创意，CEO 称公司在 2026 年实现盈利，目前有约 20 家付费客户。",
+    "category": "营销内容",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Galaxies 在其 Nexus 平台上，根据调研、客户 CRM 数据、授权面板和市场信号构建品牌消费者的模拟画像。营销团队在投入制作和媒介费用前，把概念、广告创意、文案和包装交给这些模拟受众，比较不同人群的反应。客户为大型 B2C 广告主，按服务或平台方式付费（具体定价未披露）。",
+    "metrics": [
+      {
+        "label": "种子轮融资额",
+        "value": "Startups.com.br（21/12/2026 10:10，巴西时间）：「recebeu R$ 23 milhões (cerca de US$ 4 milhões) em uma rodada seed」，由 Google AI Futures Fund 与 Monashees 通过 Gama Fund、以及 DGF 共同领投",
+        "source_type": "媒体报道",
+        "source_url": "https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem"
+      },
+      {
+        "label": "盈利情况",
+        "value": "CEO Daniel Victorino：「A empresa se tornou lucrativa em 2026.」（公司在 2026 年实现盈利）",
+        "source_type": "创始人自述",
+        "source_url": "https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem"
+      },
+      {
+        "label": "付费客户",
+        "value": "约 20 家付费客户，包括 L'Oréal、Ambev、Nubank、C6、C&A、Whirlpool 以及 Google",
+        "source_type": "媒体报道",
+        "source_url": "https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem"
+      },
+      {
+        "label": "收入目标",
+        "value": "Dealroom 称公司目标 2027 年收入翻倍，从约 720 万雷亚尔的月度年化收入增至超过 1400 万雷亚尔",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/183812-brazil-s-galaxies-raises-4-05m-seed-to-test-ads-on-synthetic-consumers/"
+      }
+    ],
+    "why_it_works": "大公司测试广告创意和包装通常需要招募真实受访者，周期长、成本高。Galaxies 用真实数据构建的模拟受众让营销团队在投放前快速比较方案，并且已经有 L'Oréal、Ambev、Nubank 等付费客户。CEO 称公司已实现盈利，说明这一细分场景可以支撑一家小团队的可持续生意；Google 同时是客户、分发合作方和投资方。",
+    "takeaway": "可以引用的是媒体报道的 2300 万雷亚尔种子轮和约 20 家付费客户，以及 CEO 自述的 2026 年盈利；盈利金额和利润率未披露。合成受众能否替代真实调研，取决于模拟结果与真实市场反应的一致性，报道未提供验证数据。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "合成用户",
+      "营销测试",
+      "种子轮",
+      "巴西",
+      "盈利"
+    ],
+    "website": "https://galaxies.ai",
+    "sources": [
+      "https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem",
+      "https://dealroom.co/news/183812-brazil-s-galaxies-raises-4-05m-seed-to-test-ads-on-synthetic-consumers/"
+    ],
+    "uncertain_points": "Startups.com.br 标注 21/12/2026 10:10，按巴西时间（UTC-3）为 13:10 UTC，即北京时间 21:10，在窗口内；若该时间为其他时区，仍在 12 月 21 日。Dealroom 发布于 13:44 UTC。Dealroom 提到的「约 720 万雷亚尔月度年化收入」表述来自转述，原文措辞未逐字核对，且是目标基数而非经审计收入。官网 galaxies.ai 可访问，但未核实是否为该公司官网。"
+  },
+  {
+    "id": "apkudo-105m-late-stage-device-passport-ai",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "profitable",
+    "name": "Apkudo",
+    "one_liner": "巴尔的摩的 Apkudo 于 2026 年 12 月 21 日宣布获得 1.05 亿美元后期融资，由三菱日联金融集团（MUFG）和 Grotech Ventures 等锚定。公司运营 Device Passport 平台，整合设备在以旧换新、翻新、保险和回收环节的数据，并用基于超过 8000 万台设备数据训练的模型判断每台设备价值最高的下一步处理方式。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Apkudo 的 Device Passport 平台从机器人、自动化设备和软件中采集设备状态数据，为运营商、零售商和回收方提供每台设备的统一记录。公司还运营 Powered by Apkudo 合作生态，让硬件厂商和服务商在其平台上构建方案。收入模式未在新闻稿中说明。",
+    "metrics": [
+      {
+        "label": "融资额（官方公布）",
+        "value": "PR Newswire Dec 21, 2026, 13:02 ET（北京时间 12 月 22 日 02:02）：「today announced $105 million in new financing, anchored by Mitsubishi UFJ Financial Group (MUFG)... and by Grotech Ventures」，Harbert Growth Partners、Lavrock Ventures、MissionOG 参投",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html"
+      },
+      {
+        "label": "训练数据规模",
+        "value": "AI 模型基于超过 8000 万台设备的数据训练（公司自述）",
+        "source_type": "官方公布",
+        "source_url": "https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html"
+      },
+      {
+        "label": "上一轮融资",
+        "value": "Dealroom 称此轮较 2023 年 3750 万美元 C 轮明显跃升",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/183920-apkudo-raises-105m-to-scale-device-data-ai-with-mufg-anchoring/"
+      }
+    ],
+    "why_it_works": "二手和翻新设备的价值链条分散在以旧换新、翻新、保险和回收等多个环节，数据孤岛导致定级不一致和利润流失。Apkudo 把这些环节的数据汇成每台设备的统一档案，再用模型给出处理建议。1.05 亿美元后期融资和 MUFG 的参与说明这一数据基础设施获得了大型金融机构的认可。",
+    "takeaway": "可以引用的是官方公布的 1.05 亿美元融资及锚定投资方。公司没有披露收入、客户数或估值；「AI 优势难以复制」等说法来自投资方和公司自身。AI 是平台能力的一部分，公司更接近设备流通的数据基础设施。",
+    "innovation_score": 4,
+    "business_score": 7,
+    "tags": [
+      "设备数据",
+      "循环经济",
+      "后期融资",
+      "MUFG"
+    ],
+    "website": "https://www.apkudo.com",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html",
+      "https://dealroom.co/news/183920-apkudo-raises-105m-to-scale-device-data-ai-with-mufg-anchoring/"
+    ],
+    "uncertain_points": "新闻稿发布于 13:02 ET，即北京时间 12 月 22 日 02:02，在窗口内（窗口截止 12 月 22 日 04:00）。融资轮次名称未说明，Dealroom 称其为后期融资。AI 在业务中的占比未披露。"
+  },
+  {
+    "id": "zhongke-diwuji-a3-pre-b-unicorn-embodied-brain",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "both",
+    "name": "中科第五纪",
+    "one_liner": "具身大脑公司中科第五纪于 2026 年 12 月 21 日宣布连续完成 A3 轮和 Pre-B 轮融资，投资界称其正式迈入独角兽行列，21 世纪商业评论称估值约合人民币 70 亿元。Pre-B 轮由中金资本、优必选联合领投，普罗资本跟投；两轮金额均未披露。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "中科第五纪研发具身操作基础模型 FAM 系列和世界模型，向机器人本体厂商提供可跨本体迁移的「具身大脑」，并推出立柱式机器人「纪灵-S1」等整机。投资界称其具身大脑可以作为独立产品服务头部本体企业；公司已进入工业物流、柔性制造、能源巡操等领域，与中石化、零跑等合作，合作方还包括汉高、西门子能源等海外企业。21 世纪商业评论称，2025 年 9 月公司拿下宇树订单，成为其 001 号大脑供应商。",
+    "metrics": [
+      {
+        "label": "融资轮次与投资方",
+        "value": "投资界（2026-12-21 10:17）：A3 轮由景祥资本、中平资本、柳州星曜启航基金、优必选、某产业方联合投资，老股东卓源亚洲超额加注；Pre-B 轮由中金资本、优必选联合领投，普罗资本跟投。金额未披露。",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/573470.shtml"
+      },
+      {
+        "label": "估值",
+        "value": "21 世纪商业评论（2026-12-21 17:00）：「估值约合人民币70亿元」；投资界称「正式迈入独角兽行列」",
+        "source_type": "媒体报道",
+        "source_url": "https://m.21jingji.com/article/20261221/herald/b13bc3502b2f7d9d1d30fb8af767b59f.html"
+      },
+      {
+        "label": "融资次数",
+        "value": "投资界称公司成立于 2024 年底，两年内已完成 11 轮融资，下半年以来完成 4 轮",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/573470.shtml"
+      }
+    ],
+    "why_it_works": "工业机器人换设备、加工序时，往往要重新采集数据、训练模型，部署成本高。中科第五纪的 FAM 2.0 用「动作光流」把不同本体的操作数据转成统一表达，目标是让模型能力跨本体复用。把具身大脑作为独立产品卖给本体厂商，使其不必与整机厂正面竞争，优必选连续两轮投资也反映出本体厂商对这类模型的需求。",
+    "takeaway": "可以引用的是投资界报道的两轮融资及投资方，以及 21 世纪商业评论报道的约 70 亿元估值；估值属于媒体报道，公司未披露金额。模型成功率数据（如单臂任务平均成功率 80% 以上）为公司此前披露的测试结果。收入、订单金额和交付数量未披露。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "具身智能",
+      "具身大脑",
+      "独角兽",
+      "优必选",
+      "跨本体"
+    ],
+    "website": "",
+    "sources": [
+      "https://news.pedaily.cn/202612/573470.shtml",
+      "https://m.21jingji.com/article/20261221/herald/b13bc3502b2f7d9d1d30fb8af767b59f.html",
+      "https://dealroom.co/news/183797-china-s-zhongke-fifth-era-raises-back-to-back-rounds-as-ubtech-cicc-back/"
+    ],
+    "uncertain_points": "两轮融资金额未披露；约 70 亿元估值仅见于 21 世纪商业评论，投资界只称「独角兽」，未给出具体估值。21 财经页面为摘要，正文未能完整读取。官网未核实，website 留空。Dealroom 发布于 2026-12-21 13:13 UTC（北京时间 21:13）。"
+  },
+  {
+    "id": "withecho-angel-round-echo-bean-personal-ai-context",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "both",
+    "name": "WithEcho（Echo 知音豆）",
+    "one_liner": "AI 随身硬件公司 WithEcho（北京暂得于己科技）获顺为资本、金山办公数千万元天使轮融资，虎嗅、铅笔道等于 12 月 21 日报道。其 8 克重的「Echo 知音豆」挂在颈间持续记录语音，交给 AI 生成会议纪要等。铅笔道称过去 4 个月累计出货从约 700 台增至约 4000 台。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "硬件销售加软件订阅。设备持续记录佩戴者说过、听过的内容，整理成可供 AI 调用的个人上下文。购机附赠三个月免费会员；创始人邹皓称，超过 10% 的高频用户在免费期内提前付费，超过 75% 的付费用户选择 99 元/月及以上的档位。公司选择与金山办公合作，希望借助其办公生态进入企业场景。团队不到 10 人。",
+    "metrics": [
+      {
+        "label": "天使轮融资",
+        "value": "虎嗅（2026-12-21 11:25）：「近日，WithEcho （北京暂得于己科技有限公司） 获得顺为资本、金山办公数千万元天使轮融资。」",
+        "source_type": "媒体报道",
+        "source_url": "https://m.huxiu.com/article/4914627.html"
+      },
+      {
+        "label": "累计出货",
+        "value": "铅笔道称过去 4 个月累计出货从约 700 台增至约 4000 台，期间 3 次售罄",
+        "source_type": "媒体报道",
+        "source_url": "https://eu.36kr.com/en/p/4121226579185665"
+      },
+      {
+        "label": "留存与付费",
+        "value": "首周留存率 92%，核心用户每天佩戴 8 至 10 小时（铅笔道）；超过 10% 的高频用户在免费期内提前付费，超过 75% 的付费用户选择 99 元/月及以上档位（创始人自述，虎嗅采访）",
+        "source_type": "创始人自述",
+        "source_url": "https://m.huxiu.com/article/4914627.html"
+      }
+    ],
+    "why_it_works": "个人 agent 要替用户办事，需要知道用户说过什么、做过什么决定，而这些信息不在通用模型里。WithEcho 用一颗 8 克的随身设备持续采集语音，先从记录和总结这一具体场景切入，再把整理好的内容开放给桌面 agent 使用。出货增长和部分用户提前付费说明有人愿意为这种「个人上下文」持续付费，但规模仍然很小。",
+    "takeaway": "可以引用的是媒体报道的数千万元天使轮、顺为资本和金山办公参投，以及铅笔道报道的累计出货约 4000 台。付费比例来自创始人自述，且分母是高频用户或付费用户，不能推算收入。Dealroom 提到全渠道退货率约 10%，消费类可穿戴设备的长期留存仍待观察。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "AI硬件",
+      "个人上下文",
+      "天使轮",
+      "订阅",
+      "顺为资本"
+    ],
+    "website": "https://www.withecho.cn",
+    "sources": [
+      "https://m.huxiu.com/article/4914627.html",
+      "https://eu.36kr.com/en/p/4121226579185665",
+      "https://www.guandian.hk/article/20261221/10104433.html",
+      "https://dealroom.co/news/183567-ai-bean-wearable-maker-withecho-lands-eight-figure-yuan-angel-round/"
+    ],
+    "uncertain_points": "融资为「近日」完成，具体签约日期未披露；报道时间为 12 月 21 日（铅笔道 08:36、虎嗅 11:25、Dealroom 01:09 UTC 即北京时间 09:09），在窗口内。数千万元为区间表述。出货量、留存和付费比例均为公司口径，未经第三方核实。Dealroom 写创始人曾在智谱、百度任产品经理，观点网还提到金山办公。"
+  },
+  {
+    "id": "meituan-xiaomei-personal-agent-ai-wallet",
+    "date_collected": "2026-12-22",
+    "status": "new",
+    "type": "innovative",
+    "name": "美团小美（新版个人智能体与 AI 钱包）",
+    "one_liner": "美团于 2026 年 12 月 21 日上线升级版 AI 助理「小美」独立 App，基于个人智能体架构重构，新增 AI 钱包，支持在用户授权的预算内自动比价、下单和支付。按 12 月 28 日生效的新版隐私政策，小美可代付外卖、闪购等小额订单，单笔和授权总额均不超过 500 元。",
+    "category": "电商零售",
+    "region": "中国",
+    "team_type": "大公司",
+    "business_model": "小美是美团面向消费者的 AI 助理，本身不单独收费（报道未提及收费）。AI 钱包余额上限 500 元，可通过美团绑定的银行卡和美团余额充值。其商业价值在于把外卖、闪购、买药等交易留在美团生态内完成，并通过定时任务、主动服务提高复购。",
+    "metrics": [
+      {
+        "label": "上线时间",
+        "value": "华尔街见闻（12/21 15:04）：「12月21日，美团推出全新小美App……并新增AI钱包，支持在用户授权的预算范围内自动比价、下单及支付。」",
+        "source_type": "媒体报道",
+        "source_url": "https://wallstreetcn.com/articles/3788584"
+      },
+      {
+        "label": "AI 钱包限额",
+        "value": "单笔及授权总额均不超过 500 元；免密支付默认关闭，超出预算需再次确认（据新版《小美隐私政策》，华尔街见闻报道）；虎嗅/智东西称仅能绑定三台设备",
+        "source_type": "媒体报道",
+        "source_url": "https://wallstreetcn.com/articles/3788584"
+      },
+      {
+        "label": "新增能力",
+        "value": "持续记忆、主动感知、实时语音通话、生成个性化轻应用、定时任务与多线程并行，经授权可连接日历、邮箱、Apple 健康等",
+        "source_type": "媒体报道",
+        "source_url": "https://www.huxiu.com/article/4915548.html"
+      }
+    ],
+    "why_it_works": "此前小美可以筛选商家、生成订单，但付款仍由用户完成。新版加入 AI 钱包后，智能体可以在用户授权的额度内完成从比价到支付的整个流程，并支持按时间、地理位置主动执行任务。外卖和即时零售中有大量小额、重复的消费，适合交给 agent 处理；限额、默认关闭免密和单独授权则是控制资金风险的手段。",
+    "takeaway": "这是大厂个人智能体走向「代用户付款」的一个落地案例，可以与支付宝的委托代办支付对照。目前没有用户数、AI 钱包开通数或交易额数据，不能判断实际使用规模。AI 在授权额度内买错商品或重复下单时的责任认定和退款处理，报道指出仍是待解决问题。",
+    "innovation_score": 7,
+    "business_score": 5,
+    "tags": [
+      "个人智能体",
+      "AI支付",
+      "AI钱包",
+      "美团",
+      "本地生活"
+    ],
+    "website": "https://www.meituan.com",
+    "sources": [
+      "https://wallstreetcn.com/articles/3788584",
+      "https://www.huxiu.com/article/4915548.html",
+      "https://zhidx.com/p/622266.html"
+    ],
+    "uncertain_points": "上线日期为 12 月 21 日，具体时刻未见官方说明；华尔街见闻 15:04、虎嗅页面 12 月 22 日 02:41 发布（转载智东西 12 月 21 日报道）。隐私政策 12 月 28 日生效，AI 钱包代付能力是否在 21 日当天已全部开放未核实。没有商业数据。官网链接为美团官网，小美独立 App 的官方页面未核实。"
+  }
+]
