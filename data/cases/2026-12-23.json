@@ -1,0 +1,262 @@
+[
+  {
+    "id": "pickle-korea-mini-app-600k-creations-personal-agent",
+    "date_collected": "2026-12-23",
+    "status": "update",
+    "type": "both",
+    "name": "Pickle（韩国个人 AI agent）",
+    "one_liner": "个人 AI agent 公司 Pickle 于 2026 年 12 月 22 日宣布完成 7300 万美元 A 轮融资，由 Altos Ventures 领投，HongShan（红杉）、DSC Investment 等参与，YC 和 NFX 继续跟投。公司称自 10 月测试版上线以来，韩国月活不到两个月增长超过 25 倍，突破 100 万；同日韩国运营商 KT 和 LG Uplus 分别与 Pickle 签署合作备忘录。",
+    "category": "生产力办公",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Pickle 是可以替用户跨网站和应用执行任务的个人 AI agent，包括打电话、订餐厅、预约就医和网上购物，也支持用户用对话生成自己的「迷你应用」。此前报道称公司计划 2027 年上半年推出付费订阅，目前没有公开的收入数据。本轮资金将用于提升 AI 能力、加强数据安全，以及扩大与韩国互联网平台、电信运营商和金融机构的合作。KT 的备忘录涉及把 Pickle 接入其 token factory、研究 AI agent 的认证和身份识别；LG Uplus 将提供云和数据中心支持，并探索与其 AI 通话助手 ixi-O 的联动。",
+    "metrics": [
+      {
+        "label": "A 轮融资额",
+        "value": "Bloomberg（经 Bloomberg Law 转载，Dec 22, 2026）：「Pickle Inc., the startup behind South Korea's most popular AI assistant, has raised $73 million from investors including Altos Ventures and HongShan.」Dealroom 称本轮由 Altos Ventures 领投，参与方还有 DSC Investment、Bass Ventures、Krew Capital、Three Body Partners，以及老股东 Y Combinator 和 NFX。",
+        "source_type": "官方公布（公司声明，经媒体报道）",
+        "source_url": "https://news.bloomberglaw.com/private-equity/ai-agent-creator-pickle-raises-73-million-to-grow-korea-success"
+      },
+      {
+        "label": "韩国月活",
+        "value": "Dealroom（Dec 22, 2026, 06:08 UTC）：「Since its beta launch in October, Pickle's monthly active users in South Korea have grown more than 25-fold in under two months, passing 1 million. The team has just six employees.」",
+        "source_type": "官方公布（公司口径，经媒体转述）",
+        "source_url": "https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/"
+      },
+      {
+        "label": "周活跃用户（第三方追踪）",
+        "value": "Dealroom 援引追踪机构 Ideaware：截至 12 月 21 日的一周，Pickle 活跃用户达到 268 万，环比增长约 62%，高于 Meta Muse 的 141 万和 Kakao Dr.TalkTalk 的 123 万",
+        "source_type": "第三方估算",
+        "source_url": "https://dealroom.co/news/184099-kt-lg-uplus-court-ai-agent-pickle-as-its-korean-users-hit-2-68m/"
+      },
+      {
+        "label": "运营商合作",
+        "value": "KT 和 LG Uplus 于 12 月 22 日（韩国时间周二）分别与 Pickle 签署合作备忘录，Dealroom 指出这些是探索性 MOU，不是已上线的服务或确定的商业合作",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/184099-kt-lg-uplus-court-ai-agent-pickle-as-its-korean-users-hit-2-68m/"
+      }
+    ],
+    "why_it_works": "Pickle 在韩国市场把个人 agent 做成了替用户打电话、订位、购物的执行工具，并用迷你应用让用户自己扩展用法。12 月 19 日收录时，它的看点是 6 人团队和快速增长的用户量，但没有融资和收入信号。此次 7300 万美元 A 轮是资本市场对这一增长的定价，KT 和 LG Uplus 主动签备忘录，说明运营商也把这类 agent 视为需要接入的流量和基础设施对象。",
+    "takeaway": "可以引用的是公司声明中的 7300 万美元 A 轮和「韩国月活突破 100 万」。268 万是 Ideaware 的周活跃用户口径，与月活不是同一指标。Pickle 仍未公布收入，付费订阅尚未推出；两家运营商的备忘录也还不是商业合同。Dealroom 指出，韩国消费级 agent 竞争激烈，Meta Muse、Naver、Kakao 和运营商都有产品，且多个大平台已阻止外部 agent 访问其服务，这是 Pickle 扩张的主要风险。",
+    "innovation_score": 7,
+    "business_score": 6,
+    "tags": [
+      "个人AI agent",
+      "A轮",
+      "韩国",
+      "用户增长",
+      "运营商合作",
+      "6人团队"
+    ],
+    "website": "https://pickle.com",
+    "sources": [
+      "https://news.bloomberglaw.com/private-equity/ai-agent-creator-pickle-raises-73-million-to-grow-korea-success",
+      "https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/",
+      "https://dealroom.co/news/184099-kt-lg-uplus-court-ai-agent-pickle-as-its-korean-users-hit-2-68m/",
+      "https://www.koreatimes.co.kr/business/tech-science/20261222/kt-lg-uplus-sign-mous-with-ai-agent-startup-pickle"
+    ],
+    "uncertain_points": "Dealroom 融资报道发布于 2026-12-22 06:08 UTC（北京时间 14:08），运营商合作报道发布于 09:00 UTC（北京时间 17:00），Korea Times 页面标注 05:31 UTC（北京时间 13:31），均在窗口内。Bloomberg 原文未能打开，内容依据 Bloomberg Law 转载。Pickle 注册于旧金山，创始团队来自韩国、产品主要在韩国使用，沿用 12 月 19 日条目按海外收录。估值未披露。融资信息来自公司声明，月活为公司口径。"
+  },
+  {
+    "id": "pigment-autonomous-planning-agents-series-e",
+    "date_collected": "2026-12-23",
+    "status": "update",
+    "type": "profitable",
+    "name": "Pigment（与 SAP 进入排他性收购谈判）",
+    "one_liner": "SAP 与巴黎 AI 原生企业规划软件公司 Pigment 于 2026 年 12 月 22 日宣布进入排他性谈判，由 SAP 收购 Pigment。官方声明未披露交易条款；CNBC 援引知情人士称价格为 30 亿美元，The Next Web 援引英国《金融时报》称约 30 亿欧元（约 32 亿美元）。交易尚需与 Pigment 员工委员会协商并获得监管批准，预计 2027 年上半年完成。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Pigment 向企业销售预算、预测、销售目标和人员规划等企业规划软件，按企业合同收费。其 Graphite 计算引擎支持大量 AI agent 在同一个受治理的业务模型上工作，AI agent 可以建模、发现异常、生成预测和报告。若交易完成，Pigment 将成为 SAP 的首选企业规划平台，并接入 SAP Business Data Cloud 和 Joule；SAP 现有的规划产品将继续销售。两位联合创始人兼联席 CEO Éléonore Crespo 和 Romain Niccoli 将继续领导公司。",
+    "metrics": [
+      {
+        "label": "收购谈判（官方公布）",
+        "value": "SAP News Center（December 22, 2026）：「SAP SE (NYSE: SAP) and Pigment today announced they have entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise planning platform.」官方称交易条款未披露，预计 2027 年上半年完成。",
+        "source_type": "官方公布",
+        "source_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+      },
+      {
+        "label": "交易价格（媒体援引知情人士）",
+        "value": "SiliconANGLE：「a person briefed on the matter who asked to remain anonymous said the purchase price is $3 billion.」The Next Web 称英国《金融时报》援引知情人士报道价格约 30 亿欧元（约 32 亿美元），并称这将是 SAP 自 80 亿美元收购 Qualtrics 以来最大的一笔交易。",
+        "source_type": "媒体报道（援引匿名知情人士）",
+        "source_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/"
+      },
+      {
+        "label": "此前融资与 ARR",
+        "value": "Pigment 10 月完成 2.5 亿美元 E 轮融资，估值 23 亿美元；CNBC 指出公司 10 月称年经常性收入超过 1 亿美元（The Next Web 转述）",
+        "source_type": "媒体报道",
+        "source_url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+      }
+    ],
+    "why_it_works": "企业规划长期分散在财务、供应链、人力和销售等不同系统中，依赖周期性的手工汇总。Pigment 用统一的业务模型和 AI agent 做预测与情景分析，客户包括 Unilever、Siemens、Danone、Snowflake、Anthropic 和 Uber。SAP 希望借此补强自己的 AI 规划能力：The Next Web 援引 CNBC 称 SAP 股价今年下跌约 9%，投资者担心 AI 侵蚀传统软件的价值。对 Pigment 来说，被 SAP 收购意味着 AI 原生规划软件获得了大型企业软件厂商的认可。",
+    "takeaway": "可以引用的是 SAP 和 Pigment 官方声明中的「进入排他性谈判」；30 亿美元或约 30 亿欧元都是媒体援引知情人士的说法，官方未确认，两家公司拒绝对 CNBC 置评。交易尚未完成，仍需员工委员会协商和监管批准。10 月 22 日收录时，Pigment 的 ARR 已超过 1 亿美元，此次谈判是该条目的重大进展。",
+    "innovation_score": 5,
+    "business_score": 9,
+    "tags": [
+      "企业规划",
+      "FP&A",
+      "收购",
+      "SAP",
+      "欧洲",
+      "ARR过亿"
+    ],
+    "website": "https://www.pigment.com",
+    "sources": [
+      "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "https://www.pigment.com/blog/pigment-joining-forces-with-sap-to-power-autonomous-planning",
+      "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+      "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+      "https://dealroom.co/news/184067-sap-to-buy-ai-planning-startup-pigment-valued-at-2-3b-in-october/"
+    ],
+    "uncertain_points": "目前只是排他性谈判，不是已完成的收购。交易价格来自匿名知情人士：CNBC 口径为 30 亿美元，英国《金融时报》口径约 30 亿欧元（约 32 亿美元），两者不一致。SiliconANGLE 页面标注更新时间 11:15 EST（北京时间 12 月 23 日 00:15），The Next Web 标注 1:21 pm GMT（北京时间 21:21），Dealroom 发布于 07:43 UTC（北京时间 15:43），均在窗口内。SAP 官方页面只标注日期 December 22, 2026。"
+  },
+  {
+    "id": "petrichor-2-6m-eur-pre-seed-300k-arr-ai-revenue-memory",
+    "date_collected": "2026-12-23",
+    "status": "new",
+    "type": "both",
+    "name": "Petrichor",
+    "one_liner": "贝尔格莱德 AI 初创公司 Petrichor 完成 260 万欧元 pre-seed 轮融资，由 LAUNCHub Ventures 和 Day One Capital 共同领投，EU-Startups 称这据报是西巴尔干地区迄今最大的 pre-seed 轮。公司把企业 CRM、邮件、通话和会议中的客户信息汇成共享的「收入记忆」，再由 AI agent 为销售、市场和客户成功团队执行后续动作；公司称上线九周内 ARR 达到 28 万欧元（30 万美元）。",
+    "category": "客服销售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Petrichor 面向 B2B 公司的销售、市场和客户成功团队，自动连接 CRM、邮件、通话和会议数据，形成跨部门共享的客户记忆。AI agent 根据这些信息发现模式，并执行后续动作，例如起草外联、开展营销活动、在 CRM 中创建扩展销售机会。公司也会监测融资、招聘、与竞品互动等市场信号来寻找潜在买家。收入来自向企业客户销售平台（具体定价未披露）。创始团队包括前 Native Teams 首席销售官 Igor Radošević（CEO）、曾在微软工作的 Viktor Vujičić（CTO）和曾在 JetBrains 工作的 Aleksa Lukić。",
+    "metrics": [
+      {
+        "label": "pre-seed 融资额",
+        "value": "EU-Startups（December 22, 2026）：「Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans.」",
+        "source_type": "媒体报道",
+        "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/"
+      },
+      {
+        "label": "ARR",
+        "value": "EU-Startups：「According to the company, they reached €280k ($300k) ARR within nine weeks of launch.」The Recursive 同样报道上线九周内 ARR 达到 30 万美元",
+        "source_type": "创始人自述（公司口径，经媒体转述）",
+        "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/"
+      },
+      {
+        "label": "客户与获客",
+        "value": "客户包括 Rewardful、Squaretalk、Insightful 和 CW Carriers；早期客户来自创始人的人脉，最近 20 个客户中有 13 个由平台自身获得（公司口径）",
+        "source_type": "创始人自述（公司口径，经媒体转述）",
+        "source_url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
+      }
+    ],
+    "why_it_works": "B2B 公司关于客户的信息分散在销售、客服和市场各自使用的工具里，销售电话中的承诺常常传不到交付环节，客户反复提出的异议也传不回市场团队。Petrichor 把这些信息汇成一层共享记忆，并让 agent 直接在 CRM 中执行下一步，例如客户在客服通话中提到要开第二间办公室时，自动创建扩展销售机会并附上相关通话片段。上线九周达到约 30 万美元 ARR，说明这类「客户记忆 + 执行」的组合已经有企业愿意付费。",
+    "takeaway": "可以引用的是 EU-Startups 和 The Recursive 报道的 260 万欧元 pre-seed 轮；ARR 约 30 万美元、九周达成和「13/20 客户来自平台自身」都是公司口径。融资规模不大，ARR 的统计口径和客户数量未披露。「西巴尔干最大 pre-seed」是报道中的说法（reportedly）。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "收入记忆",
+      "GTM agent",
+      "pre-seed",
+      "塞尔维亚",
+      "ARR"
+    ],
+    "website": "https://petrichor.ai",
+    "sources": [
+      "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+      "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
+    ],
+    "uncertain_points": "The Recursive 页面标注发布时间 2026-12-22 13:57 UTC（北京时间 21:57），在窗口内；EU-Startups 只标注日期 December 22, 2026。EU-Startups 对 curl 返回 403，内容通过网页抓取读取。官网 petrichor.ai 可访问，但未核实页面内容是否属于该公司。ARR 为公司自述，未经第三方核实。"
+  },
+  {
+    "id": "isoquant-1-6m-run-rate-five-weeks-yc-inference-cloud",
+    "date_collected": "2026-12-23",
+    "status": "new",
+    "type": "profitable",
+    "name": "Isoquant",
+    "one_liner": "YC 2026 年秋季批次公司 Isoquant 的联合创始人兼 CEO Aniket Deshpande 于北京时间 12 月 22 日下午在 LinkedIn 发帖称，公司在 YC 期间用 5 周从 0 做到 160 万美元年化 run rate，签下多份六位数美元的年度合同，每日 token 处理量从 270 亿增长到 1920 亿（7 倍），全部来自 DeepSeek 和 GLM 等开源模型。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Isoquant 是面向开源模型的推理云，提供 API 和按客户工作负载、硬件调优的专用端点。公司称其自动研究 agent 会持续在 GPU kernel、内存、解码、缓存和调度等环节做实验，针对每个客户的工作负载优化推理栈。YC 页面称客户分布在北美、欧洲和亚太，部分客户从其他推理服务商或自建部署迁移过来。收入来自推理服务收费（定价未披露）。",
+    "metrics": [
+      {
+        "label": "年化 run rate（创始人自述）",
+        "value": "CEO Aniket Deshpande 的 LinkedIn 帖子：「Isoquant (YC F26) went from $0 to a $1.6 million run rate in just 5 weeks during YC. Signed multiple six-figure annual contracts. Grew daily token volume 7x from 27 billion to 192 billion across DeepSeek and GLM.」",
+        "source_type": "创始人自述",
+        "source_url": "https://www.linkedin.com/posts/anideshp_we-just-wrapped-up-y-combinator-isoquant-share-7541035595247071235-NFyI/"
+      },
+      {
+        "label": "ARR Club 记录",
+        "value": "ARR Club 于 Dec 22, 2026 将该数据记录为「Isoquant Hit $1.6M ARR in Five Weeks During YC, Signing Multiple Six-Figure Contracts」",
+        "source_type": "媒体报道（转述创始人帖子）",
+        "source_url": "https://www.arr.club/isoquant/isoquant-hit-1-6m-arr-in-five-weeks-during-yc-signing-multiple-six-figure-contracts"
+      },
+      {
+        "label": "用量与性能（公司口径）",
+        "value": "YC 公司页面称公司运营约一个月，已处理超过 1.5 万亿 token，月用户 3200，周环比增长 40%；并称生产环境中开源模型速度是其他服务商的 4 倍，超过每秒 1200 token、延迟低于 500 毫秒",
+        "source_type": "官方公布（公司口径）",
+        "source_url": "https://www.ycombinator.com/companies/isoquant"
+      }
+    ],
+    "why_it_works": "开源模型的调用量增长很快，但通用推理配置往往用不满 GPU，客户为此付出更高的单位成本和更长的等待时间。Isoquant 用自动研究 agent 持续调优推理栈，把速度和成本优势卖给对延迟敏感的消费级 AI 公司。5 周内签下多份六位数年度合同，说明至少有一部分客户愿意为更快的开源模型推理付费。",
+    "takeaway": "可以引用的是 CEO 在 LinkedIn 上自述的 5 周达到 160 万美元 run rate 和多份六位数年度合同；这是创始人自述，ARR Club 为转述，没有独立核实。创始人原文用的是 run rate，ARR Club 写成 ARR。推理服务竞争激烈，大服务商可以降价，早期 run rate 能否持续还需要观察。Isoquant 属于推理基础设施而非面向终端用户的应用，收录依据是其公开的收入信号。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "推理云",
+      "开源模型",
+      "YC",
+      "run rate",
+      "自动优化"
+    ],
+    "website": "https://isoquant.ai",
+    "sources": [
+      "https://www.linkedin.com/posts/anideshp_we-just-wrapped-up-y-combinator-isoquant-share-7541035595247071235-NFyI/",
+      "https://www.arr.club/isoquant/isoquant-hit-1-6m-arr-in-five-weeks-during-yc-signing-multiple-six-figure-contracts",
+      "https://www.ycombinator.com/companies/isoquant"
+    ],
+    "uncertain_points": "LinkedIn 帖子 ID 7541035595247071235 按雪花 ID 推算发布于北京时间 2026-12-22 15:03，在窗口内；抓取时页面显示「13h」，与此一致。收入数据只有创始人 LinkedIn 一个原始来源，ARR Club 为转述。公司所在地未核实，按海外收录。YC 页面的「运营约一个月」与创始人说的「YC 期间 5 周」时间口径略有不同。"
+  },
+  {
+    "id": "mujin-168m-series-d-extension-mujinos-physical-ai",
+    "date_collected": "2026-12-23",
+    "status": "new",
+    "type": "profitable",
+    "name": "Mujin",
+    "one_liner": "东京工业自动化公司 Mujin 于 2026 年 12 月 22 日宣布完成 1.68 亿美元的 D 轮扩展融资，其中股权融资 7000 万美元、债务融资 9800 万美元，累计融资达到约 5.79 亿美元。资金将用于推进 MujinOS 和 Physical AI 能力，扩大智能机器人产品，并在全球推广工厂和仓库自动化。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Mujin 开发 MujinOS，用统一的数字孪生平台连接并协调机器人、物料搬运设备和自动仓储系统，无需逐一手工示教机器人动作，应用包括码垛、料箱拣选和卡车卸货。公司计划从以系统集成为主转向以产品平台为主，让客户在多个站点部署这些应用，并计划通过合作伙伴推出租赁和按月使用机器人的方案。公司 2011 年成立，总部位于东京。",
+    "metrics": [
+      {
+        "label": "D 轮扩展融资额（官方公布）",
+        "value": "Mujin 官方新闻稿（Suwanee, GA - December 22, 2026）：「today announced $168 million in financing through an extension of its Series D round. The financing consists of $70 million in equity and $98 million in debt, bringing the company's cumulative financing to $579 million.」",
+        "source_type": "官方公布",
+        "source_url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation"
+      },
+      {
+        "label": "股权投资方",
+        "value": "股权投资方包括 DENSO、Hulic、Mizuho Capital、Artemis Ventures、TGC Square（SK Square 支持）、Tokyo Century 和 Sumitomo Mitsui Trust Bank；债务来自多家日本金融机构，Mizuho Securities 和 Nomura Securities 担任引荐机构",
+        "source_type": "官方公布",
+        "source_url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation"
+      },
+      {
+        "label": "Dealroom 口径",
+        "value": "Dealroom 报道为 113 亿日元（约 6990 万美元）的 D 轮扩展，累计融资 864 亿日元，对应的是股权部分",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/184215-mujin-raises-69-9m-series-d-extension-for-its-robot-platform/"
+      }
+    ],
+    "why_it_works": "工厂和仓库自动化过去往往按单台设备部署，换产品或换布局就要重新调试。MujinOS 用数字孪生统一调度机器人、搬运设备和仓储系统，目标是把自动化从单点应用扩展到整个设施。制造业和物流业面临劳动力短缺和供应链韧性压力，为这类平台提供了需求。1.68 亿美元的扩展融资中有 9800 万美元是债务，说明公司已经能够用债权融资支持扩张。",
+    "takeaway": "可以引用的是官方新闻稿中的 1.68 亿美元 D 轮扩展融资，其中股权 7000 万美元、债务 9800 万美元，累计融资约 5.79 亿美元。Dealroom 标题中的约 6990 万美元只是股权部分。公司没有披露收入、订单或部署数量，Bloomberg 此前报道公司目标 2030 年前 IPO（Dealroom 转述）。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "Physical AI",
+      "工业自动化",
+      "仓储机器人",
+      "D轮扩展",
+      "日本"
+    ],
+    "website": "https://mujin-corp.com",
+    "sources": [
+      "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "https://dealroom.co/news/184215-mujin-raises-69-9m-series-d-extension-for-its-robot-platform/",
+      "https://www.securities.io/mujin-lands-168-million-series-d-extension-to-scale-mujinos/"
+    ],
+    "uncertain_points": "官方新闻稿标注 Suwanee, GA - December 22, 2026，未给出时刻；Dealroom 发布于 2026-12-22 14:34 UTC（北京时间 22:34），在窗口内，但若官方实际发布时间早于北京时间 12 月 22 日 04:00，则事件略早于窗口。Dealroom 称这是 2025 年 12 月 D 轮首次交割之后的扩展。Mujin 成立于 2011 年，属于较成熟的机器人公司，本次按初创公司归类仅依据团队类型枚举。"
+  }
+]
