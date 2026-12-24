@@ -1,0 +1,103 @@
+[
+  {
+    "id": "auger-5-1m-new-arr-one-week-supply-chain-autonomy",
+    "date_collected": "2026-12-25",
+    "status": "new",
+    "type": "profitable",
+    "name": "Auger",
+    "one_liner": "前亚马逊全球消费者业务 CEO Dave Clark 创办的供应链 AI 公司 Auger，创始人于 2026 年 12 月 24 日 08:04（北京时间）在 X 上发帖称，公司过去一周签下 510 万美元新增 ARR，下半年新增 ARR 是上半年的 8 倍。Auger 定位为供应链的「自主操作系统」，接入企业已有的 ERP、仓储和运输系统，用 AI agent 和优化模型自动做出并执行库存、供应商和运输决策。公司未披露 ARR 总额。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Auger 面向大型企业的供应链团队，部署在客户已有的 ERP、仓储管理、运输管理和需求计划系统之上，把分散的数据汇总到一个运营层，不替换原有系统。官网称其核心是「Augentic ontology」，把约束、合同规则、财务权衡、产能和硬性限制编码进去；系统发现供应短缺等偏差后，判断客户优先级、重新分配库存，并把更新后的计划写回客户系统，常规决策自动执行，例外情况交给人工确认。GeekWire 2026 年 7 月报道称客户包括 Meta 的 Reality Labs、Fanatics 和 Kimberly-Clark。公司由 Dave Clark 与 Leigh Anne Clark 于 2024 年创立，最初获得 Oak HC/FT 1 亿美元投资，2026 年完成 Eclipse 领投的 5000 万美元 B 轮，累计融资 1.5 亿美元。",
+    "metrics": [
+      {
+        "label": "单周新增 ARR",
+        "value": "创始人兼 CEO Dave Clark 的 X 帖子（2026-12-24 00:04 UTC，北京时间 08:04）：「We closed $5.1M of new ARR in the last week. Back-half net new ARR is 8x H1.」",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/davehclark/status/2135889386063704206"
+      },
+      {
+        "label": "单周新增 ARR（LinkedIn 同步发布）",
+        "value": "Dave Clark 的 LinkedIn 帖子：「We closed $5.1M of new ARR at Auger in the last week. Back-half net new ARR is 8x H1.」帖子 ID 按 activity ID 推算发布于 2026-12-24 00:06 UTC（北京时间 08:06）",
+        "source_type": "创始人自述",
+        "source_url": "https://www.linkedin.com/posts/davehclark_we-closed-51m-of-new-arr-at-auger-in-the-share-7541655556726542336-a0E_/"
+      },
+      {
+        "label": "ARR 总额与口径说明",
+        "value": "ARR Club（Dec 24, 2026）：该数字是新增签约而非 ARR 总额，公司未披露 ARR 总额；客户包括 Meta 的 Reality Labs、Kimberly-Clark 和 Fanatics；2024 年以 Oak HC/FT 的 1 亿美元投资起步，2026 年完成 Eclipse 领投的 5000 万美元 B 轮，累计融资 1.5 亿美元",
+        "source_type": "媒体报道（ARR Club 整理，原始数字来自创始人）",
+        "source_url": "https://www.arr.club/auger/auger-closed-5-1m-new-arr-in-one-week-back-half-8x-h1"
+      }
+    ],
+    "why_it_works": "大型企业的供应链计划分散在 ERP、仓储、运输等多个系统里，计划与实际执行之间常有数周延迟，多数供应链软件只发出告警、等人工处理。Auger 不替换这些系统，而是在其上建立统一的数据层，把常规决策交给 AI agent 和优化模型自动执行。创始人在亚马逊负责过全球消费者业务和物流网络，GeekWire 报道其强调供应链需要领域知识，通用模型难以直接胜任。客户是 Meta Reality Labs、Fanatics、Kimberly-Clark 这类大型企业，单笔合同金额可能较大。",
+    "takeaway": "可以引用的是创始人 Dave Clark 在 X 和 LinkedIn 上自述的「过去一周签下 510 万美元新增 ARR、下半年新增 ARR 是上半年的 8 倍」。这是新增签约额，不是 ARR 总额，公司没有披露 ARR 总额、客户数和合同期限；单周签约也可能受合同签订时点影响，不能直接当作稳定的增长速率。X 帖子、LinkedIn 帖子和 ARR Club 的原始信息都来自创始人本人，没有独立媒体核实。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "供应链 AI",
+      "企业 agent",
+      "新增 ARR",
+      "创始人自述",
+      "前亚马逊高管"
+    ],
+    "website": "https://auger.com/",
+    "sources": [
+      "https://x.com/davehclark/status/2135889386063704206",
+      "https://www.linkedin.com/posts/davehclark_we-closed-51m-of-new-arr-at-auger-in-the-share-7541655556726542336-a0E_/",
+      "https://www.arr.club/auger/auger-closed-5-1m-new-arr-in-one-week-back-half-8x-h1",
+      "https://www.geekwire.com/2026/supply-chain-startup-auger-led-by-ex-amazon-operations-chief-raises-50m-and-lands-big-customers/"
+    ],
+    "uncertain_points": "X 帖子时间为 2026-12-24 00:04 UTC（北京时间 08:04），在窗口内；LinkedIn 帖子的发布时间按 activity ID 推算为北京时间 08:06，LinkedIn 页面只显示相对时间「20h」。ARR Club 页面标注 Dec 24, 2026，列表时间为 14:33 UTC（北京时间 22:33），在窗口内。510 万美元是一周内的新增 ARR，不是 ARR 总额。X、LinkedIn 与 ARR Club 的原始信息都来自创始人，不算相互独立的来源；未找到独立媒体报道。GeekWire 的客户和融资信息发布于 2026 年 7 月，只作为背景。"
+  },
+  {
+    "id": "xingzhitu-pre-a-60m-cny-community-delivery-robots",
+    "date_collected": "2026-12-25",
+    "status": "new",
+    "type": "profitable",
+    "name": "行之途",
+    "one_liner": "苏州社区末端配送机器人公司江苏行之途智能于 12 月 24 日宣布完成 Pre-A 轮融资，投资方为中汇金资本，结合同期相关融资支持，本阶段股权加债权融资规模超 6000 万元。投资界等报道转述公司口径：日均配送订单量达 18 万单，单月营收已突破 1000 万元，2026 年营业收入约 9000 万元，2027 年已中标金额近 3 亿元。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "行之途成立于 2021 年，聚焦室内外一体化配送机器人的研发、生产、销售及运营，面向小区、公寓等社区场景，把快递和外卖从社区交接点送到居民端，并可延伸提供安防巡检等服务。公司称已进入淘宝闪购、顺丰同城、拼多多等多家头部平台的供应商体系，落地华润、万达、龙湖、富力集团等百余个社区场景；官网称业务还延伸到高校、写字楼、医院，覆盖全国 150 余所高校。与以单一硬件销售为主的模式不同，公司把平台订单、机器人产品、智能调度系统和场景运营结合起来，覆盖订单接入、任务调度、配送履约和运维服务。本轮资金用于室内外配送机器人研发、智能调度系统升级、社区场景拓展和规模化交付体系建设，公司计划 2027 年形成 1 万台机器人产能。创始人兼 CEO 为张太亮。",
+    "metrics": [
+      {
+        "label": "Pre-A 轮融资",
+        "value": "投资界（更新于 2026-12-24 18:44）：「行之途宣布完成Pre-A轮融资，投资方为中汇金资本。结合同期相关融资支持，公司本阶段股权+债权融资规模超6000万元」；京报网（2026-12-24 14:12）和观点网（2026-12-24 16:11）表述一致",
+        "source_type": "媒体报道（公司宣布）",
+        "source_url": "https://news.pedaily.cn/202612/573653.shtml"
+      },
+      {
+        "label": "订单与营收",
+        "value": "投资界：「目前，行之途日均配送订单量达18万单，单月营收已突破1000万元。2026年，公司实现营业收入约9000万元，2027年已中标金额近3亿元。」京报网同文",
+        "source_type": "创始人自述（公司口径，经媒体转述）",
+        "source_url": "https://news.bjd.com.cn/2026/12/24/12079692.shtml"
+      },
+      {
+        "label": "落地场景与产能计划",
+        "value": "投资界：已进入淘宝闪购、顺丰同城、拼多多等多家头部平台供应商体系，落地华润、万达、龙湖、富力集团等百余个社区场景；计划于 2027 年形成 1 万台机器人产能",
+        "source_type": "创始人自述（公司口径，经媒体转述）",
+        "source_url": "https://news.pedaily.cn/202612/573653.shtml"
+      }
+    ],
+    "why_it_works": "社区末端配送高频且重复，社区准入、楼宇通行和高峰时段运力不足是配送平台和物业的共同问题。行之途从社区上楼配送切入，把机器人、智能调度和场景运营打包，接入即时配送和快递平台的订单，以真实订单驱动迭代。报道披露的日均 18 万单、单月营收突破 1000 万元和 2026 年约 9000 万元营收，说明它已有一定规模的持续运营收入，而不只是卖机器人。",
+    "takeaway": "可以引用的是投资界、京报网报道的 Pre-A 轮及「股权+债权融资规模超 6000 万元」，以及公司口径的日均 18 万单、单月营收突破 1000 万元、2026 年营收约 9000 万元。需要注意：超 6000 万元是股权加债权的合计，「2026 年实现营业收入约 9000 万元」在 12 月 24 日发布时可能包含预计部分；2027 年已中标金额近 3 亿元是中标金额，不等于已确认收入。各报道内容基本相同，应来自同一份公司通稿，缺少独立核实。",
+    "innovation_score": 4,
+    "business_score": 6,
+    "tags": [
+      "配送机器人",
+      "社区末端",
+      "Pre-A 轮",
+      "营收",
+      "苏州"
+    ],
+    "website": "http://www.xzt-ai.com/",
+    "sources": [
+      "https://news.pedaily.cn/202612/573653.shtml",
+      "https://news.bjd.com.cn/2026/12/24/12079692.shtml",
+      "https://www.guandian.hk/article/20261224/10106678.html"
+    ],
+    "uncertain_points": "投资界标注更新于 2026-12-24 18:44，京报网标注 2026-12-24 14:12，观点网标注 2026-12-24 16:11，按北京时间均在窗口内；报道正文写「近日」「12月24日宣布」。三家报道内容高度一致，可能来自同一份公司通稿，不算完全独立的来源。订单、营收和中标金额均为公司口径。「2026 年实现营业收入约 9000 万元」发布于 12 月 24 日，是否包含年末预计部分未说明。官网简介页写「单月营收 800 万元，2026 年营收目标破亿」，与本次报道的单月营收突破 1000 万元不一致，官网内容可能较早。公司的 AI 属性主要体现在机器人自主导航和智能调度，报道未披露具体算法。"
+  }
+]
