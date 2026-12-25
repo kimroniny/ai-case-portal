@@ -1,0 +1,201 @@
+[
+  {
+    "id": "h2corporation-2-3b-jpy-series-a-construction-takeoff-quoting-ai",
+    "date_collected": "2026-12-26",
+    "status": "new",
+    "type": "both",
+    "name": "H2Corporation",
+    "one_liner": "东京建设 AI 公司 H2Corporation 于 2026 年 12 月 25 日 15:04（日本时间，与北京时间相同）在 PR TIMES 宣布完成 23 亿日元（公司口径约 1500 万美元）A 轮融资，由 Brick & Mortar Ventures 与 NEA 共同领投，Coral Capital 主要参与。公司面向建材制造商、流通企业和商社，用图面理解 AI 和业务 agent 完成积算、估价和订货；官方称 ARR 较 2024 年增长 10 倍，但未披露 ARR 绝对值。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "H2Corporation 成立于 2020 年，总部在东京都港区，代表取缔役为川嶋启嗣。核心产品 AISekisan Platform（AISP）面向建材制造商、流通企业和商社：上传二维 PDF 图纸后，系统识别构件并生成数量表，再完成产品选型、报价和订货，并接入客户已有的 ERP 或核心系统，不替换原系统。另一产品 AISekisan 面向日本的机电分包和总包，从图纸和资料中识别机电与建材并输出数量表和标注图。官方称国内客户包括大型建材制造商、流通企业和商社，以及五大超级总包中的 3 家；海外客户包括美国财富 500 强企业和美澳大型建材企业。本轮资金用于扩大日本企业客户、在美国和澳大利亚配置产品与工程团队、继续研发图纸读取 AI，以及招聘。",
+    "metrics": [
+      {
+        "label": "A 轮融资",
+        "value": "PR TIMES 官方新闻稿（2026-12-25 15:04）：系列 A 总额 23 亿日元（约 1500 万米ドル），Brick & Mortar Ventures 与 NEA 共同领投，Coral Capital 主要参加；Spiral Capital、ジャフコ グループ、MetaProp、Ground Up Ventures、Boost Capital、One Capital 也参加。新闻稿称这是致力于建设业复杂业务自动化的国内创业公司中最大规模的系列 A 股权融资。",
+        "source_type": "官方公布",
+        "source_url": "https://prtimes.jp/main/html/rd/p/000000005.000148057.html"
+      },
+      {
+        "label": "ARR 增长",
+        "value": "同一新闻稿：「H2のARR（年間経常収益）は2024年から10倍に成長しました。」未披露 ARR 绝对值。",
+        "source_type": "官方公布（公司自述）",
+        "source_url": "https://prtimes.jp/main/html/rd/p/000000005.000148057.html"
+      },
+      {
+        "label": "客户与效率",
+        "value": "新闻稿：国内超级总包 5 社中 3 社导入；年商约 1.5 兆日元的美国大型石膏板与隔热材流通企业将估价制作时间缩短 70%，国内大型窗与门制造商缩短 50%。",
+        "source_type": "官方公布（公司自述）",
+        "source_url": "https://prtimes.jp/main/html/rd/p/000000005.000148057.html"
+      },
+      {
+        "label": "融资与产品报道",
+        "value": "Construction Metrics（December 25, 2026）转述同一新闻稿：¥2.3 billion Series A，约 $15 million；AISP 读取图纸、提取工程量、选择产品并起草报价和订单。",
+        "source_type": "媒体报道（转述公司新闻稿）",
+        "source_url": "https://constructionmetrics.com/2026/12/25/h2corporation-15-million-ai-takeoff-quoting/"
+      }
+    ],
+    "why_it_works": "建材询价通常从承包商发来的图纸开始，估价员要手工从图纸中提取工程量、匹配产品并写出报价，这项工作依赖少数熟练人员。H2 把图纸理解、工程量提取、选品、报价和订货串成一条流程，并接在客户已有的 ERP 上，直接进入制造商和流通企业的日常估价岗位。官方披露的客户包括日本大型总包和美澳建材企业，说明它卖的是已经进入企业流程的业务软件，而不只是演示工具。",
+    "takeaway": "可以引用的是 PR TIMES 官方新闻稿中的 23 亿日元 A 轮，以及公司自述的 ARR 较 2024 年增长 10 倍、估价时间缩短 50% 至 70%。ARR 没有绝对值，10 倍增长不能换算成收入规模。Construction Metrics 和日文转载主要复述新闻稿，不宜视为独立审计。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "建设 AI",
+      "积算估价",
+      "A 轮",
+      "日本",
+      "企业软件"
+    ],
+    "website": "https://www.h2corporation.co.jp/",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000005.000148057.html",
+      "https://constructionmetrics.com/2026/12/25/h2corporation-15-million-ai-takeoff-quoting/",
+      "https://news.toremaga.com/economy/finance/4431806.html"
+    ],
+    "uncertain_points": "新闻稿时间为 2026 年 12 月 25 日 15:04，在北京时间 12 月 25 日 04:00 至 12 月 26 日 04:00 的窗口内。23 亿日元约合 1500 万美元是公司自己的换算。ARR 只披露相对 2024 年增长 10 倍，没有绝对值、客户数或续约率。客户导入和效率提升均为公司自述。Construction Metrics 与とれまが主要转述新闻稿，不是独立核实。"
+  },
+  {
+    "id": "sure-send-1m-arr-ai-native-crm-real-estate",
+    "date_collected": "2026-12-26",
+    "status": "new",
+    "type": "profitable",
+    "name": "Sure Send",
+    "one_liner": "面向房地产和住宅按揭销售团队的 AI 原生 CRM Sure Send，创始人兼 CEO Preston Guyton 在 LinkedIn 宣布本月 ARR 超过 100 万美元。该帖按 activity ID 推算发布于北京时间 2026 年 12 月 25 日 08:08。ARR Club 同日整理称，创始人分享的仪表盘显示 ARR 为 1,014,255 美元，30 天前为 920,916 美元，六个月前为 220,370 美元。",
+    "category": "客服销售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Sure Send 由 ez Home Search, Inc. 开发，公司位于美国南卡罗来纳州默特尔比奇。产品是面向销售团队的 CRM，重点服务房地产和住宅按揭场景，把电话、短信和邮件的自动跟进、内置拨号器，以及用于降低邮件进入垃圾箱概率的邮件送达能力放在一起。官网称 Sure Send CRM 于 2026 年 3 月 1 日上线销售；创始人在帖子中也写到 3 月 1 日开始销售，4 月推出月付，5 月推出免费试用。官网关于页写明截至 2026 年 12 月 19 日有 2200 多名用户，并称贷款机构、软件公司、服务企业和顾问也在使用。创始人还说，Sure Send AI 和 Sure Send Lead Marketplace 计划在 2027 年 1 月推出。",
+    "metrics": [
+      {
+        "label": "ARR 超过 100 万美元",
+        "value": "Preston Guyton 的 LinkedIn 帖子：「So proud of our team at Sure Send. We surpassed one million ARR this month.」帖子 ID 按 activity ID 推算发布于 2026-12-25 00:08 UTC（北京时间 08:08）。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.linkedin.com/posts/preston-guyton_so-proud-of-our-team-at-sure-send-we-surpassed-share-7542018343285747713-Ju2Q/"
+      },
+      {
+        "label": "仪表盘 ARR 与增长",
+        "value": "ARR Club（Dec 25, 2026）：创始人分享的仪表盘显示 ARR 为 $1,014,255；30 天前为 $920,916，一个月增长 10.14%；60 天前为 $663,463；六个月前为 $220,370，半年增长 360%。",
+        "source_type": "媒体报道（ARR Club 整理，原始数字来自创始人仪表盘）",
+        "source_url": "https://www.arr.club/signal/sure-send-crossed-1m-arr-up-360-percent-in-six-months"
+      },
+      {
+        "label": "用户数",
+        "value": "官网关于页：「2,200+ users on Sure Send as of Dec 19, 2026」。",
+        "source_type": "官方公布",
+        "source_url": "https://suresend.ai/home/about"
+      }
+    ],
+    "why_it_works": "房地产和按揭销售的线索跟进高度依赖响应速度，通用 CRM 往往流程重、销售不愿持续使用。Sure Send 从创始人自己的房地产业务里长出来，把跟进自动化、拨号和邮件送达放进同一套面向团队的 CRM，按席位卖给从几名经纪人到数百个席位的团队。创始人披露的 ARR 突破 100 万美元，说明这套垂直销售工具已经形成可观的经常性收入。",
+    "takeaway": "可以引用的是创始人 Preston Guyton 在 LinkedIn 上自述的「本月 ARR 超过 100 万美元」，以及 ARR Club 转述仪表盘的 1,014,255 美元。LinkedIn 帖子和 ARR Club 的原始信息都来自创始人，不算相互独立的核实。官网 2200 多名用户是公司口径，且统计日为 12 月 19 日。",
+    "innovation_score": 4,
+    "business_score": 6,
+    "tags": [
+      "AI CRM",
+      "房地产销售",
+      "ARR",
+      "创始人自述",
+      "垂直软件"
+    ],
+    "website": "https://suresend.ai/",
+    "sources": [
+      "https://www.linkedin.com/posts/preston-guyton_so-proud-of-our-team-at-sure-send-we-surpassed-share-7542018343285747713-Ju2Q/",
+      "https://www.arr.club/signal/sure-send-crossed-1m-arr-up-360-percent-in-six-months",
+      "https://suresend.ai/home/about"
+    ],
+    "uncertain_points": "LinkedIn 页面只显示相对时间「20h」，发布时间按 activity ID 推算为北京时间 2026-12-25 08:08，在窗口内。ARR Club 页面的 datePublished 为 2026-12-25 10:26 UTC（北京时间 18:26）。1,014,255 美元及环比数字来自 ARR Club 对创始人仪表盘的描述，未见独立审计。帖子评论中有人把增长理解为 trailing twelve months，创始人原文写的是 ARR，口径以原文为准。Sure Send AI 尚未上线，计划 2027 年 1 月发布。"
+  },
+  {
+    "id": "pettichat-angel-round-30k-pet-ai-translator",
+    "date_collected": "2026-12-26",
+    "status": "new",
+    "type": "both",
+    "name": "PettiChat（萌小译）",
+    "one_liner": "36氪 12 月 25 日 17:19 首发：宠物 AI 公司 PettiChat（杭州皮皮窝科技）近日完成千万元级天使轮融资，投资方包括科大讯飞、杭州浩钥企业管理有限公司及浙大强鹰相关基金。创始人李景元称，宠物 AI 翻译器累计售出约 3 万台，海外标准售价 179 美元。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "PettiChat 的产品是戴在宠物项圈上的 AI 翻译器，尝试把猫狗叫声转成主人能理解的表达，也可以把主人的话转成模拟的猫狗叫声。销售渠道包括品牌独立站、亚马逊和 TikTok，国内进入京东、淘宝等平台。公司称近期上线宠物数字孪生 PettiLive! 和 AI 健康管理助手 PettiCare，由自研宠物多模态模型 PettiWorld 支持；PettiLive! 用声音传感器和六轴运动传感器记录进食、运动和睡眠等行为。2026 年 4 月，36氪曾报道其获得藕舫天使与华旦天使联合投资的 100 万美元种子轮。公司称第一代产品此前没有大规模推广，计划在第二代产品推出后再加大市场投入，并准备在 CES 2027 展示。",
+    "metrics": [
+      {
+        "label": "天使轮融资",
+        "value": "36氪首发（2026-12-25 17:19，搜狐转载）：「宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。」",
+        "source_type": "媒体报道（36氪首发）",
+        "source_url": "https://www.sohu.com/a/1119822194_114778"
+      },
+      {
+        "label": "累计销量与售价",
+        "value": "同一报道：创始人李景元告诉 36氪，宠物 AI 翻译器已累计售出约 3 万台，海外标准售价为 179 美元。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.sohu.com/a/1119822194_114778"
+      },
+      {
+        "label": "此前种子轮",
+        "value": "同一报道：2026 年 4 月，PettiChat 获得由浙大校友基金藕舫天使与华旦天使联合投资的 100 万美元种子轮融资。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.sohu.com/a/1119822194_114778"
+      }
+    ],
+    "why_it_works": "宠物主人很难从叫声和行为判断宠物的需求，翻译项圈把这个问题做成可佩戴硬件，并直接在电商和独立站销售。约 3 万台的累计销量如果属实，说明这个小品类已经有真实购买，而不只是概念演示。科大讯飞的投资也把语音识别公司带进动物声音识别的合作讨论，但合作仍停留在探讨阶段。",
+    "takeaway": "可以引用的是 36氪报道的千万元级天使轮，以及创始人自述的累计售出约 3 万台、海外标准售价 179 美元。千万元级没有精确金额。酷玩 Blog 等同日文章内容与 36氪稿接近，不宜当成独立核实。3 万台是累计销量，不是收入，也没有披露退货和复购。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "宠物 AI",
+      "翻译项圈",
+      "天使轮",
+      "智能硬件",
+      "杭州"
+    ],
+    "website": "https://pettichat.com/",
+    "sources": [
+      "https://www.sohu.com/a/1119822194_114778",
+      "https://36kr.com/p/4126212773829120",
+      "https://www.kuwanapp.com/blog/chong-wu-ai-gong-si-pettichat-wan-cheng-qian-wan-yuan-ji/"
+    ],
+    "uncertain_points": "36氪稿件时间为 2026-12-25 17:19，在窗口内；正文写「近日完成」，没有给出融资签约的具体日期。融资金额只有「千万元级」。累计约 3 万台为创始人对 36氪的口述。酷玩 Blog 为转述，不是独立来源。报道提到浙江移动合作产品一个月预售 2 万台，这是另一款合作产品的公开报道转述，不能直接算作 PettiChat 自身销量。官网域名以公开产品页为准，未逐一核对是否为公司唯一官网。"
+  },
+  {
+    "id": "jd-computer-use-voice-payment-launch",
+    "date_collected": "2026-12-26",
+    "status": "new",
+    "type": "innovative",
+    "name": "京东语音支付",
+    "one_liner": "金融界 12 月 25 日 20:44 报道，京东 PC 端上线语音支付，称这是行业首个面向 AI 操作电脑（Computer Use）场景的语音支付。AI 协助用户选定商品并进入收银台后，用户按提示语音确认，经声纹核验和风控检查后完成付款，无需手动输入支付密码。报道未披露交易笔数或支付金额。",
+    "category": "电商零售",
+    "region": "中国",
+    "team_type": "大公司",
+    "business_model": "京东语音支付补的是 AI 操作网页购物时的付款环节。用户在收银台看到金额后开口确认，系统用动态语音指令和活体声纹识别做双重验证，既识别说了什么，也核验是谁在说。报道称，已接入京东收银台的商家可以一键升级开通，新商家和开发者可由 AI 协助完成配置；该能力不绑定特定硬件，也不依赖单一 AI 软件，可适配支持网页操作的 AI 工具。它被放在京东 AI 支付产品体系中：京东 AI 付覆盖智能眼镜、手机、车载和机器人等跨终端场景，AI 专属钱包 ClawTip 面向智能体提供独立钱包和小额支付，语音支付负责网页收银台这一步。",
+    "metrics": [
+      {
+        "label": "产品上线",
+        "value": "金融界（2026-12-25 20:44）：「12月25日，京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。」36氪快讯同日 21:00 标题为「京东上线行业首个Computer Use语音支付」。",
+        "source_type": "媒体报道",
+        "source_url": "https://m.jrj.com.cn/madapter/finance/2026/12/25204459660234.shtml"
+      },
+      {
+        "label": "支付断点测试",
+        "value": "金融界转述：「据ONAA 对近1.5万家店铺的测试显示，约49%的店铺允许AI智能体在无人介入的情况下完成选购并进入准备付款状态，但没有任何一家，允许智能体在第一次尝试时独立完成付款。」",
+        "source_type": "媒体报道（转述第三方测试）",
+        "source_url": "https://m.jrj.com.cn/madapter/finance/2026/12/25204459660234.shtml"
+      }
+    ],
+    "why_it_works": "能操作网页的 AI 已经可以搜索、比价并把商品放进购物车，但付款通常仍要人输入密码或另行授权。京东把确认动作改成语音，并保留用户对每一笔付款的确认，同时让已接入京东收银台的商家不必为 AI 单独改造付款入口。这是支付流程上的产品形态变化，目前还没有公开的使用量。",
+    "takeaway": "可以引用的是 12 月 25 日京东 PC 端上线语音支付，以及报道所称的「行业首个面向 Computer Use 场景的语音支付」。没有交易额、开通商家数或用户数。「行业首个」是报道或发布口径，未见独立比较。「没有任何一家允许智能体第一次尝试时独立完成付款」来自报道转述的 ONAA 测试，测试方法和样本未在该文中展开。",
+    "innovation_score": 7,
+    "business_score": 4,
+    "tags": [
+      "语音支付",
+      "Computer Use",
+      "AI 支付",
+      "京东",
+      "产品上线"
+    ],
+    "website": "https://www.jd.com/",
+    "sources": [
+      "https://m.jrj.com.cn/madapter/finance/2026/12/25204459660234.shtml",
+      "https://36kr.com/newsflashes/4127570968451846"
+    ],
+    "uncertain_points": "金融界时间为 2026-12-25 20:44，36氪快讯为 2026-12-25 21:00，均在窗口内。未找到京东官方新闻稿原文。没有交易规模或收入数据。各报道口径接近，可能来自同一份发布材料。「行业首个」未经独立核实。"
+  }
+]
