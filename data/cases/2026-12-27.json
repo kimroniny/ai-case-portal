@@ -1,0 +1,103 @@
+[
+  {
+    "id": "imagineart-50m-arr-bootstrapped-ai-creative-suite",
+    "date_collected": "2026-12-27",
+    "status": "new",
+    "type": "profitable",
+    "name": "ImagineArt",
+    "one_liner": "AI 图像、视频、音频创作平台 ImagineArt 的联合创始人兼首席增长官 Zain Ul Abedien 于 2026-12-25 21:21 UTC（北京时间 12 月 26 日 05:21）在 X 发帖，称公司「we're at $50M+ ARR now」；联合创始人兼 CTO Abdullah 于 2026-12-26 17:00 UTC（北京时间 12 月 27 日 01:00）发帖称「ImagineArt. $50M+ ARR now, bootstrapped」。此前公司 10 月 30 日的官方博客写的是自筹资金做到 3500 万美元以上 ARR，ARR Club 5 月 20 日记录的是超过 4500 万美元 ARR。",
+    "category": "设计创意",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "ImagineArt 由创始人兼 CEO Ahmed Abubakar 与团队在巴基斯坦伊斯兰堡的国家科技园（NSTP）起步，创始团队此前做过在手机本地运行的 AI 背景移除工具。公司官方博客称，ImagineArt 从单一的 AI 图像生成器扩展为覆盖图像、视频、声音和语音的创作套件，训练了自有模型，并把工具接入 ChatGPT、Claude、Cursor、Grok 和 Manus；官方称 Unilever、Calvin Klein、Tommy Hilfiger、Bata 等品牌在使用。博客称公司没有大规模融资，从 3 人发展到 50 多人，2026 年在旧金山 45 Belden Place 开设总部，伊斯兰堡仍是主要研发地。收入来自订阅等付费，具体定价和付费用户数本次未核实。",
+    "metrics": [
+      {
+        "label": "ARR 超过 5000 万美元",
+        "value": "联合创始人兼 CGO Zain Ul Abedien 的 X 帖子（2026-12-25 21:21 UTC，北京时间 12 月 26 日 05:21）：「we're at $50M+ ARR now.」核对时约 981 个赞、约 6.1 万次浏览。",
+        "source_type": "创始团队自述",
+        "source_url": "https://x.com/ZainUlAbedien18/status/2136573114557341919"
+      },
+      {
+        "label": "ARR 超过 5000 万美元（联合创始人再次表述）",
+        "value": "联合创始人兼 CTO Abdullah 的 X 帖子（2026-12-26 17:00 UTC，北京时间 12 月 27 日 01:00）：「that one is ImagineArt. $50M+ ARR now, bootstrapped」。与上一条同属公司内部人员，不是独立来源。",
+        "source_type": "创始团队自述",
+        "source_url": "https://x.com/abdullahme/status/2136869662491087350"
+      },
+      {
+        "label": "此前公开的 ARR 口径",
+        "value": "ImagineArt 官方招聘博客（2026-10-30）：「bootstrapped ImagineArt to more than $35M in annual recurring revenue, from three people to a team of 50+」。ARR Club（2026-05-20）记录其 ARR 超过 4500 万美元。",
+        "source_type": "官方公布（公司博客）/ 第三方整理",
+        "source_url": "https://www.imagine.art/careers/blogs/islamabad-to-san-francisco"
+      },
+      {
+        "label": "Imagine API 年化收入",
+        "value": "Zain Ul Abedien 的 X 帖子（2026-12-26 16:40 UTC，北京时间 12 月 27 日 00:40）：「Imagine API is about to cross a $1M annual run rate, and we launched it 2 days ago」。是「即将突破」，不是已达成。",
+        "source_type": "创始团队自述",
+        "source_url": "https://x.com/ZainUlAbedien18/status/2136864690718572725"
+      }
+    ],
+    "why_it_works": "AI 图像和视频生成的用户愿意为出图质量、风格控制和批量创作付费，ImagineArt 从早期图像生成器扩展到图像、视频、声音和语音，并接入用户已经在用的 ChatGPT、Claude 等入口，扩大了使用场景。公司称自己训练模型、没有依赖大规模融资，如果 5000 万美元以上 ARR 属实，说明这条自筹资金的创作工具路线已经形成较大的订阅收入。",
+    "takeaway": "可以引用的是两位联合创始人在 X 上自述的「$50M+ ARR」，以及公司 10 月博客中的「3500 万美元以上 ARR」。两条 X 帖子来自同一家公司的内部人员，不能互相作为独立核实。5000 万美元是「以上」的约数，没有仪表盘截图或审计数据。",
+    "innovation_score": 5,
+    "business_score": 8,
+    "tags": [
+      "AI 创作",
+      "图像生成",
+      "视频生成",
+      "ARR",
+      "自筹资金",
+      "创始团队自述"
+    ],
+    "website": "https://www.imagine.art/",
+    "sources": [
+      "https://x.com/ZainUlAbedien18/status/2136573114557341919",
+      "https://x.com/abdullahme/status/2136869662491087350",
+      "https://www.imagine.art/careers/blogs/islamabad-to-san-francisco",
+      "https://www.arr.club/imagineart/imagineart-surpasses-45m-arr-serving-millions-of-users"
+    ],
+    "uncertain_points": "两条原始帖子的发布时间分别为北京时间 12 月 26 日 05:21 和 12 月 27 日 01:00，均在窗口内；X 发布时间取自 API 返回的 created_at（UTC）并换算。5000 万美元以上 ARR 只有创始团队自述，未见独立媒体报道或仪表盘。公司 10 月博客写 3500 万美元以上，ARR Club 5 月写超过 4500 万美元，三者口径和时间点不同，增长幅度不宜直接相减。CTO 帖子称 bootstrapped，公司博客也称没有大规模融资，但未说明是否完全没有外部投资。「Imagine API 即将突破 100 万美元年化收入」是预期表述。"
+  },
+  {
+    "id": "haibo-tens-of-millions-cny-series-a-plus-water-embodied-unmanned-ship",
+    "date_collected": "2026-12-27",
+    "status": "new",
+    "type": "profitable",
+    "name": "海舶无人船",
+    "one_liner": "36氪硬氪于 2026 年 12 月 26 日 18:00 首发：水域具身智能公司「海舶无人船」近日宣布完成数千万元 A+ 轮融资，由泥藕资本管理的池州兴池创业投资基金领投。报道转述公司口径：已服务 500 多个地区、落地 1000 多项业务、交付 800 多台套产品，累计航行里程超 6 万公里。融资金额只有「数千万元」这一区间，未披露收入。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "海舶成立于 2019 年，以智能无人船为载体，做水域场景中的具身智能和物理 AI。产品覆盖环保、水利、海事、应急、测绘等作业，客户包括水利、环保、海事，以及海洋风电、港口巡检等场景。公司从内河湖泊向近海、远海扩展，硬件上针对盐雾、浪涌和连续作业做船体与传感器适配，软件上融合视觉、毫米波雷达、激光雷达和惯性导航，并用真实水域数据和物理 AI 仿真平台迭代模型。创始人梁栋称，客户采购的不是一台设备，而是希望用无人化装备提高作业效率、降低人工投入。本轮资金用于核心技术研发、开放水域自主能力、数据闭环与仿真平台、船端算力与控制系统，以及海洋产品线和市场拓展。",
+    "metrics": [
+      {
+        "label": "A+ 轮融资",
+        "value": "36氪硬氪首发（2026-12-26 18:00）：「水域具身智能公司『海舶无人船』近日宣布完成数千万元A+轮融资，本轮由泥藕资本所管理的池州兴池创业投资基金领投。」未披露具体金额和估值。",
+        "source_type": "媒体报道（硬氪首发，转述公司宣布）",
+        "source_url": "https://36kr.com/p/4125824482087425"
+      },
+      {
+        "label": "交付与服务规模",
+        "value": "同一报道：「截至目前，海舶已经服务500多个地区，落地1000多项业务，交付800多（台）套产品……累计航行里程超6万公里。」为公司口径，报道未给出收入或订单金额。",
+        "source_type": "公司自述（经硬氪转述）",
+        "source_url": "https://36kr.com/p/4125824482087425"
+      }
+    ],
+    "why_it_works": "水质监测、河道巡检、海事巡查和海上风电运维过去依赖人工出航，频次和安全成本都高。海舶把无人船做成可交付的作业装备，并强调设备要融进客户已有业务流程，而不是只展示自主航行。报道给出的交付台套、服务地区和业务数量，说明它已经在多个水域场景里重复交付，而不只是示范项目。",
+    "takeaway": "可以引用的是硬氪首发中的「数千万元 A+ 轮」和领投方，以及公司自述的交付与服务规模。金额没有精确数字，也没有收入。英文站 eu.36kr.com 是同一篇首发的译文，不宜当作独立核实。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "无人船",
+      "水域具身智能",
+      "物理 AI",
+      "A+ 轮",
+      "中国"
+    ],
+    "website": "",
+    "sources": [
+      "https://36kr.com/p/4125824482087425",
+      "https://eu.36kr.com/en/p/4125824482087425"
+    ],
+    "uncertain_points": "报道发布时间 2026-12-26 18:00，在北京时间 12 月 26 日 04:00 至 12 月 27 日 04:00 的窗口内；正文写「近日宣布」，没有给出公司宣布融资的具体日期。融资金额仅为「数千万元」，估值、收入和订单金额均未披露。服务地区、业务数量、交付台套和航行里程均为公司自述。目前只核到硬氪首发及其英文译文，没有第二个独立来源。公司官网本次未核实，website 留空。"
+  }
+]
