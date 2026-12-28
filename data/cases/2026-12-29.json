@@ -1,0 +1,306 @@
+[
+  {
+    "id": "aeva-ai-2-4m-arr-700-clinics-receptionist",
+    "date_collected": "2026-12-29",
+    "status": "new",
+    "type": "profitable",
+    "name": "Aeva AI",
+    "one_liner": "新西兰联合健康诊所的 AI 电话前台 Aeva AI，联合创始人兼 CEO Chris Baxter 在 LinkedIn 年终回顾中自述，公司 ARR 已达 240 万美元，超过 700 家诊所把电话交给它；12 个月前公司只有两名创始人、ARR 为 73 万美元。ARR Club 于 2026-12-28 整理了这条披露。",
+    "category": "医疗健康",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Aeva AI 由 Chris Baxter 与 Louis Evans 在新西兰创立，做联合健康（allied health）诊所的 AI 接待员：全天接听患者来电，并直接在诊所已使用的 Cliniko、Splose、PracSuite、Nookal 里预约、改期或取消。Baxter 称公司是自筹资金，2025 年仍由两位创始人自己做完全部工作，2026 年从零员工扩到新增 8 名分布在不同时区的员工，团队到 10 人。2026 年产品增加了上述诊所系统集成、两周免费试用、WebChat，以及 12 月的 Aeva SMS。官网定价页写明有 14 天免费试用，套餐从每天 4 澳元起。Baxter 称 Aeva 已为诊所带来超过 1450 万美元的预约相关收入，这是公司口径，且不是 Aeva 自身收入。",
+    "metrics": [
+      {
+        "label": "ARR 240 万美元",
+        "value": "Chris Baxter 的 LinkedIn 年终回顾：「we're now at $2.4M ARR, and 700+ clinics trust us with their phones.」并写到 12 个月前 ARR 为 73 万美元，3 月达到 100 万美元，8 月超过 200 万美元。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7543043035971067906/"
+      },
+      {
+        "label": "诊所数与团队",
+        "value": "同一帖子：团队从两名创始人变为 10 人；2027 年目标是把 ARR 再翻倍到 450 万美元。ARR Club 2026-12-28 的整理与该帖一致。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.arr.club/signal/aeva-ai-hit-2-4m-arr"
+      }
+    ],
+    "why_it_works": "诊所漏接电话会直接丢掉预约。Aeva 把接待嵌进诊所已经在用的预约系统，而不是再做一个独立后台，所以付费理由清楚。创始人自述一年内 ARR 从 73 万美元增至 240 万美元，且没有外部融资。",
+    "takeaway": "垂直场景里，替代一个具体的漏单环节，比做一个通用助手更容易形成可核对的收入。收入数字目前仍是创始人自述。",
+    "innovation_score": 4,
+    "business_score": 7,
+    "tags": [
+      "AI 接待员",
+      "诊所电话",
+      "ARR",
+      "自筹资金",
+      "创始人自述"
+    ],
+    "website": "https://www.aevaai.com",
+    "sources": [
+      "https://www.linkedin.com/feed/update/urn:li:activity:7543043035971067906/",
+      "https://www.arr.club/signal/aeva-ai-hit-2-4m-arr"
+    ],
+    "uncertain_points": "240 万美元 ARR、700 多家诊所和超过 1450 万美元预约收入都是创始人自述，没有仪表盘或审计。ARR Club 是对同一条 LinkedIn 帖子的整理，不是独立核实。LinkedIn 活动 ID 按常见雪花算法推算约为 2026-12-27 20:00 UTC（北京时间 12 月 28 日 04:00），正好落在本窗口起点附近；页面只显示相对时间「1d」，精确发布时间未能从页面直接读出。"
+  },
+  {
+    "id": "indramind-acquires-graphext-ai-analytics-assets",
+    "date_collected": "2026-12-29",
+    "status": "new",
+    "type": "profitable",
+    "name": "Graphext（IndraMind 收购其 AI 分析资产）",
+    "one_liner": "Indra Group 于 2026-12-28 宣布，旗下 IndraMind 已达成协议，收购马德里公司 Graphext 的 AI 数据分析与可视化资产，范围包括 Graphext、Datoflow、Datocat、Achent 四款软件及相关知识产权和专业人才，不是收购整家公司。交易金额未披露。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Graphext 是马德里的 AI 数据分析与可视化工具公司，官方介绍强调用可视化方式探索数据关系、社区和模式，并结合自然语言处理、生成式 AI 和 agent 架构。IndraMind 做面向决策的情报平台。Indra 称，这次资产收购用于加强 IndraMind 的分析能力和 agentic AI，服务社会、企业、战略资源和国家情报等场景，以及关键基础设施、安全与防务相关决策。Graphext 联合创始人兼 CEO Victoriano Izquierdo 表示，分析界面的价值在于把决策所需的上下文放到人面前。",
+    "metrics": [
+      {
+        "label": "资产收购",
+        "value": "Indra Group 2026 年 12 月 28 日公告：IndraMind 达成协议，收购 Graphext 的技术资产，包括四款软件产品及其知识产权，并纳入专业人才。公告未披露金额。",
+        "source_type": "官方公布",
+        "source_url": "https://www.indragroup.com/es/noticias/indramind-adquiere-los-activos-de-graphext-para-ampliar-sus-capacidades-en-la-ia-agentica-y-el-analisis-avanzado-de-datos"
+      },
+      {
+        "label": "交易性质",
+        "value": "Unite.AI 2026-12-28 报道：收购的是四款分析产品和知识产权，而不是 Graphext 整家公司。Expansion 同日也报道 Indra 购买这家西班牙公司的分析与可视化技术。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets/"
+      }
+    ],
+    "why_it_works": "买方要的是已经做成产品的可视化分析和 agent 能力，用来补自己的情报平台，而不是从零做界面。资产交易说明这类垂直分析工具可以被更大的平台收购。",
+    "takeaway": "收购公告本身是商业信号，但没有金额时，不能据此判断交易规模或 Graphext 的收入。",
+    "innovation_score": 4,
+    "business_score": 6,
+    "tags": [
+      "收购",
+      "数据分析",
+      "可视化",
+      "西班牙",
+      "金额未披露"
+    ],
+    "website": "https://www.graphext.com",
+    "sources": [
+      "https://www.indragroup.com/es/noticias/indramind-adquiere-los-activos-de-graphext-para-ampliar-sus-capacidades-en-la-ia-agentica-y-el-analisis-avanzado-de-datos",
+      "https://www.unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets/",
+      "https://www.expansion.com/empresas/2026/12/28/indra-compra-tecnologia-analisis-visualizacion-datos-espanola-graphext.html"
+    ],
+    "uncertain_points": "交易金额未披露。公告用的是达成协议，是否已经交割没有说明。这是资产收购，不是收购整家公司。"
+  },
+  {
+    "id": "wondermind-multimillion-series-a-indonesia-ai-tutoring",
+    "date_collected": "2026-12-29",
+    "status": "new",
+    "type": "both",
+    "name": "WonderMind",
+    "one_liner": "36氪 2026-12-28 09:57 快讯称，东南亚教育科技公司 WonderMind 近日完成数百万美元 A 轮融资，东南亚投资机构和个人投资者参与，老股东 ATM Capital 等继续加注。Dealroom 同日报道，公司把线下学习中心和 AI 课后辅导结合起来，金额未披露具体数字。",
+    "category": "教育",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "WonderMind 面向东南亚，尤其是印尼，做线下小班学习中心，并配合 AI 课后辅导。硬氪相关报道的标题概括为出海印尼做「线下小班+AI课后辅导」，并称其用 AI 闭环追求高续费。Dealroom 称公司在大雅加达有 7 个中心，服务数千名学生；这些运营数字是报道转述，不是公司财报。官网介绍其课程包括儿童英语和中文。本轮资金用于扩展线下学习中心网络，以及 AI 技术研发和应用。",
+    "metrics": [
+      {
+        "label": "A 轮融资",
+        "value": "36氪英文快讯 2026-12-28 09:57：近日完成数百万美元 A 轮。投资方包括东南亚投资机构和个人投资者，ATM Capital 等老股东继续加注。未披露精确金额。",
+        "source_type": "媒体报道",
+        "source_url": "https://eu.36kr.com/en/newsflashes/4131233677960967"
+      },
+      {
+        "label": "业务规模",
+        "value": "Dealroom 2026-12-28 10:22 UTC：大雅加达 7 个中心、数千名学生，报道用 reportedly。公司没有披露收入。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/185062-wondermind-lands-multi-million-dollar-series-a-for-indonesia-edtech-push/"
+      }
+    ],
+    "why_it_works": "语言培训仍依赖线下小班，AI 被放在课后辅导和续费环节，而不是完全替代面授。融资说明这种混合模式仍能拿到机构资金，但收入和续费率没有公开。",
+    "takeaway": "「数百万美元」只能说明有一轮 A 轮，不能当成精确融资额。线下教育叠加 AI 的效果，还要看续费和收入，这次都没有披露。",
+    "innovation_score": 5,
+    "business_score": 5,
+    "tags": [
+      "教育 AI",
+      "印尼",
+      "A 轮",
+      "线下小班",
+      "课后辅导"
+    ],
+    "website": "https://wondermindedu.com/en/",
+    "sources": [
+      "https://eu.36kr.com/en/newsflashes/4131233677960967",
+      "https://dealroom.co/news/185062-wondermind-lands-multi-million-dollar-series-a-for-indonesia-edtech-push/"
+    ],
+    "uncertain_points": "融资金额只写「数百万美元」。Dealroom 的中心数和学生数带有 reportedly。公告写「近日」，精确交割日未披露，公开报道时间在本窗口内。"
+  },
+  {
+    "id": "lingtong-figurobot-nearly-100m-cny-pre-a-desktop-humanoid",
+    "date_collected": "2026-12-29",
+    "status": "new",
+    "type": "both",
+    "name": "灵童机器人（Figurobot）",
+    "one_liner": "微型人形机器人企业灵童机器人（Figurobot）近日完成近亿元 Pre-A 轮融资，投资方为西湖科创投和清智资本，鞍羽资本担任长期独家财务顾问。36氪 12 月 28 日快讯、Dealroom 同日报道和凤凰网转载的环球科技网报道都写到这一轮。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "灵童做桌面级、消费向的微型人形机器人，品牌 Figurobot。公开产品包括约 60 厘米、可站立行走和下蹲跳舞的「念」，以及约 28 厘米、带可动硅胶面部的 FR-NIA，另有面向开发者的科研版 FR-R1。报道称硬件由公司自研，对话可由第三方语言模型处理。资金用于产品交付、生产工厂建设、用户体验研发，以及新产品和外部 IP 合作。环球科技网称，截至 2026 年 12 月公司年内已累计完成 2 轮亿元级融资。",
+    "metrics": [
+      {
+        "label": "Pre-A 轮近亿元",
+        "value": "36氪 2026-12-28 快讯（经 AIGC 官网 12 月 28 日 14:20 转述）：近日完成近亿元 Pre-A 轮，投资方为西湖科创投和清智资本。Dealroom 2026-12-28 10:09 UTC 写为 nearly 100 million yuan，约 1500 万美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/185051-lingtong-raises-15m-pre-a-for-desktop-humanoid-robots/"
+      },
+      {
+        "label": "年内融资与产品",
+        "value": "凤凰网 2026-12-28 15:57 转环球科技网：近日完成新一轮 Pre-A，投资机构包括清智资本、西湖科创投等；截至 2026 年 12 月年内累计完成 2 轮亿元级融资。该文没有在可见段落里重复「近亿元」这一本轮金额。",
+        "source_type": "媒体报道",
+        "source_url": "https://tech.ifeng.com/c/8zE2H9aPFfx"
+      }
+    ],
+    "why_it_works": "它不走大型通用人形路线，而是把人形机器人做成桌面陪伴和 IP 角色载体，并用众筹和海外渠道验证兴趣。融资被用于交付和建厂，说明公司在从样机转向交付。",
+    "takeaway": "众筹金额是预付和关注度，不等于已确认的销售收入。量产交付仍待验证。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "桌面人形机器人",
+      "消费机器人",
+      "Pre-A 轮",
+      "Figurobot",
+      "陪伴机器人"
+    ],
+    "website": "https://www.figurobot.com/",
+    "sources": [
+      "https://dealroom.co/news/185051-lingtong-raises-15m-pre-a-for-desktop-humanoid-robots/",
+      "https://tech.ifeng.com/c/8zE2H9aPFfx",
+      "https://aigc.izzi.cn/article/950924.html"
+    ],
+    "uncertain_points": "本轮金额是「近亿元」，不是精确数字。Dealroom 和 CompaniesHistory 写上海，企查查页面显示主体在杭州西湖区，注册地口径不一致。众筹数字也不一致：Dealroom 写 Kickstarter 筹得 717,753 港元、128 名支持者；环球科技网写日本众筹约 5000 万日元、近 500 位支持者；AIGC 官网引述截至 12 月 20 日日本 GREEN FUNDING 超过 4400 万日元。这些可能是不同平台或不同截止日，不能直接当成收入。"
+  },
+  {
+    "id": "zinian-awaken-tens-of-millions-cny-angel-plus-character-robots",
+    "date_collected": "2026-12-29",
+    "status": "new",
+    "type": "innovative",
+    "name": "子念科技（Awaken）",
+    "one_liner": "36氪 2026-12-28 10:53 快讯称，角色机器人品牌 Awaken 所属公司杭州子念科技有限公司宣布完成数千万人民币天使+轮融资，由顺为资本独家投资，资金用于角色机器人产品研发及全球市场拓展。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "Awaken 被报道为 Character Robotics（角色机器人）品牌，方向是让 IP 角色从静态收藏变成可互动的机器人，涉及外观、动作、神态和交互。36氪快讯没有披露具体型号、售价、是否量产或收入。有早期报道称收藏级雕像品牌创始人再次创业，方向为角色机器人；团队一侧是机器人本体和运控，一侧是角色与工业设计。",
+    "metrics": [
+      {
+        "label": "天使+轮融资",
+        "value": "36氪英文快讯 2026-12-28 10:53：完成数千万人民币天使+轮，顺为资本独家投资。",
+        "source_type": "媒体报道",
+        "source_url": "https://eu.36kr.com/en/newsflashes/4131291987502600"
+      },
+      {
+        "label": "融资与方向",
+        "value": "ITBEAR 2026-12-28 13:04：完成天使+轮，金额数千万元人民币，顺为资本独家投资。该文把公司写成北京子念科技，与 36氪的杭州不一致。",
+        "source_type": "媒体报道",
+        "source_url": "https://m.itbear.com.cn/html/2026-12/1646354.html"
+      }
+    ],
+    "why_it_works": "消费机器人如果卖的是角色和陪伴，而不是搬运效率，产品定义会不同。这笔早期融资说明有机构愿意为这个方向出钱，但产品和销售尚未被公开验证。",
+    "takeaway": "早期硬件融资可以说明方向受到关注，不能说明产品已经卖出去。金额只有「数千万」区间。",
+    "innovation_score": 6,
+    "business_score": 4,
+    "tags": [
+      "角色机器人",
+      "消费机器人",
+      "天使+轮",
+      "顺为资本",
+      "Awaken"
+    ],
+    "website": "",
+    "sources": [
+      "https://eu.36kr.com/en/newsflashes/4131291987502600",
+      "https://m.itbear.com.cn/html/2026-12/1646354.html"
+    ],
+    "uncertain_points": "36氪写杭州子念科技，ITBEAR 写北京子念科技，所在地不一致。没有找到可确认的官网。产品是否量产、售价和收入均未披露。RecodeX 文章是基于公开资料的自动写作，不作为独立来源。"
+  },
+  {
+    "id": "atomflow-over-10m-cny-chemistry-drug-discovery-ai",
+    "date_collected": "2026-12-29",
+    "status": "new",
+    "type": "both",
+    "name": "原子流（AtomFlow）",
+    "one_liner": "投资界 2026-12-28 09:28 报道，原子流（深圳）科技近日完成超千万元人民币融资，丹麓资本领投，龙华资本、未来之光、乐普医疗等跟投。公司做化学与药物研发的 AI 工具，包括分子语言 MoleCode、化学结构识别和化学研发智能体。",
+    "category": "医疗健康",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "原子流希望让大模型更准确地描述和编辑分子。团队提出分子语言 MoleCode，用结构化文本刻画原子之间的连接。产品包括融合光学化学结构识别（OCSR）与大语言模型的化学语料解析流程，让科研人员按分子结构检索文献和实验记录；2026 年上线 OCSR 服务，并推出通用化学研发智能体，量子化学计算智能体已开放内测。资金用于技术研发、产品迭代和市场拓展。收入和客户数未披露。",
+    "metrics": [
+      {
+        "label": "超千万元融资",
+        "value": "投资界 2026-12-28 09:28：近日完成超千万元人民币融资，丹麓资本领投，龙华资本、未来之光、乐普医疗等跟投。",
+        "source_type": "媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/573754.shtml"
+      },
+      {
+        "label": "OCSR 准确率",
+        "value": "投资界转述公司披露：在涵盖 26,810 张分子结构图的 8 个公开测试集上，OCSR 综合识别准确率 99.5%，并称领先于参测的 4 款开源模型。",
+        "source_type": "公司自述（媒体转述）",
+        "source_url": "https://www.newtimespace.com/zh-cn/tech/1472699.html"
+      }
+    ],
+    "why_it_works": "化学文献里的分子结构经常是图片，实验条件散落在正文和表格里。按分子结构检索，是研发人员的具体工作。融资来自医疗相关资本，说明这个垂直工具有产业投资人愿意下注。",
+    "takeaway": "科研工具的融资可以收录，但准确率是公司在公开测试集上的自述，收入没有披露。",
+    "innovation_score": 6,
+    "business_score": 4,
+    "tags": [
+      "AI for Science",
+      "化学研发",
+      "药物研发",
+      "融资",
+      "MoleCode"
+    ],
+    "website": "https://github.com/AtomFlow-AI/MoleCode",
+    "sources": [
+      "https://news.pedaily.cn/202612/573754.shtml",
+      "https://www.newtimespace.com/zh-cn/tech/1472699.html"
+    ],
+    "uncertain_points": "报道写「近日」，没有精确融资日期。金额只有「超千万元」。99.5% 是公司披露的测试集结果。官网未单独确认，website 暂记公开的 MoleCode 代码仓库，不一定是公司官网。"
+  },
+  {
+    "id": "mirros-angel-plus-cumulative-over-100m-usd-physical-ai",
+    "date_collected": "2026-12-29",
+    "status": "new",
+    "type": "both",
+    "name": "MirroS（无限镜元）",
+    "one_liner": "通用物理基础模型公司 MirroS（无限镜元）近日完成天使+轮融资，新增股东包括禾赛科技、达晨财智、国开金融、理想汽车、中关村科学城基金等。观点网 2026-12-28 14:45 称今年三轮累计融资超亿美元；星连资本同日文章写累计融资近亿美元。",
+    "category": "其他",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "MirroS 于 2026 年 5 月成立，主张用 Coding 重构物理 AI，构建可跨本体、跨环境学习的通用物理智能，并提出 Physical RSI。公开成果包括评测基准 HarnessEval-W、EmbodiVerse，以及 Code as Worlds、AgentGarten 等研究。星连资本称种子轮由红杉中国领投。公司称已与部分头部设备厂商合作，但没有披露收入、订单或具体商业合同金额。最新一轮单独金额未披露，公开的是累计融资口径。",
+    "metrics": [
+      {
+        "label": "天使+轮与累计融资",
+        "value": "观点网 2026-12-28 14:45：近日完成天使+轮，新增股东包括禾赛科技、达晨财智、国开金融、理想汽车、中关村科学城基金等；今年连续完成三轮，累计融资超亿美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.guandian.hk/article/20261228/10108231.html"
+      },
+      {
+        "label": "累计融资另一口径",
+        "value": "星连资本 2026-12-28 15:53：近日完成天使+轮；自 2026 年 5 月成立以来连续完成三轮，累计融资近亿美元。与「超亿美元」表述不完全相同。",
+        "source_type": "投资方发布",
+        "source_url": "https://eu.36kr.com/zh/p/4131583566701321"
+      }
+    ],
+    "why_it_works": "物理智能公司如果能把真实设备上的问题转回可执行的训练环境，就有机会服务多种机器人本体。产业方禾赛、理想汽车进入股东名单，说明硬件公司愿意靠近这条路线。目前公开材料仍以研究和评测为主。",
+    "takeaway": "累计融资不是本轮金额。模型公司拿到产业资本，不等于已经有可核对的产品收入。",
+    "innovation_score": 7,
+    "business_score": 5,
+    "tags": [
+      "物理 AI",
+      "具身智能",
+      "天使+轮",
+      "世界模型",
+      "累计融资"
+    ],
+    "website": "https://mirros.ai/",
+    "sources": [
+      "https://www.guandian.hk/article/20261228/10108231.html",
+      "https://eu.36kr.com/zh/p/4131583566701321",
+      "https://www.163.com/dy/article/LF7TNA2H05118DFD.html"
+    ],
+    "uncertain_points": "本轮单独金额未披露。累计融资有「超亿美元」和「近亿美元」两种说法。报道写「近日」，精确交割日未披露。公司偏通用物理基础模型和研究，商业化落地细节很少。智能涌现首发报道本次未直接打开全文，引用的是网易转载标题与摘要。"
+  }
+]
