@@ -1,0 +1,392 @@
+[
+  {
+    "id": "yuanzi-tiaodong-pre-a-robovan-over-1000-units-cumulative-funding-over-100m-cny",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "both",
+    "name": "原子跳动",
+    "one_liner": "无人货运运营平台原子跳动 12 月 30 日被硬氪首发报道完成 Pre-A 轮融资，本轮超募，距天使轮交割六个月，累计融资突破亿元；公司称数月内已投入运营超过 1000 台 Robovan 无人货运车，上千个中小商家订阅平台服务。",
+    "category": "其他",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "无锡原子跳动科技有限公司成立于 2026 年，创始成员来自美团等大厂。公司做面向同城货运的机器人履约与调度平台：车厂提供整车，资产方持有车辆，原子跳动负责统一调度、运营保障和异常处置，货主不必买车，以订阅或按需采购的方式获得无人货运运力。网易订阅转载的硬氪首发稿 2026-12-30 10:11 报道，本轮 Pre-A 超募，投资方包括千方科技（002373.SZ）、鼎晖 VGC、九合创投、南山战新投等，义柏资本任财务顾问；36氪快讯 2026-12-30 10:04、投资界 2026-12-30 10:34 报道同一轮。运营数据方面，公司称平台上线数月来已积累上千个中小企业商家订阅并持续复购续约，拿下顺丰、极兔、中通、满帮、益丰大药房、美菜网等企业的合作订单，数月内投入运营超过 1000 台 Robovan，在手待落地持车合同近万台；同一批车白天做汽配工厂转运、夜间做批发市场仓间接驳，单车最高可实现 14 小时计费运营时长。新浪财经 2026-12-30 14:06 从千方科技战略投资角度报道了同一事项，运营数字口径一致。",
+    "metrics": [
+      {
+        "label": "Pre-A 轮，累计融资突破亿元",
+        "value": "硬氪首发：原子跳动完成 Pre-A 轮融资，本轮超募，距天使轮交割仅过去六个月，累计融资规模突破亿元。本轮金额未单独披露。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.163.com/dy/article/LFCVRV9I05118DFD.html"
+      },
+      {
+        "label": "运营车辆与订阅商家",
+        "value": "公司称数月内投入运营超过 1000 台 Robovan 无人货运车，上千个中小企业商家订阅平台服务并持续复购续约，在手待落地持车合同近万台。",
+        "source_type": "官方公布（公司口径，媒体转述）",
+        "source_url": "https://news.pedaily.cn/202612/573852.shtml"
+      }
+    ],
+    "why_it_works": "无人车单车自动驾驶之外，真正难的是把几十上百台车组织成能持续接单的运力。原子跳动不卖车，而是把车厂、资产方和货主接在一个调度平台上，货主按订阅或按需付费。同一批车昼夜跨场景复用，拉长了单车计费时长，这是它描述单位经济性的方式。",
+    "takeaway": "机器人运力平台可以用「运营了多少台车、多少商家订阅并续约」来说明商业化进度，但这些都是公司口径，收入和单车利润没有披露。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "无人货运",
+      "Robovan",
+      "调度平台",
+      "Pre-A",
+      "订阅"
+    ],
+    "website": "",
+    "sources": [
+      "https://www.163.com/dy/article/LFCVRV9I05118DFD.html",
+      "https://eu.36kr.com/zh/newsflashes/4134070231557636",
+      "https://news.pedaily.cn/202612/573852.shtml",
+      "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwyun1419255.shtml"
+    ],
+    "uncertain_points": "本轮 Pre-A 的具体金额未披露，「累计融资规模突破亿元」包含此前天使轮。36氪原文 36kr.com 页面触发安全检测未能打开，改用 36氪欧洲站同一快讯和网易订阅转载的硬氪首发稿核对。上千商家订阅、1000 台运营车辆、近万台待落地合同均为公司口径，没有第三方核对；订阅收入金额未披露。投资界稿件中个别「第一」被排版成「第 一」。"
+  },
+  {
+    "id": "bamboocloud-hundreds-of-millions-cny-series-d-ai-agent-identity",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "profitable",
+    "name": "竹云科技",
+    "one_liner": "深圳身份管理与访问控制厂商竹云科技 12 月 30 日宣布完成数亿元 D 轮融资，由南山战新投、湘投私募基金和长沙经开区先进制造产业基金共同投资，资金用于 AI 智能体身份管理等治理技术研发和产品落地。",
+    "category": "企业服务",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "竹云科技长期做身份管理与访问控制（IAM），产品覆盖人、组织、设备、应用、数据和智能体，并提供零信任安全产品，以及作为微软 Active Directory 国产化替代的 BD 目录服务。投资界 2026-12-30 13:54 报道，公司宣布完成数亿元 D 轮，投资方为深圳市南山战略性新兴产业投资有限公司、湖南能源集团湘投私募基金管理有限公司及长沙经开区先进制造产业基金。资金将加速 AI 智能体身份管理（AIAM）和 BD 目录服务研发，并推进智能体身份连接器、意图确认等产品落地。公司称已交付阿尔及利亚、毛里求斯等海外国家级政府项目，并落地比亚迪泰国、匈牙利、巴西、印尼等海外 IAM 项目。新时空 2026-12-30 17:58 报道同一轮，同样写数亿元 D 轮和上述三家投资方。Dealroom 2026-12-30 15:10 UTC 将金额写成 3 亿人民币、约 4500 万美元，与中文报道的「数亿元」不完全相同。",
+    "metrics": [
+      {
+        "label": "D 轮数亿元",
+        "value": "投资界与新时空均报道竹云科技完成数亿元 D 轮，未披露精确金额和估值。Dealroom 写成 3 亿人民币，约 4500 万美元。",
+        "source_type": "公司宣布，媒体报道",
+        "source_url": "https://news.pedaily.cn/202612/573860.shtml"
+      }
+    ],
+    "why_it_works": "企业开始让智能体调用工具、访问数据和跨系统执行任务，原来按员工账号设计的权限体系不够用。竹云把已有的身份管理产品延伸到智能体身份、委托授权和意图确认，付费方是已经在用 IAM 的政企客户。",
+    "takeaway": "智能体进入业务流程后，身份和权限会变成单独的采购项。本轮只披露了融资区间，没有收入或客户合同金额，不能据此判断智能体治理业务的收入规模。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "身份管理",
+      "AI 智能体治理",
+      "D 轮",
+      "企业服务"
+    ],
+    "website": "",
+    "sources": [
+      "https://news.pedaily.cn/202612/573860.shtml",
+      "https://www.newtimespace.com/zh-cn/tech/1473672.html",
+      "https://dealroom.co/news/185834-bamboocloud-raises-45m-series-d-for-ai-agent-identity-management/"
+    ],
+    "uncertain_points": "中文报道只写「数亿元」，Dealroom 写成 3 亿人民币、约 4500 万美元，精确金额未能核对。新时空写公司「于近日完成」，宣布日期是 12 月 30 日，具体交割日未披露。未披露收入、估值和本轮对应的智能体产品收入。官网未单独核对，website 留空。"
+  },
+  {
+    "id": "storm-intelligence-oascent-near-100m-cny-pre-a-massage-robots-400-deployed",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "both",
+    "name": "风暴智能（Oascent）",
+    "one_liner": "按摩理疗机器人公司风暴智能 12 月 30 日被硬氪首发报道连续完成 Pre-A 和 Pre-A+ 两轮融资，累计近亿元；公司称已在国内理疗门店累计部署约 400 台按摩机器人。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "广东具身风暴机器人有限公司（风暴智能，海外品牌 Oascent）成立于 2024 年，做按摩理疗机器人。系统用彩色深度摄像头获取人体三维体表信息，结合自研 OmniBody 人体模型推断体态、骨骼、肌肉状态和脂肪分布，再通过六维力感知和柔顺力控，按用户身体状态和力度偏好调整按摩部位、手法和力度。网易订阅转载的 36氪首发稿 2026-12-30 10:54 报道，公司近日连续完成 Pre-A 和 Pre-A+ 轮，累计近亿元：Pre-A 由启赋资本、金沙江创投共同领投，湖南灵犀资本跟投；Pre-A+ 由清智资本领投，洛可可创新设计集团等跟投；向阳资本任财务顾问。36氪欧洲站中文原文时间 2026-12-30 10:47，36氪快讯 10:54。商业化上，公司目前主要通过国内理疗门店铺设，累计部署约 400 台；创始人李晓辉称英伟达北京总部已引入公司机器人。面向美国市场的 Oascent One、Oascent Fitness、Oascent Home 三款产品计划 1 月在 CES 发布。创始人称健身房场景希望采用营收分成而非单纯卖设备。",
+    "metrics": [
+      {
+        "label": "Pre-A 与 Pre-A+ 累计近亿元",
+        "value": "硬氪：风暴智能近日连续完成 Pre-A 轮及 Pre-A+ 轮融资，累计融资金额近亿元人民币。两轮各自金额未披露。",
+        "source_type": "媒体报道",
+        "source_url": "https://eu.36kr.com/zh/p/4134121137939972"
+      },
+      {
+        "label": "累计部署约 400 台",
+        "value": "公司称目前主要通过国内理疗门店铺设按摩机器人，已累计部署约 400 台。",
+        "source_type": "官方公布（公司口径，媒体转述）",
+        "source_url": "https://www.163.com/dy/article/LFD29E5105118DFD.html"
+      }
+    ],
+    "why_it_works": "理疗门店的痛点是按摩师体力消耗大、人员流失和人力成本高。机器人如果只能执行预设程序，很难替代依赖个人经验的服务。风暴智能把人体感知和力度反馈做成差异点，并先进入已有付费需求的理疗门店，而不是直接卖给家庭用户。",
+    "takeaway": "服务机器人可以先在 B 端门店验证部署量，再考虑分成或家庭场景。部署台数不等于收入，门店是买断、租赁还是分成，报道没有说明。",
+    "innovation_score": 6,
+    "business_score": 6,
+    "tags": [
+      "按摩机器人",
+      "理疗",
+      "服务机器人",
+      "Pre-A",
+      "部署量"
+    ],
+    "website": "https://oascent.ai/",
+    "sources": [
+      "https://eu.36kr.com/zh/p/4134121137939972",
+      "https://www.163.com/dy/article/LFD29E5105118DFD.html",
+      "https://eu.36kr.com/zh/newsflashes/4134115759023617",
+      "https://www.163.com/dy/article/LFDNKEBC05198UNI.html"
+    ],
+    "uncertain_points": "两轮各自金额和估值未披露，「近亿元」是两轮合计。约 400 台部署是公司口径，没有第三方核对，也未说明部署是销售、租赁还是投放。智通财经 2026-12-30 17:07 的报道与硬氪内容一致，属于转述，不算完全独立的第二来源。36kr.com 原文页面触发安全检测未能打开，使用 36氪欧洲站中文版和网易订阅转载稿核对。英文稿中健身房版、家庭版写作「Ocean Fitness」「Ocean Home」，中文稿海外系列写作「Oascent」，以中文稿系列名为准仍有拼写差异。"
+  },
+  {
+    "id": "caiyun-tech-tens-of-millions-cny-annual-revenue-profitable-weather-ai",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "profitable",
+    "name": "彩云科技（彩云天气）",
+    "one_liner": "新华日报财经 12 月 30 日的采访中，彩云科技创始人袁行远称公司年收入几千万元，广告、订阅、企业服务各约三分之一，已实现盈利，年度财务报表经具备资质的机构审计。",
+    "category": "其他",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "北京彩彻区明科技有限公司（彩云科技）运营彩云天气等产品，并自研模型架构。新华日报财经采访（网易订阅 2026-12-30 17:33 转载）中，创始人兼董事长袁行远介绍，最新架构 LoomFormer（arXiv:2611.30634）的代码和权重已开源，在同样数据下 28 亿参数模型追平 120 亿参数模型。商业上，他称公司年收入几千万元，广告、订阅、企业服务各约三分之一；盈利按利润表为净利润，年度财务报表经具备资质的机构审计。他还称面对大模型价格战和免费潮，用户仍愿意订阅续费，原因是「雨报得准」；公司 ROI 为正，100 万日活已达标，融资节奏较克制，优先用经营收入支持研发。报道还提到老股东回报：有早期股东投入十万元、出售一半股份获得五百万元；另有投入几十万元的股东在公司回购时获得一百万美元。",
+    "metrics": [
+      {
+        "label": "年收入几千万元，已盈利",
+        "value": "袁行远称，彩云科技年收入几千万元，广告、订阅、企业服务各约三分之一，已实现盈利，年度财务报表经具备资质的机构审计。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.163.com/dy/article/LFDP4P6005345B29.html"
+      },
+      {
+        "label": "日活 100 万已达标",
+        "value": "袁行远称公司已经盈利，ROI 为正，100 万日活已达标。",
+        "source_type": "创始人自述",
+        "source_url": "https://news.aibase.cn/flash/751990944144091814"
+      }
+    ],
+    "why_it_works": "天气应用的订阅取决于预报是否足够准、足够及时，用户能直接感知差别。彩云把收入分散在广告、订阅和企业服务三类，并称用经营收入支持研发，而不是依赖持续融资。",
+    "takeaway": "应用层公司如果能给出收入规模、收入结构和盈利状态，比只讲模型指标更有参考价值。这里的数字是创始人自述，「几千万元」是区间，审计报表本身没有公开。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "天气",
+      "订阅",
+      "盈利",
+      "创始人自述",
+      "AI 应用"
+    ],
+    "website": "https://caiyunapp.com/",
+    "sources": [
+      "https://www.163.com/dy/article/LFDP4P6005345B29.html",
+      "https://news.aibase.cn/flash/751990944144091814"
+    ],
+    "uncertain_points": "年收入「几千万元」、盈利和审计情况均为创始人自述，审计报告未公开，具体年份未说明。「100 万日活已达标」没有给出统计口径。老股东回报的个案无法核实。新华日报原文未找到，网易订阅转载稿与 AIBase 转述来自同一篇报道，缺少独立第二来源。报道发布于 12 月 30 日，采访背景是 12 月上旬的论坛。"
+  },
+  {
+    "id": "tongxiang-jingxi-one-person-company-monthly-revenue-80k-90k-cny-agents",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "both",
+    "name": "通向惊喜（杭州）科技",
+    "one_liner": "新华日报财经 12 月 30 日刊发的采访中，一人公司通向惊喜创始人张晨曦称，公司目前月收入 8 万至 9 万元，每月成本约 1.5 万元，日常由日均 1400 多个智能体承担约九成工作。",
+    "category": "生产力办公",
+    "region": "中国",
+    "team_type": "独立开发者",
+    "business_model": "通向惊喜（杭州）科技有限公司今年 3 月中旬成立，公司只有创始人张晨曦一人，算法、服务器和智能体承担日常运转。据新华日报财经记者何玥颐的采访（网易订阅 2026-12-30 17:33 转载，AIBase 2026-12-30 18:05 转述），张晨曦在飞书上接收智能体的请示、看完方案做批示，其余交给智能体执行。他初步统计，日均运转 1400 多个智能体，其中由他的动作触发的只有两三百个；需要他介入的对话比例早期约八成，现在约一成。成本纪律是「能用程序做的绝不用 AI」。收入方面，公司创立后的前半年月收入 3 万至 4 万元，如今是 8 万至 9 万元；每月成本约 1.5 万元，其中 Token 一万多元、服务器约 5000 元。主产品已改名为「代理意图网络」，英文缩写 AIN。采访背景是 12 月上旬在南京江北新区举行的 2026 青年科学家论坛智能制造分论坛，报道未说明公司具体向哪些客户卖什么服务。",
+    "metrics": [
+      {
+        "label": "当前月收入 8 万至 9 万元",
+        "value": "张晨曦称，公司创立后的前半年月收入 3 万至 4 万元，如今是 8 万至 9 万元。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.163.com/dy/article/LFDP4P6005345B29.html"
+      },
+      {
+        "label": "每月成本约 1.5 万元",
+        "value": "张晨曦称每月成本约 1.5 万元，其中 Token 一万多元、服务器约 5000 元。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.163.com/dy/article/LFDP4P6005345B29.html"
+      },
+      {
+        "label": "日均运转 1400 多个智能体",
+        "value": "张晨曦称日均 1400 多个智能体在运转，九成工作由它们完成。",
+        "source_type": "创始人自述",
+        "source_url": "https://news.aibase.cn/flash/751990944144091814"
+      }
+    ],
+    "why_it_works": "一人公司能不能成立，取决于创始人是否只处理必须由人判断的部分。张晨曦把方案审批留给自己，把执行交给智能体，并用「能用程序就不用 AI」控制 Token 成本。按他给出的数字，月收入明显高于每月约 1.5 万元的成本。",
+    "takeaway": "一人公司的账本要同时看收入、成本和创始人介入比例。这里的收入和成本都是创始人自述，报道没有说明收入来自哪些客户或产品。",
+    "innovation_score": 7,
+    "business_score": 6,
+    "tags": [
+      "一人公司",
+      "智能体",
+      "创始人自述",
+      "月收入",
+      "OPC"
+    ],
+    "website": "",
+    "sources": [
+      "https://www.163.com/dy/article/LFDP4P6005345B29.html",
+      "https://news.aibase.cn/flash/751990944144091814"
+    ],
+    "uncertain_points": "月收入、成本和智能体数量均为创始人自述，没有财务数据核对。报道没有说明收入来源、客户类型和主营产品。新华日报原文页面未找到，依据网易订阅转载的新华日报财经稿和 AIBase 转述；AIBase 是同一篇报道的转述，不算独立来源。采访对象来自 12 月上旬的论坛，但报道发布于 12 月 30 日，落在本窗口内。"
+  },
+  {
+    "id": "tianyuan-shijie-5-person-team-16-agent-brokerage-system-partially-profitable",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "profitable",
+    "name": "天垣视界",
+    "one_liner": "新华日报财经 12 月 30 日报道，无锡天垣视界 5 人团队用 20 个工作日为上海一家券商交付由 16 个智能体组成的内部办公系统，合同金额六位数；实控人吴乐其称今年做了 15 到 20 个项目，算上应收账款有一部分盈利。报道称公司当天下午把整套 AI 工具底座开源到 GitHub。",
+    "category": "企业服务",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "无锡天垣视界科技有限公司今年注册成立，团队 5 人，其中约 3 人投入开发，为机构客户交付内部办公智能体系统。新华日报财经采访（网易订阅 2026-12-30 17:33 转载）称，公司仅用 20 个工作日为上海一家券商搭起由 16 个智能体组成的内部办公 AI 系统，覆盖公文文稿、合同法务、督办督查、工单处置、财务预审和编程等场景，合同金额达到六位数。吴乐其测算，同样的系统在他创业前大约需要 60 到 80 人的项目团队、4 到 5 个月。公司内部日常使用 100 多个智能体，由名为 Jarvis 的智能体做调研和任务分派，人负责确认和合规审批。成本方面，每月 Token 固定支出 3920 元，服务器每年 1100 元，人力按项目分成、月均 6 万多元。吴乐其称今年做了 15 到 20 个项目，算上应收账款有一部分盈利。报道还称，12 月 30 日下午公司把整套 AI 工具底座开源上传至 GitHub，代码接近 40 万行。",
+    "metrics": [
+      {
+        "label": "券商项目合同金额六位数",
+        "value": "报道称，天垣视界用 20 个工作日为上海一家券商交付 16 个智能体组成的内部办公系统，合同金额达到六位数。",
+        "source_type": "媒体报道（公司方面介绍）",
+        "source_url": "https://www.163.com/dy/article/LFDP4P6005345B29.html"
+      },
+      {
+        "label": "今年 15 到 20 个项目，算上应收账款部分盈利",
+        "value": "吴乐其称，公司今年做了 15 到 20 个项目，算上应收账款，是有一部分盈利的。每月 Token 固定支出 3920 元，服务器每年 1100 元，人力按项目分成、月均 6 万多元。",
+        "source_type": "创始人自述",
+        "source_url": "https://www.163.com/dy/article/LFDP4P6005345B29.html"
+      }
+    ],
+    "why_it_works": "机构内部的公文、审批、法务流程有明确规则，适合拆成多个智能体分工。小团队如果能把交付周期压到 20 个工作日，就能用较少人力承接多个项目。但「算上应收账款」的盈利说法，说明回款还没有全部完成。",
+    "takeaway": "小团队交付智能体项目时，合同金额、项目数量和回款状态要分开看。应收账款计入后的「部分盈利」不能等同于已回款的利润。",
+    "innovation_score": 5,
+    "business_score": 5,
+    "tags": [
+      "智能体交付",
+      "企业办公",
+      "小团队",
+      "开源",
+      "创始人自述"
+    ],
+    "website": "",
+    "sources": [
+      "https://www.163.com/dy/article/LFDP4P6005345B29.html",
+      "https://news.aibase.cn/flash/751990944144091814"
+    ],
+    "uncertain_points": "合同金额只写「六位数」，没有具体数字。盈利说法包含应收账款，回款比例未披露。项目数量、成本和人效测算均为公司方面说法。GitHub 开源仓库未打开核对。新华日报原文未找到，两个来源是同一篇报道的转载和转述。"
+  },
+  {
+    "id": "rerun-robotics-380m-sek-series-a-physical-ai-data",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "profitable",
+    "name": "Rerun（机器人数据，斯德哥尔摩）",
+    "one_liner": "斯德哥尔摩机器人数据公司 Rerun 的新一轮融资于 2026 年 12 月 30 日被媒体披露：融资 3.8 亿瑞典克朗，估值 17 亿瑞典克朗。报道依据瑞典公司注册文件，EU-Startups 称截至 12 月 30 日这项增资申请仍在审核。",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Rerun 为机器人、自动驾驶和无人机团队提供数据工具，用来采集、存储和可视化摄像头与传感器数据，并在同一条时间线上回放机器人看到和做过的事情，以便排查错误和训练模型。产品包括开源的记录与可视化软件，以及面向大规模物理 AI 的商业数据库。Dagens Industri 2026-12-30 10:11（页面时区 +01:00，即 UTC 09:11，北京时间 17:11）报道，公司融资 3.8 亿瑞典克朗，估值升至 17 亿瑞典克朗，较此前上升超过 180%，并称消息由姊妹媒体 Breakit 披露。Dealroom 2026-12-30 09:23 UTC 写明金额约 3600 万美元、估值约 1.85 亿美元，并称 Spark Capital 可能是主要投资方，其合伙人 Natalie Vais 将加入董事会。EU-Startups 同日 16:25 UTC 写约 3300 万欧元、估值约 1.51 亿欧元，并指出 Bolagsverket 的增资申请在 12 月 30 日仍在审核，该媒体未能独立核实 Breakit 报道的完整融资金额、估值和投资方。",
+    "metrics": [
+      {
+        "label": "融资 3.8 亿瑞典克朗",
+        "value": "Dagens Industri 报道 Rerun 融资 3.8 亿瑞典克朗。Dealroom 折合约 3600 万美元，EU-Startups 折合约 3300 万欧元。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.di.se/nyheter/svensk-robot-doldis-tar-in-380-miljoner/"
+      },
+      {
+        "label": "估值 17 亿瑞典克朗",
+        "value": "Dagens Industri 写估值 17 亿瑞典克朗，较此前上升超过 180%。Dealroom 写约 1.85 亿美元，EU-Startups 写约 1.51 亿欧元。另有转述写成约 1.6 亿美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.di.se/nyheter/svensk-robot-doldis-tar-in-380-miljoner/"
+      }
+    ],
+    "why_it_works": "机器人出错时，开发者需要回看机器当时看到的多路传感器数据。把这些数据放进同一条时间线，调试和训练可以共用一套记录，因此数据工具能成为物理 AI 团队的基础设施。",
+    "takeaway": "物理 AI 的商业信号也可能出现在数据工具，而不只是机器人本体。融资若来自注册文件且登记尚未完成，引用时应保留「报道」和审核状态。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "机器人数据",
+      "物理 AI",
+      "A 轮",
+      "媒体报道"
+    ],
+    "website": "https://rerun.com",
+    "sources": [
+      "https://www.di.se/nyheter/svensk-robot-doldis-tar-in-380-miljoner/",
+      "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/",
+      "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/"
+    ],
+    "uncertain_points": "这与 2026-11-07 收录的 rerun-oss-ai-coworkers-on-subscriptions（rerun.build，AI 同事平台）不是同一家公司。公司没有发布可核对的融资新闻稿。EU-Startups 称 2026-12-14 提交的增资申请截至 12 月 30 日仍在审核，且未能独立核实完整金额、估值和投资方。美元和欧元估值在不同转述之间不一致：Dealroom 约 1.85 亿美元，EU-Startups 约 1.51 亿欧元，部分 X 转述约 1.6 亿美元。Spark Capital 是否领投是媒体根据董事会安排作出的判断，不是公司确认。Dagens Industri 正文大部分未能完整打开，已核对标题、导语和发布时间。Dealroom 提到 2025 年账目收入 100 万瑞典克朗、亏损 6700 万瑞典克朗，这是旧财务数据，不是本轮新披露的收入。"
+  },
+  {
+    "id": "pebblous-3-2b-krw-bridge-physical-ai-data",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "profitable",
+    "name": "Pebblous",
+    "one_liner": "韩国 AI 数据质量公司 Pebblous 于 2026 年 12 月 30 日表示，完成 32 亿韩元过桥轮，由 Bluepoint Partners 领投。报道称其 2025 年收入同比增长 2.2 倍，净亏损收窄 81%，并列出三星 E&A、LG 电子等客户。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Pebblous 从诊断和改进 AI 训练数据质量的 Data Clinic 起步，后来扩展到由 AI agent 监测和修复数据的 Data Greenhouse，以及面向工业场景的数字孪生合成数据。Seoul Economic Daily 英文版报道，公司 12 月 30 日表示完成 32 亿韩元过桥轮，Bluepoint Partners 领投，现代汽车集团开放创新平台 ZER01NE、韩国风险投资公司的开放创新基金、韩国信用保证基金和 Low Partners 参与，累计融资约 63 亿韩元。资金用于推进面向物理 AI 的合成数据，并拓展海外。公司做过现代蔚山涂装工序和起亚光明装配工序的优化项目。Dealroom 2026-12-30 00:23 UTC（北京时间 08:23）报道同一轮，金额同样是 32 亿韩元，折合约 240 万美元。",
+    "metrics": [
+      {
+        "label": "过桥轮 32 亿韩元",
+        "value": "Seoul Economic Daily：Pebblous 于 12 月 30 日表示完成 32 亿韩元过桥轮，累计融资约 63 亿韩元。Dealroom 折合约 240 万美元。",
+        "source_type": "公司自述，媒体报道",
+        "source_url": "https://en.sedaily.com/business/2026/12/30/pebblous-raises-32-billion-won-in-bridge-round-for-physical"
+      },
+      {
+        "label": "2025 年收入与亏损",
+        "value": "Seoul Economic Daily：去年收入同比增长 2.2 倍，净亏损收窄 81%。没有收入绝对值。",
+        "source_type": "媒体报道，公司口径",
+        "source_url": "https://en.sedaily.com/business/2026/12/30/pebblous-raises-32-billion-won-in-bridge-round-for-physical"
+      }
+    ],
+    "why_it_works": "机器人和工厂模型依赖训练数据质量。Pebblous 把数据诊断、自动修复和合成数据放在一起，并已进入汽车工厂的具体工序，付费理由落在工业数据缺口上。",
+    "takeaway": "数据质量公司可以用工厂项目和客户名单说明落地，但收入倍数没有绝对值时，不能推断收入规模。",
+    "innovation_score": 5,
+    "business_score": 6,
+    "tags": [
+      "数据质量",
+      "合成数据",
+      "过桥轮",
+      "韩国"
+    ],
+    "website": "https://pebblous.ai",
+    "sources": [
+      "https://en.sedaily.com/business/2026/12/30/pebblous-raises-32-billion-won-in-bridge-round-for-physical",
+      "https://dealroom.co/news/185643-pebblous-raises-2-4m-bridge-round-for-physical-ai-data/"
+    ],
+    "uncertain_points": "融资由公司在 12 月 30 日表示完成，来源是媒体报道。Venture News 当日列表写的是 220 万美元，Dealroom 写约 240 万美元，韩元金额一致，美元折算不同。收入增长 2.2 倍和亏损收窄 81% 没有绝对值。客户名单来自报道，未看到合同。地区记为海外，公司在韩国。"
+  },
+  {
+    "id": "vocals-1-3m-eur-pre-seed-voice-ai-maintenance-techs",
+    "date_collected": "2026-12-31",
+    "status": "new",
+    "type": "both",
+    "name": "Vocals",
+    "one_liner": "面向维修技师的语音 AI 助手 Vocals 于 2026 年 12 月 30 日完成 130 万欧元预种子轮，由 Abac Nest Ventures 领投。公司称成立后的前八个月已在欧洲、美国和墨西哥获得付费客户，但没有披露收入或客户数量。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Vocals 由 Cai Felip 和 Michael Distel 于 2026 年创立，做给维修技师用的语音助手。技师在机器旁作业时，可以通过电话免提询问设备信息、历史和维修流程，并把处理结果写回客户已有的维护系统。El Referente 2026-12-30 16:40 UTC（北京时间 12 月 31 日 00:40）报道，预种子轮 130 万欧元，Abac Nest Ventures 领投，4Founders Capital 和 Athos Capital 参与；资金用于进入新行业和国家、扩充工程与销售团队，以及加深与客户维护系统的连接。早期场景包括电梯维护、工业机械和自动售货机。El Economista 同日报道同一轮融资，金额和投资方一致。",
+    "metrics": [
+      {
+        "label": "预种子轮 130 万欧元",
+        "value": "El Referente 与 El Economista 均报道 Vocals 完成 130 万欧元预种子轮，Abac Nest Ventures 领投，4Founders Capital 和 Athos Capital 参与。",
+        "source_type": "媒体报道",
+        "source_url": "https://elreferente.es/actualidad/vocals-capta-13-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/"
+      },
+      {
+        "label": "付费客户",
+        "value": "El Referente 写明，Vocals 称在最初八个月获得了欧洲、美国和墨西哥的付费客户。没有客户数量、收入或留存数据。",
+        "source_type": "公司自述，媒体转述",
+        "source_url": "https://elreferente.es/actualidad/vocals-capta-13-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/"
+      }
+    ],
+    "why_it_works": "现场维修时，技师很难停下来翻手册或打开新应用。用电话对话查询设备资料并回写工单，交互方式贴合双手被占用的工作现场。",
+    "takeaway": "语音 agent 的价值不一定在办公室对话，而在不能看屏幕的岗位。付费客户的说法如果没有数量和收入，只能说明已经开始收费，不能判断规模。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "语音 AI",
+      "现场维修",
+      "预种子轮",
+      "公司自述"
+    ],
+    "website": "",
+    "sources": [
+      "https://elreferente.es/actualidad/vocals-capta-13-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/",
+      "https://www.eleconomista.es/tecnologia/noticias/14040977/12/26/vocals-el-agente-de-voz-con-ia-para-tecnicos-cierra-su-primera-ronda.html",
+      "https://dealroom.co/news/185856-vocals-raises-1-3m-for-its-voice-ai-agent-for-maintenance-techs/"
+    ],
+    "uncertain_points": "付费客户是公司自述，经媒体转述，没有客户数和收入。报道没有写明公司注册地或总部城市，地区记为海外。未找到可确认的官网地址。Dealroom 与 El Referente 都指向同一轮融资，El Economista 是另一家媒体对同一轮的报道。"
+  }
+]
