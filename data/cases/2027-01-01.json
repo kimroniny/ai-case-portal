@@ -1,0 +1,500 @@
+[
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "shadowai-yingshen-three-rounds-hundreds-of-millions-cny-4d-world-model-shoe-robots",
+    "type": "both",
+    "name": "影身智能（ShadowAI）",
+    "one_liner": "杭州具身智能公司影身智能 12 月 31 日被报道连续完成三轮融资，合计金额数亿元；公司称其涂胶、压底制鞋机器人已进入福建晋江多家工厂，并与头部制鞋工厂签署约 4 亿元正式订单。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "影身智能成立于 2024 年 6 月，总部位于杭州，由清华大学工学博士闵伟创办。公司以原生 4D 世界模型为核心，布局工业具身智能与 4D 数字文娱，自研 4D 数据采集系统影身 360、原生 4D 世界模型破界 S1 及柔性具身机器人。大河财立方 2026-12-31 11:42 报道，公司近日完成三轮融资，合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，跟投方包括为晟太初基金、杭州高投一期基金、锦聚投资及微铭盛科技等。资金用于加速机器人量产与规模化交付、提升 4D 基座模型训练算力和扩充团队。新浪财经转载的投中网 2026-12-31 15:06 报道给出一致的融资和订单信息，并称算上初步采购意向，累计需求接近 3000 台机器人。涂胶机器人 ShadowGlue 和压底机器人 ShadowPress 已进入晋江多家制鞋工厂。36氪英文快讯 2026-12-31 10:32 也报道了这三轮融资。",
+    "metrics": [
+      {
+        "label": "连续三轮融资",
+        "value": "大河财立方报道，影身智能近日完成三轮融资，合计金额数亿元，由晓池资本、稳致资本、水木创投分别领投。",
+        "source_type": "媒体报道",
+        "source_url": "https://dahecube.com/article/297617.html"
+      },
+      {
+        "label": "制鞋工厂订单",
+        "value": "报道称公司已与制鞋行业头部工厂签署约 4 亿元正式订单，正在分批交付。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://dahecube.com/article/297617.html"
+      },
+      {
+        "label": "订单与采购意向合计需求",
+        "value": "投中网报道，算上初步采购意向，累计需求接近 3000 台机器人。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "http://finance.sina.com.cn/money/fund/jjzl/2026-12-31/doc-inkfzize4700311.shtml"
+      }
+    ],
+    "why_it_works": "鞋服生产常是小单快反，鞋型频繁更换，鞋材受力又容易变形，传统自动化难以适应。影身智能让机器人在作业前预判动作结果、遇到异常自行纠错，并把现场采集的数据用于继续训练，从而降低适配新鞋型的成本。",
+    "takeaway": "面向柔性制造的机器人需要同时证明能换款、跟得上产线节拍和作业成功率高。订单金额要与已交付、已确认收入区分开，采购意向更不能算作收入。",
+    "innovation_score": 7,
+    "business_score": 7,
+    "tags": [
+      "具身智能",
+      "4D世界模型",
+      "制鞋机器人",
+      "工业机器人",
+      "融资"
+    ],
+    "website": "",
+    "sources": [
+      "https://dahecube.com/article/297617.html",
+      "http://finance.sina.com.cn/money/fund/jjzl/2026-12-31/doc-inkfzize4700311.shtml",
+      "https://eu.36kr.com/en/newsflashes/4135523608946180"
+    ],
+    "uncertain_points": "三轮融资的具体金额和轮次名称未披露，报道只写「近日」完成，公司原始公告未找到。约 4 亿元订单为公司方面说法，经媒体转述；已交付数量、收入和回款未披露。「接近 3000 台」包含初步采购意向。未找到可确认的官网地址。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "manifold-ai-over-300m-cny-series-a1-world-models-physical-ai",
+    "type": "profitable",
+    "name": "流形空间（Manifold AI）",
+    "one_liner": "北京世界模型公司流形空间 12 月 31 日宣布完成超 3 亿元 A1 轮融资；公司透露累计融资已超 10 亿元、估值超 10 亿美元，并称其具身方案已落地京东物流等客户的真实工序。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "流形空间成立于 2025 年，创始人兼 CEO 武伟为前商汤科技高管，公司研发面向机器人的世界模型和物理智能模型。凤凰网 2026-12-31 11:27 转载机器人前瞻报道，公司当天宣布完成超 3 亿元 A1 轮；新股东包括中关村科学城基金、北京市信息产业基金、北京市人工智能基金和某上市公司，英诺基金、锦秋基金、同创伟业、达泰资本等老股东超额追加。Dealroom 同日报道了这一轮。资金将用于扩大物理智能模型规模，公司计划 2027 年第一季度发布两款更大参数量的物理智能基础模型。公司称已落地京东物流、德马科技及某国际健康品牌客户的具身项目。",
+    "metrics": [
+      {
+        "label": "A1 轮融资",
+        "value": "机器人前瞻 12 月 31 日报道，流形空间当天宣布完成超 3 亿元 A1 轮融资。",
+        "source_type": "媒体报道",
+        "source_url": "https://tech.ifeng.com/c/8zIm4eCVyGG"
+      },
+      {
+        "label": "累计融资与估值",
+        "value": "公司透露累计融资已超 10 亿元，估值超 10 亿美元。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://tech.ifeng.com/c/8zIm4eCVyGG"
+      },
+      {
+        "label": "A1 轮美元折算",
+        "value": "Dealroom 将本轮超 3 亿元约折为 4500 万美元。",
+        "source_type": "媒体报道",
+        "source_url": "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/"
+      }
+    ],
+    "why_it_works": "流形空间把世界模型、将规划转成机器人控制代码的模型和全双工推理放在同一套体系里，让机器人执行动作时仍能接收新的观测并调整计划。已有的物流和工业客户项目为模型提供真实工序数据。",
+    "takeaway": "机器人基础模型公司可以用落地客户说明进展，但仍需区分仿真基准成绩和真实项目收入。本轮没有披露收入或付费方式。",
+    "innovation_score": 6,
+    "business_score": 7,
+    "tags": [
+      "世界模型",
+      "物理AI",
+      "具身智能",
+      "A1轮",
+      "独角兽"
+    ],
+    "website": "https://manifoldai.cn/",
+    "sources": [
+      "https://tech.ifeng.com/c/8zIm4eCVyGG",
+      "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/",
+      "https://www.jushenhome.com/newsflash/598"
+    ],
+    "uncertain_points": "累计融资、估值和客户落地均为公司口径，经媒体转述。报道中的模型成绩主要来自仿真或公司展示的测试。公司收费模式、收入未披露。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "update",
+    "id": "casbot-zhongke-huiling-a-plus-plus",
+    "type": "profitable",
+    "name": "中科慧灵",
+    "one_liner": "中科慧灵 12 月 31 日宣布完成数千万元 A3 轮融资，由鼎晖百孚独家投资；这是公司在今年 10 月完成数亿元 A++ 轮后的新一轮融资。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "中科慧灵成立于 2023 年，创始团队来自中国科学院自动化研究所，围绕机器人本体、具身大脑和灵巧手做全栈自研，产品进入制鞋工厂，并在矿山开展装药机器人现场训练。凤凰网 2026-12-31 10:48 转载机器人前瞻报道，公司当天宣布完成数千万元人民币 A3 轮，鼎晖百孚独家投资。具身之家同日报道，公司将持续推进核心技术研发、产品迭代与产业化应用。本条为 2026-10-27 所收中科慧灵 A++ 轮案例的更新。",
+    "metrics": [
+      {
+        "label": "A3 轮融资",
+        "value": "中科慧灵 12 月 31 日宣布完成数千万元 A3 轮融资，由鼎晖百孚独家投资。",
+        "source_type": "媒体报道",
+        "source_url": "https://tech.ifeng.com/c/8zIm4eCVyCI"
+      },
+      {
+        "label": "制鞋机器人订单（旧数据）",
+        "value": "报道回顾称，公司今年 10 月披露 2026 年在手具身制鞋机器人订单总额已超 4 亿元；这不是本次新披露的数据。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://tech.ifeng.com/c/8zIm4eCVyCI"
+      },
+      {
+        "label": "资金用途",
+        "value": "具身之家称，公司将持续推进核心技术研发、产品迭代与产业化应用，并深化区域产业布局。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.jushenhome.com/newsflash/596"
+      }
+    ],
+    "why_it_works": "中科慧灵把双足和轮式机器人、具身模型、灵巧手组合成完整方案，并集中进入制鞋、矿山等垂直工业场景。投资方强调的是这些场景中的产业化闭环和由现场作业产生的数据。",
+    "takeaway": "已有公司的新一轮融资可以作为更新记录，但要区分新披露的融资和重复引用的旧订单数据。",
+    "innovation_score": 5,
+    "business_score": 6,
+    "tags": [
+      "人形机器人",
+      "具身智能",
+      "制鞋",
+      "A3轮",
+      "CASBOT"
+    ],
+    "website": "",
+    "sources": [
+      "https://tech.ifeng.com/c/8zIm4eCVyCI",
+      "https://www.jushenhome.com/newsflash/596"
+    ],
+    "uncertain_points": "本轮精确金额未披露，只写「数千万元」。超过 4 亿元的制鞋订单是 10 月旧数据，本次没有新的交付或收入数字。Dealroom 标题将本轮写成 450 万美元 A 轮，轮次名称与中文报道不一致，这里以中文报道的 A3 轮为准。旧记录的 website 填的是 InfoQ 文章，本次未确认公司官网，因此留空。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "supermap-2026-ai-orders-170m-cny-gis-spatial-intelligence",
+    "type": "profitable",
+    "name": "超图软件",
+    "one_liner": "上市公司超图软件 12 月 31 日发布自愿性公告，披露截至披露日 2026 年新签涉 AI 技术/产品订单 1.7 亿元，同比增长 47.5%。",
+    "category": "企业服务",
+    "region": "中国",
+    "team_type": "大公司",
+    "business_model": "超图软件（300036.SZ）做地理信息系统（GIS）和空间智能软件，向政企客户提供软件、空间智能一体机和行业项目。新浪财经转载格隆汇 2026-12-31 19:21 消息，公司发布关于与 AI 相关业务情况的自愿性公告：截至披露日，2026 年新签涉 AI 技术/产品订单 1.7 亿元，同比增长 47.5%，涉及自然资源、住建、水利、能源、机场等业务领域，覆盖国内外市场。证券时报 2026-12-31 19:31 转载人民财讯，数字一致。公司表示将继续推进 All in AI 战略，以智能体原生核心技术重构 GIS 技术底层。",
+    "metrics": [
+      {
+        "label": "2026 年新签涉 AI 订单",
+        "value": "公司公告称，截至披露日，2026 年新签涉 AI 技术/产品订单 1.7 亿元，同比增长 47.5%。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://finance.sina.com.cn/stock/bxjj/2026-12-31/doc-inkfzqhy8906997.shtml"
+      },
+      {
+        "label": "订单覆盖领域",
+        "value": "相关订单涉及自然资源、住建、水利、能源、机场等业务领域，涉及国内以及海外市场。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://stcn.com/article/detail/4404420.html"
+      }
+    ],
+    "why_it_works": "超图把智能体和空间智能功能加入已有的 GIS 产品和政企客户项目，客户不需要更换整套地理信息平台就能采购 AI 能力。订单行业跨度较广，说明这种叠加方式可以复用于多个政府部门和行业。",
+    "takeaway": "传统行业软件公司可以通过披露涉 AI 新签订单来展示转型进度，但新签订单不等于当期确认收入，也要看其中 AI 部分如何界定。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "GIS",
+      "空间智能",
+      "政企软件",
+      "上市公司",
+      "订单"
+    ],
+    "website": "https://www.supermap.com",
+    "sources": [
+      "https://finance.sina.com.cn/stock/bxjj/2026-12-31/doc-inkfzqhy8906997.shtml",
+      "https://stcn.com/article/detail/4404420.html"
+    ],
+    "uncertain_points": "两个来源都转述同一份公司公告，未打开交易所公告原文。公告未说明涉 AI 订单的统计口径，无法判断 1.7 亿元中纯 AI 部分的占比；已确认收入和回款也未披露。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "liman-bio-angel-plus-tens-of-millions-level-cny-virtual-cell-data",
+    "type": "profitable",
+    "name": "粒曼生物",
+    "one_liner": "为 AI 虚拟细胞和 AI 制药提供基因扰动样本与数据的粒曼生物，12 月 31 日被动脉网首发报道完成千万级天使+轮融资，由国信中数铜陵科创基金领投。",
+    "category": "医疗健康",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "据铅笔道转述动脉网消息，粒曼生物成立于 2024 年 8 月，总部位于杭州，用高通量细胞编辑技术和自动化系统生成阵列式基因扰动样本集及多模态时序数据集，提供从扰动样本、扰动数据到模型结果验证和成药性评价的湿实验服务。铅笔道 2026-12-31 08:59 转载该消息称，公司完成千万级天使+轮，国信中数铜陵科创基金领投；资金用于扩大基因扰动数据产能、增强验证实验规模及拓展全球市场。",
+    "metrics": [
+      {
+        "label": "天使+轮融资",
+        "value": "动脉网消息：粒曼生物完成千万级天使+轮融资，由国信中数铜陵科创基金领投，川越周期任独家财务顾问。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.pencilnews.cn/intel-api/tech-dynamics-page?id=533"
+      },
+      {
+        "label": "公开数据集",
+        "value": "Dealroom 转述公司说法，公司已发布覆盖 60 多种细胞背景、914 个基因敲低的转录组数据集。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://dealroom.co/news/185987-liman-bio-raises-1-5m-angel-round-for-virtual-cell-lab-data/"
+      }
+    ],
+    "why_it_works": "虚拟细胞模型要预测干预某个基因后细胞会怎样变化，需要大量扰动实验数据。粒曼生物把高通量细胞编辑和自动化实验结合起来，处于模型公司和药企的上游，提供可重复生产的数据。",
+    "takeaway": "AI 制药的上游数据供应商可以通过扩大数据产能建立业务，但融资之外仍要看哪些客户购买数据，以及复购情况。",
+    "innovation_score": 6,
+    "business_score": 5,
+    "tags": [
+      "AI虚拟细胞",
+      "AI制药",
+      "基因扰动数据",
+      "天使+轮"
+    ],
+    "website": "",
+    "sources": [
+      "https://www.pencilnews.cn/intel-api/tech-dynamics-page?id=533",
+      "https://dahecube.com/live/918811.html",
+      "https://dealroom.co/news/185987-liman-bio-raises-1-5m-angel-round-for-virtual-cell-lab-data/"
+    ],
+    "uncertain_points": "中文来源写的是「千万级天使+轮」，Dealroom 写成 1000 万元天使轮，金额和轮次表述不一致，这里采用中文原始转述。铅笔道中登记企业名称、地区的信息与其他公开页面不完全一致，因此未填写可能对应另一主体的官网。动脉网原文未打开。客户数量和收入未披露。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "rezolve-ai-2026-exit-arr-500m-expected-agentic-commerce",
+    "type": "profitable",
+    "name": "Rezolve Ai",
+    "one_liner": "纳斯达克上市的代理式电商基础设施公司 Rezolve Ai 12 月 31 日发布年末业务更新，预计 2026 年末 ARR 约 5 亿美元、全年收入约 3 亿美元，企业客户超过 1640 家。",
+    "category": "电商零售",
+    "region": "海外",
+    "team_type": "大公司",
+    "business_model": "Rezolve Ai（NASDAQ: RZLV）为零售商、品牌和金融机构提供 AI 电商基础设施，产品包括自有 brainpowa 模型、对话式购物、视觉搜索、智能商品推荐、企业内容管理、支付和安全功能，既服务消费者，也服务自主 AI 代理完成的交易。公司官网 2026-12-31 23:16（北京时间）发布更新：预计 2026 年末 ARR 约 5 亿美元，2025 年末为 2.328 亿美元；预计全年收入约 3 亿美元，2025 年为 4680 万美元。企业客户从 2025 年末的 950 多家增至 1640 多家。公司称 2026 年下半年削减销售和营销支出，放弃部分收购机会，转向提高利润率和现有客户的内生增长。",
+    "metrics": [
+      {
+        "label": "预计年末 ARR 与全年收入",
+        "value": "公司官方预计：2026 年末 ARR 约 5 亿美元，上年为 2.328 亿美元；2026 年全年收入约 3 亿美元，2025 年为 4680 万美元。",
+        "source_type": "官方公布",
+        "source_url": "https://rezolve.com/press-releases/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027/"
+      },
+      {
+        "label": "企业客户",
+        "value": "公司称企业客户超过 1640 家，2025 年末超过 950 家；新客户包括 Sainsbury’s、Deutsche Telekom、Emirates、Uber Eats 等。",
+        "source_type": "官方公布",
+        "source_url": "https://rezolve.com/press-releases/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027/"
+      },
+      {
+        "label": "平台交易规模",
+        "value": "公司称截至 12 月 4 日，其电商平台记录的客户交易总额为 1930 亿美元、客户订单 1.28 亿笔。",
+        "source_type": "官方公布",
+        "source_url": "https://rezolve.com/press-releases/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027/"
+      }
+    ],
+    "why_it_works": "Rezolve 把搜索、内容、推荐、支付和安全整合在一套平台中，先从零售商的单个环节进入，再尝试承接更多电商基础设施。AI 代理参与购物后，商家需要让软件代理也能读取商品和完成交易。",
+    "takeaway": "看年末 ARR 时要区分预期值和经审计收入，也要区分公司收入和平台上经过的交易额。Rezolve 自身仍把盈利定位为 2027 年的目标。",
+    "innovation_score": 5,
+    "business_score": 7,
+    "tags": [
+      "代理式电商",
+      "电商基础设施",
+      "ARR",
+      "上市公司",
+      "年度更新"
+    ],
+    "website": "https://rezolve.com",
+    "sources": [
+      "https://rezolve.com/press-releases/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027/"
+    ],
+    "uncertain_points": "2026 年数据是公司预期，不是经审计的最终结果。5 亿美元 ARR 是公司年初已提出的目标，本次是年末重申预期。公司称其技术部分通过多年开发和收购获得，本次未拆分内生增长与并购贡献。未找到对这次年末更新的独立媒体报道。ARR 与 GAAP 确认收入口径不同。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "mynomos-ai-acquired-by-elias-neocleous-cyprus-legal-ai",
+    "type": "profitable",
+    "name": "MyNomos ai（Elias Neocleous 收购）",
+    "one_liner": "塞浦路斯律师事务所 Elias Neocleous & Co LLC 12 月 31 日宣布收购塞浦路斯法律 AI 产品 MyNomos ai 的技术和知识产权，并将其整合进仅供该所内部使用的 NEOLAW.AI 平台，创始人加入律所。",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "MyNomos ai 是在塞浦路斯开发的法律 AI 产品，提供针对塞浦路斯法律的检索、结构化法律知识和 AI 辅助分析。Elias Neocleous & Co LLC 官网 2026-12-31 公告收购其技术和知识产权，创始人 Marinos Sialitas 加入该律所，参与整合和后续开发。整合后的 NEOLAW.AI 仅供该律所内部使用，覆盖法律检索、法律动态监测、文档分析、机构知识管理和专业智能体，运行在律所的私有数据中心基础设施上。塞浦路斯媒体 Philenews 同日以品牌内容形式发布了这一消息。",
+    "metrics": [
+      {
+        "label": "技术与知识产权收购",
+        "value": "律所公告收购 MyNomos ai 的技术和知识产权并整合入 NEOLAW.AI；交易金额未披露。",
+        "source_type": "官方公布",
+        "source_url": "https://neo.law/news/elias-neocleous-co-llc-acquires-mynomosai-in-strategic-expansion-of-neolawai"
+      }
+    ],
+    "why_it_works": "律所自有平台需要本地法律的结构化知识和检索能力，直接收购熟悉当地法律的小团队可以缩短开发时间。私有部署和内部限定使用也回应了律所对客户保密信息的要求。",
+    "takeaway": "垂直法律 AI 的退出方式可以是把技术和创始团队卖给一家大型专业服务机构，由买方内部使用，而不一定发展成对外销售的 SaaS。",
+    "innovation_score": 5,
+    "business_score": 5,
+    "tags": [
+      "法律AI",
+      "收购",
+      "知识产权",
+      "律所内部平台",
+      "塞浦路斯"
+    ],
+    "website": "https://neo.law/",
+    "sources": [
+      "https://neo.law/news/elias-neocleous-co-llc-acquires-mynomosai-in-strategic-expansion-of-neolawai",
+      "https://www.philenews.com/oikonomia/epicheiriseis/article/1815139/i-elias-neocleous-co-llc-exagorazi-ti-mynomos-ai-enischiontas-stratigika-tin-platforma-neolaw-ai/"
+    ],
+    "uncertain_points": "交易金额、MyNomos ai 此前的客户和收入均未披露。收购的是技术和知识产权，公告没有说收购整家公司。Philenews 页面标记为 Branded Content，不算独立媒体报道。官方页面和 Philenews 都显示 12 月 31 日，但搜索引擎给官方页面附带的日期为 12 月 18 日，原因不明。官网填写的是收购方网站。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "picgrep-local-image-search-cli-objects-ocr-clip-ai-agents",
+    "type": "innovative",
+    "name": "Picgrep",
+    "one_liner": "开源本地图片检索工具 Picgrep 12 月 31 日在 Show HN 发布并获得 186 点；它像 ripgrep 一样从命令行搜索图片，可按物体数量、空间关系、图中文字和语义描述组合筛选，并供 AI 编程智能体调用。",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "独立开发者",
+    "business_model": "Picgrep 由计算机科学学生 Thaphon Chinnakornsakul 开发，用 Rust 编写，以 MIT 许可证开源，支持 macOS、Linux 和 Windows。作者 2026-12-31 15:55（北京时间）在 Show HN 发布。工具在本地运行物体检测、OCR 和 CLIP，例如查询 cat{2} on sofa -dog 可找出有两只猫在沙发上且没有狗的图片，还能查找相似图片。它提供命令行、AI 编程工具插件和 MCP 服务，可先筛出图片再交给视觉模型。未披露收费模式。",
+    "metrics": [
+      {
+        "label": "Show HN 热度",
+        "value": "Show HN 帖子在采集时为 186 点，发布时间为 2026-12-31 15:55（北京时间）。",
+        "source_type": "社区数据",
+        "source_url": "https://news.ycombinator.com/item?id=51129845"
+      },
+      {
+        "label": "GitHub 星标",
+        "value": "GitHub 公开数据显示仓库创建于 2026-12-30 02:36（北京时间），采集时有 257 个星标。",
+        "source_type": "平台数据",
+        "source_url": "https://github.com/sunmodza/picgrep"
+      }
+    ],
+    "why_it_works": "视觉模型逐张查看大量截图或照片会消耗很多 token。Picgrep 先在本地用小模型和明确的查询条件缩小范围，只返回匹配路径或一张带标注的拼图，图片也不必上传。",
+    "takeaway": "给 AI 智能体做轻量的本地预处理工具，是开源开发者容易切入的方向；社区热度能否转化为收入，目前还看不出来。",
+    "innovation_score": 7,
+    "business_score": 3,
+    "tags": [
+      "开源",
+      "本地AI",
+      "图像检索",
+      "MCP",
+      "Show HN"
+    ],
+    "website": "https://github.com/sunmodza/picgrep",
+    "sources": [
+      "https://github.com/sunmodza/picgrep",
+      "https://news.ycombinator.com/item?id=51129845"
+    ],
+    "uncertain_points": "作者 GitHub 主页未填写所在地区，按非中国的海外独立开发者记录。点赞和星标是采集时的动态数据。性能描述来自项目 README，未实际运行验证。没有披露收入或商业化计划。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "heily-309k-arr-two-months-ai-employee-accounting-firms",
+    "type": "profitable",
+    "name": "Heily",
+    "one_liner": "Heily 联合创始人 Alramina Myrzabekova 12 月 31 日在 X 发布年终总结，称这家为会计师事务所提供 AI 员工的伦敦公司用两个月做到 30.9 万美元 ARR。",
+    "category": "法律金融",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Heily 官网称其为会计师事务所提供 AI 员工，在事务所现有业务软件内自动向客户索取和催交资料、检查返回的文件，并处理审计测试和记账，销售入口是预约演示。联合创始人 2026-12-31 18:08（北京时间）在 X 上总结 2026 年，称团队获得融资、搬入伦敦办公室，并让 Heily 在两个月内增长到 30.9 万美元 ARR。The Tech Media 2026-11-18 的旧报道称，Heily 在伦敦获得 50 万美元投资，由 Cornerstone VC 领投；这不是本窗口内的新融资。",
+    "metrics": [
+      {
+        "label": "ARR",
+        "value": "创始人自述：Heily 用两个月增长到 30.9 万美元 ARR。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/alraminam/status/2138578026036421034"
+      },
+      {
+        "label": "此前融资（旧信息）",
+        "value": "The Tech Media 11 月 18 日报道，Heily 获得 50 万美元投资，Cornerstone VC 领投。",
+        "source_type": "媒体报道",
+        "source_url": "https://the-tech.media/en/news/startap-kazahstanki-heily-privlek-500-000-investiczij-v-londone"
+      }
+    ],
+    "why_it_works": "审计和记账工作中，向客户反复催收凭证耗时且重复。Heily 直接嵌入事务所已有软件，自动发送请求、跟进并核对文件，减少事务所切换工具的成本。",
+    "takeaway": "面向专业服务机构的 AI 代理，可以先接手催资料、核对文件这类明确且重复的流程。年终总结中的 ARR 仍需结合客户数和留存来判断。",
+    "innovation_score": 5,
+    "business_score": 6,
+    "tags": [
+      "会计",
+      "审计",
+      "AI员工",
+      "ARR",
+      "年终总结"
+    ],
+    "website": "https://heily.ai/",
+    "sources": [
+      "https://x.com/alraminam/status/2138578026036421034",
+      "https://heily.ai/",
+      "https://the-tech.media/en/news/startap-kazahstanki-heily-privlek-500-000-investiczij-v-londone"
+    ],
+    "uncertain_points": "30.9 万美元 ARR 只来自创始人年终总结，未说明计价方式，也没有客户数和留存数据，无法确认是否为此前未披露过的新数字。第二条媒体来源只支持早期融资和公司背景。该媒体页面通过搜索结果阅读，未单独打开全文。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "aisdr-2026-self-serve-conversion-new-mrr-churn",
+    "type": "profitable",
+    "name": "AiSDR",
+    "one_liner": "AI 销售开发公司 AiSDR 联合创始人兼 CEO 12 月 31 日发布 2026 年总结，称全年新增超过 50 万美元 MRR，但客户流失几乎抵消了这些新增；推出自助购买后，免费转付费转化率从 2.2% 升至 11.6%。",
+    "category": "客服销售",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "AiSDR 是源自 Y Combinator 的 AI 销售平台，用 AI 代理联系潜在客户并自动预约销售会议。联合创始人兼 CEO Yuriy Zaremba 2026-12-31 23:25（北京时间）在 X 上表示，2026 年市场对 AI SDR 品类的态度明显转差，公司调整了销售方式和定价，客单价下降，但打开了新的获客渠道。自助购买上线后，截至 11 月免费转付费转化率由 2.2% 升至 11.6%，自助渠道目前每月贡献 20% 的新增 MRR。",
+    "metrics": [
+      {
+        "label": "新增 MRR 与流失",
+        "value": "创始人自述：2026 年新增超过 50 万美元 MRR，但因客户流失损失了几乎同样多的 MRR。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/yz_aisdr/status/2138657681913110829"
+      },
+      {
+        "label": "自助转化",
+        "value": "创始人自述：截至 11 月，免费转付费转化率从 2.2% 升至 11.6%；自助渠道占每月新增 MRR 的 20%。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/yz_aisdr/status/2138657681913110829"
+      },
+      {
+        "label": "触达与会议",
+        "value": "创始人自述：2026 年 AiSDR 联系约 160 万人，预约约 1.1 万场会议，平均转化率 0.7%。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/yz_aisdr/status/2138657681913110829"
+      }
+    ],
+    "why_it_works": "降低购买门槛、让客户自助试用并付费，为 AiSDR 带来了新的获客渠道。但大量新增收入被流失抵消，说明获客改善并不等于客户会长期续费，AI 销售代理仍需持续证明能带来有效会议。",
+    "takeaway": "评估 AI 订阅产品时，应同时看新增 MRR 和流失 MRR。自助转化率提升是积极信号，净增长才反映业务是否真正扩大。",
+    "innovation_score": 5,
+    "business_score": 5,
+    "tags": [
+      "AI销售",
+      "自助订阅",
+      "客户流失",
+      "MRR",
+      "年终总结"
+    ],
+    "website": "https://aisdr.com/",
+    "sources": [
+      "https://x.com/yz_aisdr/status/2138657681913110829"
+    ],
+    "uncertain_points": "全部数据来自创始人年终总结，未找到第二来源。公司未披露年末总 MRR 或 ARR，也未披露流失的具体金额。官网打开时返回 403，官网地址来自创始人简介。"
+  },
+  {
+    "date_collected": "2027-01-01",
+    "status": "new",
+    "id": "picmim-2026-20k-eur-revenue-ai-social-media-small-business",
+    "type": "profitable",
+    "name": "Picmim",
+    "one_liner": "Picmim 联合创始人 12 月 31 日发布年终总结，称这个三人兼职创业团队的 AI 社交媒体工具今年收入突破 2 万欧元，过去三个月 MRR 增至三倍；团队计划 2027 年转向为小商家做 AI 获客。",
+    "category": "营销内容",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Picmim 读取小商家的网站，用商家的照片生成一周的社交媒体内容，商家确认后在合适时间发布；官网提供前 3 条内容免费试用，之后按月订阅，官网显示的月费包括 40 美元和 99 美元两档。产品还提供供 AI 代理使用的 Picmim for Agents。联合创始人 2026-12-31 18:56（北京时间）在 X 上称，他仍全职工作，和两个朋友一起创业；今年收入突破 2 万欧元，注册用户超过 1000 人、分布在 30 多个国家，12 月前两周收入为 3000 欧元。",
+    "metrics": [
+      {
+        "label": "2026 年收入",
+        "value": "创始人自述：今年收入突破 2 万欧元，12 月前两周收入 3000 欧元，过去三个月 MRR 增至三倍。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/JaniBangiev/status/2138590211894309127"
+      },
+      {
+        "label": "注册用户",
+        "value": "创始人自述：注册用户超过 1000 人，分布在 30 多个国家。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/JaniBangiev/status/2138590211894309127"
+      }
+    ],
+    "why_it_works": "小商家已经有网站和照片，Picmim 把这些材料直接变成可发布的内容，用户只需确认即可。创始人也反思，小商家真正想要的不是更多帖子，而是更多客户，因此下一版准备转向 AI 获客。",
+    "takeaway": "AI 内容生成工具容易起量，但客户最终付费的目标往往是获客结果。把产品指标从内容产量转向客户线索，可能更接近客户的付费理由。",
+    "innovation_score": 4,
+    "business_score": 5,
+    "tags": [
+      "AI营销",
+      "社交媒体",
+      "小商家",
+      "订阅",
+      "年终总结"
+    ],
+    "website": "https://picmim.com/",
+    "sources": [
+      "https://x.com/JaniBangiev/status/2138590211894309127",
+      "https://picmim.com/"
+    ],
+    "uncertain_points": "收入和用户数据只来自创始人年终总结，未找到第二来源。原文「Crossed €20k in revenue」未明确是累计收入还是当年收入。未披露当前 MRR 绝对值。地区依据创始人 X 主页所填卢布尔雅那记录为海外。"
+  }
+]
