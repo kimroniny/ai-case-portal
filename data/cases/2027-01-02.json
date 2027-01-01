@@ -1,0 +1,203 @@
+[
+  {
+    "date_collected": "2027-01-02",
+    "status": "new",
+    "id": "command-code-12-6m-arr-8-months-open-model-coding-agent",
+    "type": "profitable",
+    "name": "Command Code",
+    "one_liner": "面向开源模型的编程智能体 Command Code，创始人兼 CEO Ahmad Awais 在北京时间 2027 年 1 月 1 日 22:03 的年终帖中称，产品 8 个月做到 1260 万美元 ARR、5.5 万以上付费客户；公司官方账号随后重复了同一组数字。",
+    "category": "编程开发",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Command Code 是面向开源模型的编程智能体，提供命令行、桌面应用和 IDE 扩展。创始人帖文列出三档付费方式：每月 1 美元的 Go 计划含 10 美元额度，每月 10 美元的 GOAT 计划含最高 100 美元额度，以及每月 5 美元、按批发价使用 token 的 MOAT 会员。官网将其定位为 “the best coding agent for open models”，并强调工具调用修复、缓存命中和持续学习使用者的编码偏好。",
+    "metrics": [
+      {
+        "label": "ARR",
+        "value": "创始人兼 CEO Ahmad Awais 称 Command Code 在 8 个月内从 0 做到 1260 万美元 ARR。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/MrAhmadAwais/status/2138999434168184975"
+      },
+      {
+        "label": "付费客户",
+        "value": "创始人帖文称付费客户超过 5.5 万。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/MrAhmadAwais/status/2138999434168184975"
+      },
+      {
+        "label": "开发者与用量",
+        "value": "创始人帖文称有 200 万开发者使用过 Command Code，最佳单周处理 token 超过 105 万亿。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/MrAhmadAwais/status/2138999434168184975"
+      },
+      {
+        "label": "团队与融资",
+        "value": "创始人帖文称团队 12 人，累计融资仅 500 万美元。",
+        "source_type": "创始人自述",
+        "source_url": "https://x.com/MrAhmadAwais/status/2138999434168184975"
+      },
+      {
+        "label": "官方账号复述",
+        "value": "官方账号 @CommandCodeAI 于 2027-01-01 16:30 UTC（北京时间 1 月 2 日 00:30）称，2026 年从 0 增长到 200 万开发者、1260 万美元 ARR、5.5 万以上付费客户，峰值周 token 超过 105 万亿。",
+        "source_type": "公司官方账号（与创始人同一主体）",
+        "source_url": "https://x.com/CommandCodeAI/status/2139036578932797702"
+      }
+    ],
+    "why_it_works": "它把编程智能体对准开源模型，而不是只绑定闭源旗舰模型，并用每月 1 美元、10 美元这类低价套餐降低试用门槛。创始人还称其模型修复能力帮助 DeepSeek 在部分对比中超过 Opus，并在 OpenRouter 上超过 Claude Code，这些排名说法同样来自公司自己。",
+    "takeaway": "低价订阅加上开源模型，可以在较短时间内堆出付费客户数，但 ARR 与客户数要能对上客单价。官网首页仍显示 150 万以上开发者、4 万以上付费客户，和年终帖的 200 万、5.5 万以上不一致，引用时应以帖文口径并注明自述。",
+    "innovation_score": 6,
+    "business_score": 8,
+    "tags": [
+      "编程智能体",
+      "开源模型",
+      "ARR",
+      "创始人自述",
+      "年终总结"
+    ],
+    "website": "https://commandcode.ai/",
+    "sources": [
+      "https://x.com/MrAhmadAwais/status/2138999434168184975",
+      "https://x.com/CommandCodeAI/status/2139036578932797702",
+      "https://commandcode.ai/"
+    ],
+    "uncertain_points": "1260 万美元 ARR、5.5 万以上付费客户、200 万开发者均为创始人及公司官方账号自述，未找到独立审计或第三方报道。官方账号与创始人属于同一主体，不算独立第二来源。官网首页采集时仍写 1.5M+ developers、40K+ paid customers，低于年终帖数字，可能是页面未更新。帖文称公开测试版于 5 月上线、8 个月做到该 ARR，具体起算月份未写明。有第三方帖子按 1260 万美元 ARR 除以 5.5 万付费客户，得到人均约每月 19 美元，高于最高标价套餐 10 美元，可能包含用量或更高档，但不能据此核实收入。"
+  },
+  {
+    "date_collected": "2027-01-02",
+    "status": "new",
+    "id": "feijie-kesi-hundreds-of-millions-cny-a2-shareholding-reform-physical-ai",
+    "type": "both",
+    "name": "飞捷科思",
+    "one_liner": "物理 AI 公司飞捷科思 2027 年 1 月 1 日宣布完成股份制改造，更名为飞捷科思智能科技（上海）股份有限公司，同期完成数亿元 A2 轮融资。",
+    "category": "硬件与端侧",
+    "region": "中国",
+    "team_type": "初创公司",
+    "business_model": "飞捷科思聚焦物理 AI 底层技术，以自研 Fysics 可微分物理仿真引擎为底座，面向具身智能和工业 AI 提供仿真、训练、部署与迭代方案。猎云网报道称，其物理世界模型采用“显式物理模拟器×生成式渲染器×执行规划器”路径，相关成果已陆续开源，并搭建 Fysiverse 物理世界模型体系。产品还包括 MoziSim 物理仿真训练平台等。",
+    "metrics": [
+      {
+        "label": "A2 轮融资",
+        "value": "猎云网 2027-01-01 11:25 报道，公司官方发布消息称同期完成数亿元 A2 轮融资；科创板日报同日 14:57 报道一致。金额未给出精确数字。",
+        "source_type": "公司披露（媒体转述）",
+        "source_url": "https://www.163.com/dy/article/LFI8RN3V05118HJE.html"
+      },
+      {
+        "label": "投资方",
+        "value": "报道称本轮由优势未来、嘉荣基金、踊跃资本、国沃资本、亚昌投资、硅港资本、银盛泰资本等参与，其中优势未来、踊跃资本、硅港资本为老股东追加投资。",
+        "source_type": "媒体报道",
+        "source_url": "https://www.163.com/dy/article/LFIKVNO20550B1DU.html"
+      },
+      {
+        "label": "股改与年内融资轮次",
+        "value": "金融界 2027-01-01 19:33 称股份制改造于 2026 年 12 月 31 日完成；猎云网称自 2026 年初完成 Pre-A1 轮以来，公司当年累计完成 5 轮融资。",
+        "source_type": "媒体报道",
+        "source_url": "https://m.jrj.com.cn/madapter/finance/2027/01/01193359735750.shtml"
+      }
+    ],
+    "why_it_works": "具身智能和工业仿真需要符合物理规律、可验证的训练环境。飞捷科思把可微分物理引擎、物理基础模型和仿真平台放在一起，试图给机器人训练和工业推演提供底层工具，而不是只做本体或单一应用。报道中的评测成绩来自公司披露，经媒体转述。",
+    "takeaway": "底层仿真公司可以用连续融资和股改证明资本认可，但“数亿元”不是精确金额，评测领先也不等于已确认收入。商业化进展需要单独核对合同和回款。",
+    "innovation_score": 7,
+    "business_score": 6,
+    "tags": [
+      "物理AI",
+      "可微分物理仿真",
+      "具身智能",
+      "A2轮",
+      "股改"
+    ],
+    "website": "https://fysics.com/",
+    "sources": [
+      "https://www.163.com/dy/article/LFI8RN3V05118HJE.html",
+      "https://www.163.com/dy/article/LFIKVNO20550B1DU.html",
+      "https://news.marsbit.co/flash/20270101105459646481.html",
+      "https://m.jrj.com.cn/madapter/finance/2027/01/01193359735750.shtml"
+    ],
+    "uncertain_points": "融资金额只披露为“数亿元”，没有精确数字、估值和领投方。猎云网称消息来自公司官方发布，但未找到公司官网原文。金融界文章标注为 AI 基于第三方数据生成。新浪财经 1 月 1 日评论还提到 2026 年 12 月中标中移（杭州）人工智能软件采购，以及与拓斯达、中国软件评测中心、沐曦的合作，该文同样标注由 AI 基于公开信息生成，未作为指标收录。收入、订单金额和回款未披露。"
+  },
+  {
+    "date_collected": "2027-01-02",
+    "status": "new",
+    "id": "skope-product-hunt-no1-design-library-for-ai-agents",
+    "type": "innovative",
+    "name": "Skope",
+    "one_liner": "Skope 是给 AI 编程智能体检索的设计灵感库，覆盖网站、应用界面、交互和发布视频等；它在 Product Hunt 2027 年 1 月 1 日的榜单上排名第 1，采集时约 196 票、19 条评论。",
+    "category": "设计创意",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Skope 提供经人工审核的设计参考库，每件作品署名并链接到原作者。产品说明称可通过 MCP 接入 Claude Code、Codex 或 Cursor，让智能体在动手做界面之前先检索真实设计。官网可按网站、App UI、交互、发布视频、品牌等分类浏览。未见公开定价或收入。",
+    "metrics": [
+      {
+        "label": "Product Hunt 排名",
+        "value": "hunted.space 显示 Skope 于 2027 年 1 月 1 日登陆 Product Hunt，位列当日第 1；页面仍标注该日尚未结束，票数会继续变化。采集时约 196 票、19 条评论。",
+        "source_type": "Product Hunt 镜像站实时统计",
+        "source_url": "https://hunted.space/all-products/2027/January/01"
+      },
+      {
+        "label": "产品形态",
+        "value": "产品介绍称 Skope 是 AI 智能体在构建前可搜索的设计库，覆盖网站、应用界面、交互、发布视频等，每件作品由人工审核、署名并链接原作，可通过 MCP 连接 Claude Code、Codex 或 Cursor。",
+        "source_type": "产品官方介绍（Product Hunt 页面转述）",
+        "source_url": "https://hunted.space/dashboard/skope-4"
+      }
+    ],
+    "why_it_works": "编程智能体已经能较快写出界面，但结果容易千篇一律。Skope 不先给一套禁止事项，而是让智能体在生成前检索人工挑选、可追溯原作的设计参考，把“审美”变成可检索的上下文。",
+    "takeaway": "给编码智能体补设计参考，是一个清楚的产品切口。Product Hunt 假期日的票数低于平时热门日，第 1 名只能说明当天相对热度，不能当成用户规模或收入。",
+    "innovation_score": 7,
+    "business_score": 3,
+    "tags": [
+      "设计灵感库",
+      "MCP",
+      "编程智能体",
+      "Product Hunt",
+      "UI"
+    ],
+    "website": "https://skope.fyi/",
+    "sources": [
+      "https://hunted.space/dashboard/skope-4",
+      "https://hunted.space/all-products/2027/January/01",
+      "https://skope.fyi/",
+      "https://www.producthunt.com/products/skope-4/awards"
+    ],
+    "uncertain_points": "Product Hunt 按太平洋时间计日，1 月 1 日榜单在北京时间 1 月 2 日 16:00 才结束，采集时页面仍写 launch day is still running，最终票数和名次可能变化。约 196 票属于假期日的相对第一，热度有限。团队类型按初创公司填写，未见融资或公司注册信息。没有收入、付费用户或定价信息。与此前待跟进的 OpenDesign-MCP 同属给编码智能体提供设计组件或参考，但不是同一产品，观察站此前未收录 Skope。"
+  },
+  {
+    "date_collected": "2027-01-02",
+    "status": "update",
+    "id": "hyperbolic-30m-a1-compute-orchestration",
+    "type": "profitable",
+    "name": "Hyperbolic",
+    "one_liner": "GPU 算力编排平台 Hyperbolic 的官方账号在北京时间 2027 年 1 月 1 日 05:29 发年终帖，称公司已跨过 1 亿美元 ARR。该公司 2026 年 10 月 28 日曾因 3000 万美元 A1 轮被收录，当时未披露公司级 ARR。",
+    "category": "企业服务",
+    "region": "海外",
+    "team_type": "初创公司",
+    "business_model": "Hyperbolic 做多云 GPU 编排和算力供给，面向需要 GPU 的 AI 团队提供按需集群和推理相关服务。官方博客曾写到，到 2025 年底公司 ARR 约 1500 万美元。",
+    "metrics": [
+      {
+        "label": "ARR",
+        "value": "官方账号 @hyperbolic_labs 于 2026-12-31 21:29 UTC（北京时间 2027-01-01 05:29）发帖：“We crossed $100M ARR”。",
+        "source_type": "公司官方账号自述",
+        "source_url": "https://x.com/hyperbolic_labs/status/2138749332585410671"
+      },
+      {
+        "label": "此前公开 ARR",
+        "value": "公司博客回顾称，到 2025 年底 ARR 约 1500 万美元。",
+        "source_type": "官方博客",
+        "source_url": "https://www.hyperbolic.ai/blog/hyperbolic-next-chapter"
+      }
+    ],
+    "why_it_works": "AI 团队需要的 GPU 分散在不同供应商，规格和交付方式不统一。Hyperbolic 做编排和供给中间层，收入随算力需求放大。年终帖给出的 1 亿美元 ARR 若属实，说明这条算力生意已经做到较大经常性收入。",
+    "takeaway": "算力平台的 ARR 可能包含转售或短期用量，年化方式要看合同期限。只有公司自己的年终帖时，不宜把 1 亿美元直接当成经审计收入。",
+    "innovation_score": 4,
+    "business_score": 8,
+    "tags": [
+      "GPU编排",
+      "算力",
+      "ARR",
+      "更新",
+      "公司自述"
+    ],
+    "website": "https://www.hyperbolic.ai/",
+    "sources": [
+      "https://x.com/hyperbolic_labs/status/2138749332585410671",
+      "https://www.hyperbolic.ai/blog/hyperbolic-next-chapter"
+    ],
+    "uncertain_points": "1 亿美元 ARR 仅见于公司官方 X 账号的年终帖，未找到独立媒体或财报确认。帖文没有说明跨过该数字的具体日期，也没有说明 ARR 是否包含算力转售。此前收录时公司级 ARR 未披露；博客中的约 1500 万美元是 2025 年底口径，不能直接当作增长率计算依据。业务偏算力基础设施，不是面向终端用户的应用。"
+  }
+]
